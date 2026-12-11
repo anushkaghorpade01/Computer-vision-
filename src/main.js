@@ -23,7 +23,7 @@ const ease = (t) => 1 - Math.pow(1 - t, 3);
 // Select with ?renderer=tiled|legacy or VITE_EARTH_RENDERER. Tiled silently falls back to legacy without a usable provider.
 const params = new URLSearchParams(location.search);
 const provider = resolveProvider();
-const TILED = (params.get('renderer') ?? import.meta.env.VITE_EARTH_RENDERER ?? 'legacy') === 'tiled' && !!provider;
+const TILED = (params.get('renderer') ?? import.meta.env.VITE_EARTH_RENDERER ?? 'tiled') === 'tiled' && !!provider;
 const ZOOM_MAX = TILED ? (+params.get('zmax') || 131072) : 24;                    // city-level detail needs thousands of x; verified in tiled mode
 CFG.zoomMax = ZOOM_MAX;
 if (TILED) CFG.depthGain = Math.log(8192) / Math.log(CFG.depthRange);   // keep the hand-depth feel when the cap is raised

@@ -27,10 +27,12 @@ export const PROVIDERS = {
 /** Resolve the active provider from the URL / env. Returns null (=> Blue Marble only) if it needs a key we don't have. */
 export function resolveProvider() {
   const q = new URLSearchParams(location.search);
-  const id = q.get('provider') ?? import.meta.env.VITE_TILE_PROVIDER ?? 'maptiler';
+  const key = q.get('key') ?? import.meta.env.VITE_MAPTILER_KEY ?? '';
+  // With a MapTiler key use MapTiler; with none, fall back to Esri so zooming to street level still works. Esri's terms are for evaluation only:
+  // set VITE_MAPTILER_KEY on the host before a real public launch.
+  const id = q.get('provider') ?? import.meta.env.VITE_TILE_PROVIDER ?? (key ? 'maptiler' : 'esri');
   const p = PROVIDERS[id];
   if (!p) { console.warn(`Unknown tile provider "${id}"`); return null; }
-  const key = q.get('key') ?? import.meta.env.VITE_MAPTILER_KEY ?? '';
   if (p.needsKey && !key) { console.warn(`${p.name}: no API key (set VITE_MAPTILER_KEY in .env.local). Using Blue Marble only.`); return null; }
   return { ...p, id, key };
 }
