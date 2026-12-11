@@ -144,3 +144,4 @@ body.no-cv #at-top .help { display: none; }
   .homeopts { gap: 8px; bottom: calc(env(safe-area-inset-bottom) + 76px); }
   body.no-cv .qrbox { display: none !important; }
 }
+@media (max-width: 760px) { #at-peek { max-height: 34vh; } }

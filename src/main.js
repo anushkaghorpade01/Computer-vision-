@@ -440,8 +440,16 @@ function frame(now) {
   const a = gc.anchor;
   const dh = videoToScreen(0, 0).pxPerVideoHeight;
   if (!handSeen) {                                         // mouse-only default: middle of the screen
-    goal.r = Math.min(innerWidth, innerHeight) * (innerWidth < 760 && innerHeight > innerWidth ? 0.235 : 0.18);   // phones: a bigger Earth
-   goal.x = innerWidth / 2; goal.y = innerWidth < 760 && innerHeight > innerWidth ? innerHeight * (document.querySelector('#at-center .home') ? 0.4 : 0.64) : innerHeight / 2;   // phones: Earth sits below the info sheet
+    const phone = innerWidth < 760 && innerHeight > innerWidth, mn = Math.min(innerWidth, innerHeight);
+    goal.r = mn * (phone ? 0.235 : 0.18); goal.x = innerWidth / 2; goal.y = innerHeight / 2;
+    if (phone) {   // phones: fit the Earth between the info card / top bar and the bottom buttons (real Safari viewports are short)
+      if (document.querySelector('#at-center .home')) goal.y = innerHeight * 0.4;
+      else {
+        const pk = document.getElementById('at-peek'), bt = document.getElementById('at-bottom');
+        const top = pk && pk.offsetParent ? pk.getBoundingClientRect().bottom + 6 : 56, bot = bt ? bt.getBoundingClientRect().top - 6 : innerHeight - 160, av = Math.max(60, bot - top);
+        goal.r = Math.max(mn * 0.12, Math.min(goal.r, av / 2 / (S.size || SIZE))); goal.y = av >= 2 * goal.r * (S.size || SIZE) ? top + av / 2 : bot - goal.r * (S.size || SIZE);
+      }
+    }
   }
   if (gc.following && a.valid && summonK < 1) {
     const p = videoToScreen(a.x, a.y);
