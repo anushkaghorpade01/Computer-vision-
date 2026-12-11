@@ -1,0 +1,800 @@
+{
+ "questions": [
+  {
+   "id": "food-japan-sushi",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-japan-sushi.jpg",
+    "title": "File:Nigiri Moriawase (Sushi Sei) (42217840971).jpg",
+    "author": "Asok5",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nigiri_Moriawase_(Sushi_Sei)_(42217840971).jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-japan-sushi-reveal.jpg",
+    "title": "File:Senso-ji, Asakusa, Tokyo.jpg",
+    "author": ". Ray in Manila",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senso-ji,_Asakusa,_Tokyo.jpg"
+   },
+   "hint": {
+    "text": "Vinegared rice topped with raw fish, pressed by hand; an island nation in East Asia."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Japan"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Tokyo",
+    "country": "Japan",
+    "region": "Tokyo",
+    "cc": "JP",
+    "lat": 35.68972,
+    "lng": 139.69222,
+    "viewKm": 600
+   },
+   "explanation": "Sushi is a traditional Japanese dish built on vinegared rice combined with seafood, vegetables or other toppings. The most recognised form, nigiri-zushi, is believed to have been created by Hanaya Yohei around 1824 in the Edo period, when it was fast food for the townspeople of Edo (now Tokyo).",
+   "travel": {
+    "city": "Tokyo",
+    "country": "Japan",
+    "stay": "Tokyo",
+    "note": "Tokyo Haneda (HND) and Narita (NRT) are the main international gateways."
+   },
+   "sources": [
+    {
+     "title": "Sushi",
+     "url": "https://en.wikipedia.org/wiki/Sushi"
+    }
+   ]
+  },
+  {
+   "id": "food-georgia-khachapuri",
+   "category": "cuisine",
+   "text": "Which country is this cheese-filled bread traditionally associated with?",
+   "photo": {
+    "file": "q2/food-georgia-khachapuri.jpg",
+    "title": "File:Khachapuri Adjaruli with egg and butter 2016.jpg",
+    "author": "Eugene Krasnaok",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khachapuri_Adjaruli_with_egg_and_butter_2016.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-georgia-khachapuri-reveal.jpg",
+    "title": "File:Looking out towards the Mother of Georgia statue (29707092441).jpg",
+    "author": "shankar s.",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_out_towards_the_Mother_of_Georgia_statue_(29707092441).jpg"
+   },
+   "hint": {
+    "text": "A boat-shaped bread filled with molten cheese, butter and an egg yolk; a country in the Caucasus between the Black and Caspian Seas."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Georgia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Tbilisi",
+    "country": "Georgia",
+    "region": "Tbilisi",
+    "cc": "GE",
+    "lat": 41.7225,
+    "lng": 44.7925,
+    "viewKm": 600
+   },
+   "explanation": "Khachapuri is a Georgian dish of cheese-filled bread and is considered the national dish of Georgia. The boat-shaped version with egg and butter is Adjarian khachapuri. Its inclusion on Georgia's intangible cultural heritage list in January 2019 and the \"khachapuri index\" used to measure inflation show how central it is.",
+   "travel": {
+    "city": "Tbilisi",
+    "country": "Georgia",
+    "stay": "Tbilisi",
+    "note": "Tbilisi International Airport (TBS) is the main gateway."
+   },
+   "sources": [
+    {
+     "title": "Khachapuri",
+     "url": "https://en.wikipedia.org/wiki/Khachapuri"
+    }
+   ]
+  },
+  {
+   "id": "food-southkorea-bibimbap",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-southkorea-bibimbap.jpg",
+    "title": "File:Korean.food-Bibimbap-02.jpg",
+    "author": "abex",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean.food-Bibimbap-02.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-southkorea-bibimbap-reveal.jpg",
+    "title": "File:Jeonju Hanok Maeul 01.jpg",
+    "author": "Bernard Gagnon",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Maeul_01.jpg"
+   },
+   "hint": {
+    "text": "\"Mixed rice\" served in a hot stone bowl with seasoned vegetables, egg and chili paste; a peninsula in East Asia."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "South Korea"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Jeonju",
+    "country": "South Korea",
+    "region": "North Jeolla",
+    "cc": "KR",
+    "lat": 35.82389,
+    "lng": 127.1475,
+    "viewKm": 600
+   },
+   "explanation": "Bibimbap is a Korean rice dish: warm rice topped with namul vegetables and gochujang, usually with egg and sliced beef, stirred together before eating. Bibim means \"mixing\" and bap means cooked rice. Jeonju, Jinju and Tongyeong are known for their own versions.",
+   "travel": {
+    "city": "Seoul",
+    "country": "South Korea",
+    "stay": "Jeonju",
+    "note": "Fly into Seoul Incheon (ICN) and take the high-speed train or bus south to Jeonju."
+   },
+   "sources": [
+    {
+     "title": "Bibimbap",
+     "url": "https://en.wikipedia.org/wiki/Bibimbap"
+    }
+   ]
+  },
+  {
+   "id": "food-india-dosa",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-india-dosa.jpg",
+    "title": "File:Masala dosa 01.jpg",
+    "author": "Marajozkee",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-india-dosa-reveal.jpg",
+    "title": "File:Marina Beach in Chennai.jpg",
+    "author": "Dey.sandip",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marina_Beach_in_Chennai.jpg"
+   },
+   "hint": {
+    "text": "A thin, crisp pancake made from fermented rice and black gram batter, eaten with chutney and sambar; a subcontinent."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "India"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Chennai",
+    "country": "India",
+    "region": "Tamil Nadu",
+    "cc": "IN",
+    "lat": 13.0825,
+    "lng": 80.275,
+    "viewKm": 900
+   },
+   "explanation": "A dosa is a thin, savoury pancake from South Indian cuisine, made from a fermented batter of ground black gram and rice and served with chutney and sambar. Its precise origin is unknown: references in ancient Tamil literature suggest early use, while another historian traces it to Udupi in Karnataka.",
+   "travel": {
+    "city": "Chennai",
+    "country": "India",
+    "stay": "Chennai",
+    "note": "Chennai International Airport (MAA) serves the Tamil Nadu coast."
+   },
+   "sources": [
+    {
+     "title": "Dosa (food)",
+     "url": "https://en.wikipedia.org/wiki/Dosa_(food)"
+    }
+   ]
+  },
+  {
+   "id": "food-canada-poutine",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-canada-poutine.jpg",
+    "title": "File:Poutine from Windsor, ON.jpg",
+    "author": "Antonydstevens",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poutine_from_Windsor,_ON.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-canada-poutine-reveal.jpg",
+    "title": "File:Rue Saint-Paul (8391089921).jpg",
+    "author": "shankar s.",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Paul_(8391089921).jpg"
+   },
+   "hint": {
+    "text": "French fries and fresh cheese curds covered in hot brown gravy; it emerged in a French-speaking province in the 1950s."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Canada"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Montreal",
+    "country": "Canada",
+    "region": "Quebec",
+    "cc": "CA",
+    "lat": 45.50889,
+    "lng": -73.55417,
+    "viewKm": 900
+   },
+   "explanation": "Poutine is a dish of French fries and cheese curds topped with hot brown gravy. It emerged in the Centre-du-Québec region of Quebec in 1959, though its exact origins are disputed, and it became a symbol of Québécois culture. It has long been called Canada's national dish.",
+   "travel": {
+    "city": "Montreal",
+    "country": "Canada",
+    "stay": "Montreal",
+    "note": "Montréal-Trudeau (YUL) is the main gateway to Quebec."
+   },
+   "sources": [
+    {
+     "title": "Poutine",
+     "url": "https://en.wikipedia.org/wiki/Poutine"
+    }
+   ]
+  },
+  {
+   "id": "food-thailand-padthai",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-thailand-padthai.jpg",
+    "title": "File:Phat Thai kung Chang Khien street stall.jpg",
+    "author": "Takeaway",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Stir-fried rice noodles with shrimp, egg, bean sprouts and crushed peanuts, with a wedge of lime; a Southeast Asian kingdom."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Thailand"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "region": "Bangkok",
+    "cc": "TH",
+    "lat": 13.7525,
+    "lng": 100.49417,
+    "viewKm": 600
+   },
+   "explanation": "Pad thai is a stir-fried rice noodle dish commonly sold as street food in Thailand, typically made with rice noodles, shrimp, peanuts, spring onions, egg and bean sprouts. Although stir-fried noodles reached Thailand from China centuries ago, the dish pad thai itself was created in the 1930s.",
+   "travel": {
+    "city": "Bangkok",
+    "country": "Thailand",
+    "stay": "Bangkok",
+    "note": "Suvarnabhumi (BKK) is the main international airport."
+   },
+   "sources": [
+    {
+     "title": "Pad thai",
+     "url": "https://en.wikipedia.org/wiki/Pad_thai"
+    }
+   ]
+  },
+  {
+   "id": "food-vietnam-pho",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-vietnam-pho.jpg",
+    "title": "File:Beef Pho (M) - Milk No Sugar.jpg",
+    "author": "Andy Li",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Pho_(M)_-_Milk_No_Sugar.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A fragrant noodle soup of broth, rice noodles, herbs and beef; it first appeared in the north of a long S-shaped Southeast Asian country."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Vietnam"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "region": "Hanoi",
+    "cc": "VN",
+    "lat": 21,
+    "lng": 105.85,
+    "viewKm": 600
+   },
+   "explanation": "Pho is a Vietnamese soup of broth, rice noodles, herbs and meat, usually beef. It first appeared in written records in the early 20th century in Northern Vietnam, and refugees spread it worldwide after the Vietnam War. Vietnam marks a \"Day of Pho\" each 12 December.",
+   "travel": {
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "stay": "Hanoi",
+    "note": "Noi Bai International Airport (HAN) serves Hanoi."
+   },
+   "sources": [
+    {
+     "title": "Pho",
+     "url": "https://en.wikipedia.org/wiki/Pho"
+    }
+   ]
+  },
+  {
+   "id": "food-spain-paella",
+   "category": "cuisine",
+   "text": "Which country is this rice dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-spain-paella.jpg",
+    "title": "File:Paella valenciana con pato.jpg",
+    "author": "Juan Emilio Prades Bel",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paella_valenciana_con_pato.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-spain-paella-reveal.jpg",
+    "title": "File:Plaza de la Virgen, Valencia, España, 2014-06-30, DD 163.JPG",
+    "author": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Virgen,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_163.JPG"
+   },
+   "hint": {
+    "text": "Rice cooked in a wide shallow pan with rabbit, chicken, duck and green beans; it comes from the Mediterranean coast of southern Europe."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Spain"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Valencia",
+    "country": "Spain",
+    "region": "Valencian Community",
+    "cc": "ES",
+    "lat": 39.47,
+    "lng": -0.37639,
+    "viewKm": 600
+   },
+   "explanation": "Paella is a rice dish originally from the Valencian Community and one of its identifying symbols. Paella valenciana includes rabbit, chicken, duck and snails; in its modern form it dates to the mid-19th century around the Albufera lagoon next to Valencia.",
+   "travel": {
+    "city": "Valencia",
+    "country": "Spain",
+    "stay": "Valencia",
+    "note": "Valencia Airport (VLC) is a short ride from the city."
+   },
+   "sources": [
+    {
+     "title": "Paella",
+     "url": "https://en.wikipedia.org/wiki/Paella"
+    }
+   ]
+  },
+  {
+   "id": "food-italy-pizza",
+   "category": "cuisine",
+   "text": "Which country is this dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-italy-pizza.jpg",
+    "title": "File:Pizza Napoletana (33247617972).jpg",
+    "author": "Thomas",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_(33247617972).jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-italy-pizza-reveal.jpg",
+    "title": "File:Spaccanapoli che va verso Forcella.jpg",
+    "author": "TatsuoTabei",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaccanapoli_che_va_verso_Forcella.jpg"
+   },
+   "hint": {
+    "text": "A soft round pie with high charred edges, tomato, mozzarella and basil, baked in a very hot oven; a boot-shaped country."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Italy"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Naples",
+    "country": "Italy",
+    "region": "Campania",
+    "cc": "IT",
+    "lat": 40.8358,
+    "lng": 14.2486,
+    "viewKm": 600
+   },
+   "explanation": "Neapolitan pizza is the round pizza typically prepared in Naples, with soft thin dough, high edges, San Marzano tomatoes and buffalo mozzarella. It is a traditional speciality guaranteed (TSG) product in the EU, and the art of the Neapolitan pizzaiolo is on UNESCO's intangible heritage list.",
+   "travel": {
+    "city": "Naples",
+    "country": "Italy",
+    "stay": "Naples",
+    "note": "Naples International Airport (NAP) is close to the centre."
+   },
+   "sources": [
+    {
+     "title": "Neapolitan pizza",
+     "url": "https://en.wikipedia.org/wiki/Neapolitan_pizza"
+    }
+   ]
+  },
+  {
+   "id": "food-mexico-alpastor",
+   "category": "cuisine",
+   "text": "Which country is this street food traditionally associated with?",
+   "photo": {
+    "file": "q2/food-mexico-alpastor.jpg",
+    "title": "File:Al pastor tacos (34965815632).jpg",
+    "author": "T.Tseng",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_pastor_tacos_(34965815632).jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-mexico-alpastor-reveal.jpg",
+    "title": "File:Zócalo de Puebla desde un dron encima de la Catedral de Puebla.jpg",
+    "author": "Luisalvaz",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo_de_Puebla_desde_un_dron_encima_de_la_Catedral_de_Puebla.jpg"
+   },
+   "hint": {
+    "text": "Marinated pork sliced from a vertical spit into small tortillas with onion, cilantro and pineapple; a country south of the USA."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Mexico"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Puebla",
+    "country": "Mexico",
+    "region": "Puebla",
+    "cc": "MX",
+    "lat": 19.03333,
+    "lng": -98.18333,
+    "viewKm": 900
+   },
+   "explanation": "Tacos al pastor use sliced, spit-grilled pork and originated in the central Mexican region of Puebla, where they remain prominent. The method is based on the lamb shawarma brought by Lebanese immigrants, combined with a traditional Mexican adobada marinade.",
+   "travel": {
+    "city": "Mexico City",
+    "country": "Mexico",
+    "stay": "Puebla",
+    "note": "Fly into Mexico City (MEX) and take a bus to Puebla."
+   },
+   "sources": [
+    {
+     "title": "Al pastor",
+     "url": "https://en.wikipedia.org/wiki/Al_pastor"
+    }
+   ]
+  },
+  {
+   "id": "food-peru-ceviche",
+   "category": "cuisine",
+   "text": "Which country is this raw-fish dish most famously the national dish of?",
+   "photo": {
+    "file": "q2/food-peru-ceviche.jpg",
+    "title": "File:Ceviche del Perú.jpg",
+    "author": "Manuel González Olaechea",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-peru-ceviche-reveal.jpg",
+    "title": "File:Plaza Mayor de Lima (1).jpg",
+    "author": "Jonathan M. Corredor O.",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Lima_(1).jpg"
+   },
+   "hint": {
+    "text": "Raw fish marinated in lime juice with red onion and chili, served with sweet potato and corn; a Pacific-coast country in South America."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Peru"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Lima",
+    "country": "Peru",
+    "region": "Lima",
+    "cc": "PE",
+    "lat": -12.06,
+    "lng": -77.0375,
+    "viewKm": 600
+   },
+   "explanation": "Ceviche is a cold dish of raw fish or shellfish marinated in citrus and seasonings. Versions exist across Pacific Latin America, but it is considered the national dish of Peru and is recognised by UNESCO as part of Peruvian traditional cuisine, an intangible cultural heritage.",
+   "travel": {
+    "city": "Lima",
+    "country": "Peru",
+    "stay": "Lima",
+    "note": "Jorge Chavez International Airport (LIM) serves Lima."
+   },
+   "sources": [
+    {
+     "title": "Ceviche",
+     "url": "https://en.wikipedia.org/wiki/Ceviche"
+    }
+   ]
+  },
+  {
+   "id": "food-brazil-feijoada",
+   "category": "cuisine",
+   "text": "Which country is this black bean and pork stew, served with rice, greens and orange slices, most famously associated with?",
+   "photo": {
+    "file": "q2/food-brazil-feijoada.jpg",
+    "title": "File:Feijoada (Brazilian dish), São Luís, Maranhão.jpg",
+    "author": "Ridiculopathy",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feijoada_(Brazilian_dish),_S%C3%A3o_Lu%C3%ADs,_Maranh%C3%A3o.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-brazil-feijoada-reveal.jpg",
+    "title": "File:Copacabana, Rio de Janeiro.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copacabana,_Rio_de_Janeiro.jpg"
+   },
+   "hint": {
+    "text": "A rich bean stew with pork and beef, served with rice, collard greens and sliced orange; the largest country in South America."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Brazil"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Rio de Janeiro",
+    "country": "Brazil",
+    "region": "Rio de Janeiro",
+    "cc": "BR",
+    "lat": -22.91111,
+    "lng": -43.20556,
+    "viewKm": 900
+   },
+   "explanation": "Feijoada is a bean stew with beef or pork made across the Portuguese-speaking world, but the Brazilian version, with black beans, is described as Brazil's national food. It is popular for celebrations and gatherings from Rio de Janeiro to São Paulo.",
+   "travel": {
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "stay": "Rio de Janeiro",
+    "note": "Galeao (GIG) is the main international airport."
+   },
+   "sources": [
+    {
+     "title": "Feijoada",
+     "url": "https://en.wikipedia.org/wiki/Feijoada"
+    }
+   ]
+  },
+  {
+   "id": "food-poland-pierogi",
+   "category": "cuisine",
+   "text": "Which country is this dumpling dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-poland-pierogi.jpg",
+    "title": "File:Pierogi at Mirror Bistro in Krakow.jpg",
+    "author": "Sdkb",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierogi_at_Mirror_Bistro_in_Krakow.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-poland-pierogi-reveal.jpg",
+    "title": "File:Main Square, Rynek Główny, Kraków (50556891387).jpg",
+    "author": "Andrew Milligan sumo",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Square,_Rynek_G%C5%82%C3%B3wny,_Krak%C3%B3w_(50556891387).jpg"
+   },
+   "hint": {
+    "text": "Boiled dough dumplings filled with potato and cheese, meat or sauerkraut, served with sour cream; a country in Central Europe on the Baltic."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Poland"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Kraków",
+    "country": "Poland",
+    "region": "Lesser Poland",
+    "cc": "PL",
+    "lat": 50.06139,
+    "lng": 19.93722,
+    "viewKm": 600
+   },
+   "explanation": "Pierogi are filled dumplings made by wrapping unleavened dough around a filling and boiling it. They are a traditional Polish dish of great culinary significance, and the recipe appears in Poland's first cookbook, published in 1682.",
+   "travel": {
+    "city": "Kraków",
+    "country": "Poland",
+    "stay": "Kraków",
+    "note": "Kraków John Paul II Airport (KRK) serves the city."
+   },
+   "sources": [
+    {
+     "title": "Pierogi",
+     "url": "https://en.wikipedia.org/wiki/Pierogi"
+    }
+   ]
+  },
+  {
+   "id": "food-greece-moussaka",
+   "category": "cuisine",
+   "text": "Which country is this baked aubergine dish most famously associated with?",
+   "photo": {
+    "file": "q2/food-greece-moussaka.jpg",
+    "title": "File:Mousakas.jpg",
+    "author": "Dieter Mueller (dino1948)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mousakas.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-greece-moussaka-reveal.jpg",
+    "title": "File:The Acropolis of Athens from Thrasyllou Street in Plaka on March 20, 2020.jpg",
+    "author": "George E. Koronaios",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Acropolis_of_Athens_from_Thrasyllou_Street_in_Plaka_on_March_20,_2020.jpg"
+   },
+   "hint": {
+    "text": "Layers of aubergine and spiced minced lamb topped with creamy béchamel, baked until golden; a Mediterranean country in southeast Europe."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Greece"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Athens",
+    "country": "Greece",
+    "region": "Attica",
+    "cc": "GR",
+    "lat": 37.98417,
+    "lng": 23.72806,
+    "viewKm": 600
+   },
+   "explanation": "Moussaka is an aubergine- or potato-based dish, often with ground meat, found in the Balkans and Middle East with many variants. The modern Greek version, with a béchamel topping, was created in the 1920s by the French-trained chef Nikolaos Tselementes.",
+   "travel": {
+    "city": "Athens",
+    "country": "Greece",
+    "stay": "Athens",
+    "note": "Athens International Airport (ATH) serves the capital."
+   },
+   "sources": [
+    {
+     "title": "Moussaka",
+     "url": "https://en.wikipedia.org/wiki/Moussaka"
+    }
+   ]
+  },
+  {
+   "id": "food-china-pekingduck",
+   "category": "cuisine",
+   "text": "Which country is this roast duck dish traditionally associated with?",
+   "photo": {
+    "file": "q2/food-china-pekingduck.jpg",
+    "title": "File:Peking duck by Mr Wabu in Beijing.jpg",
+    "author": "Mr Wabu",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg"
+   },
+   "revealPhoto": {
+    "file": "q2/food-china-pekingduck-reveal.jpg",
+    "title": "File:The Forbidden City - View from Coal Hill.jpg",
+    "author": "Pixelflake",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+   },
+   "hint": {
+    "text": "Crispy-skinned roast duck sliced thin and rolled in pancakes with spring onion, cucumber and sweet bean sauce; named after a capital city."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "China"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Beijing",
+    "country": "China",
+    "region": "Beijing",
+    "cc": "CN",
+    "lat": 39.90667,
+    "lng": 116.3975,
+    "viewKm": 900
+   },
+   "explanation": "Peking duck is a dish from Beijing that has been prepared since the Imperial era, known for its thin, crispy skin. The ducks are bred specially, slaughtered after 65 days and roasted in a closed or hung oven, then eaten with pancakes, spring onion and sweet bean sauce.",
+   "travel": {
+    "city": "Beijing",
+    "country": "China",
+    "stay": "Beijing",
+    "note": "Beijing Capital (PEK) and Daxing (PKX) airports serve the city."
+   },
+   "sources": [
+    {
+     "title": "Peking duck",
+     "url": "https://en.wikipedia.org/wiki/Peking_duck"
+    }
+   ]
+  }
+ ]
+}

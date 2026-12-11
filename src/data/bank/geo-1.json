@@ -1,0 +1,51 @@
+{
+ "questions": [
+  {
+   "id": "geo-netherlands-amsterdam-canals",
+   "category": "geoguessr",
+   "text": "Which country is this?",
+   "photo": {
+    "file": "q2/geo-netherlands-amsterdam-canals.jpg",
+    "title": "File:Colorful canal houses at golden hour in Damrak avenue Amsterdam the Netherlands.jpg",
+    "author": "Basile Morin",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_canal_houses_at_golden_hour_in_Damrak_avenue_Amsterdam_the_Netherlands.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Tall, narrow gabled brick houses leaning over a canal in a low-lying country of north-western Europe."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Netherlands"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Amsterdam canal ring",
+    "country": "Netherlands",
+    "region": "North Holland",
+    "cc": "NL",
+    "lat": 52.365,
+    "lng": 4.8878,
+    "viewKm": 200
+   },
+   "explanation": "Amsterdam has more than 100 km of canals, about 90 islands and 1,500 bridges. The three main canals, Herengracht, Prinsengracht and Keizersgracht, were dug in the 17th century during the Dutch Golden Age, and the canal ring was listed as a UNESCO World Heritage Site in 2010. The city is nicknamed the Venice of the North.",
+   "travel": {
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "stay": "Amsterdam",
+    "note": "Fly into Amsterdam Schiphol (AMS)."
+   },
+   "sources": [
+    {
+     "title": "Canals of Amsterdam - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Canals_of_Amsterdam"
+    }
+   ]
+  }
+ ]
+}

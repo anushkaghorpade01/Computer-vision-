@@ -1,0 +1,474 @@
+{
+  "questions": [
+    {
+      "id": "geo-mexico-guanajuato",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-mexico-guanajuato.jpg",
+        "title": "File:Guanajuato panorámica.jpg",
+        "author": "Cesarloar",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guanajuato_panor%C3%A1mica.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A former silver-mining city in a highland valley, its steep hillsides packed with brightly painted houses and Spanish colonial churches."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Mexico"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Guanajuato",
+        "country": "Mexico",
+        "region": "Guanajuato",
+        "cc": "MX",
+        "lat": 21.019,
+        "lng": -101.2574,
+        "viewKm": 300
+      },
+      "explanation": "Guanajuato is a colonial city in the Sierra de Guanajuato of central Mexico, founded in the 16th century and made rich by some of the world's most productive silver mines. Its historic town and adjacent mines are a UNESCO World Heritage Site. The steep, winding streets and colourful hillside houses, along with the monument to El Pipila on the hill, define its look.",
+      "travel": {
+        "city": "Leon",
+        "country": "Mexico",
+        "stay": "Guanajuato",
+        "note": "Fly to Del Bajio International Airport (BJX) near Leon; Guanajuato is about 30 minutes away by road."
+      },
+      "sources": [
+        {
+          "title": "Guanajuato City - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guanajuato_City"
+        }
+      ]
+    },
+    {
+      "id": "geo-philippines-batad-rice-terraces",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-philippines-batad-rice-terraces.jpg",
+        "title": "File:Banaue Philippines Batad-Rice-Terraces-04.jpg",
+        "author": "CEphoto, Uwe Aranas",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-04.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "Hand-carved amphitheatre terraces climb the mountains of a tropical archipelago in South-East Asia."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Philippines"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Batad rice terraces",
+        "country": "Philippines",
+        "region": "Ifugao",
+        "cc": "PH",
+        "lat": 16.93,
+        "lng": 121.144,
+        "viewKm": 300
+      },
+      "explanation": "The Batad rice terraces in Ifugao are part of the Rice Terraces of the Philippine Cordilleras, a UNESCO World Heritage Site. They were carved into the mountains of northern Luzon by the Ifugao people, in an amphitheatre shape around the village of Batad. Much of the system is traditionally dated to about 2,000 years ago, though some scholars suggest it is more recent.",
+      "travel": {
+        "city": "Manila",
+        "country": "Philippines",
+        "stay": "Banaue",
+        "note": "Fly to Manila and travel overland by bus to Banaue; Batad is reached by a jeepney ride and a short trek."
+      },
+      "sources": [
+        {
+          "title": "Batad - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Batad"
+        }
+      ]
+    },
+    {
+      "id": "geo-newzealand-milford-sound",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-newzealand-milford-sound.jpg",
+        "title": "File:Mitre Peak Milford Sound (263481037).jpeg",
+        "author": "Marian Predescu",
+        "licence": "CC0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitre_Peak_Milford_Sound_(263481037).jpeg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A glacier-carved fjord with a pointed peak rising straight out of the water, in the far south-west of a Pacific island nation."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "New Zealand"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Milford Sound (Piopiotahi)",
+        "country": "New Zealand",
+        "region": "Southland",
+        "cc": "NZ",
+        "lat": -44.6716,
+        "lng": 167.9256,
+        "viewKm": 150
+      },
+      "explanation": "Milford Sound (Piopiotahi) is a fjord in Fiordland National Park on the South Island, carved by glaciers during the ice ages. Mitre Peak rises about 1,692 m almost vertically from the water. Despite its name it is a fjord, not a sound, because it was formed by glaciation rather than river erosion.",
+      "travel": {
+        "city": "Queenstown",
+        "country": "New Zealand",
+        "stay": "Te Anau",
+        "note": "Fly to Queenstown and drive about four hours to Milford Sound, or stay in Te Anau and take the Milford Road."
+      },
+      "sources": [
+        {
+          "title": "Milford Sound / Piopiotahi - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Milford_Sound"
+        }
+      ]
+    },
+    {
+      "id": "geo-uzbekistan-registan",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-uzbekistan-registan.jpg",
+        "title": "File:Registan 01.jpg",
+        "author": "Bernard Gagnon",
+        "licence": "CC0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Registan_01.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "Three tile-covered madrasas face a public square in a Silk Road city of Central Asia."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Uzbekistan"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Registan, Samarkand",
+        "country": "Uzbekistan",
+        "region": "Samarqand",
+        "cc": "UZ",
+        "lat": 39.6547,
+        "lng": 66.9758,
+        "viewKm": 300
+      },
+      "explanation": "The Registan was the heart of the ancient city of Samarkand, a public square framed by three madrasas: Ulugh Beg (1417-1420), Sher-Dor and Tilya-Kori (both 17th century). Their facades are covered in blue-turquoise tilework and soaring pishtaq portals. The ensemble is part of the UNESCO World Heritage Site Samarkand - Crossroads of Cultures.",
+      "travel": {
+        "city": "Samarkand",
+        "country": "Uzbekistan",
+        "stay": "Samarkand",
+        "note": "Take the high-speed Afrosiyob train from Tashkent to Samarkand in about two hours; the Registan is a short taxi ride from the station."
+      },
+      "sources": [
+        {
+          "title": "Registan - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Registan"
+        }
+      ]
+    },
+    {
+      "id": "geo-kazakhstan-charyn-canyon",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-kazakhstan-charyn-canyon.jpg",
+        "title": "File:Charyn Canyon, Kazakhstan 03.jpg",
+        "author": "Bgag",
+        "licence": "CC0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charyn_Canyon,_Kazakhstan_03.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "Red sandstone towers line a winding gorge in the semi-desert of Central Asia, not far from the Chinese border."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Kazakhstan"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Charyn Canyon",
+        "country": "Kazakhstan",
+        "region": "Almaty Region",
+        "cc": "KZ",
+        "lat": 43.35,
+        "lng": 79.08,
+        "viewKm": 300
+      },
+      "explanation": "Charyn Canyon is a gorge about 154 km long cut by the Charyn River through red sandstone in the Almaty Region of south-eastern Kazakhstan. The best-known section, the Valley of Castles, is a stretch of eroded rock formations that reaches about 300 m in depth. The rocks are around 12 million years old.",
+      "travel": {
+        "city": "Almaty",
+        "country": "Kazakhstan",
+        "stay": "Almaty",
+        "note": "Charyn lies roughly 190 km east of Almaty; most visitors take a day trip or an organised tour by road."
+      },
+      "sources": [
+        {
+          "title": "Charyn Canyon - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charyn_Canyon"
+        }
+      ]
+    },
+    {
+      "id": "geo-iceland-kirkjufell",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-iceland-kirkjufell.jpg",
+        "title": "File:Kirkjufell in winter.jpg",
+        "author": "Beardhatcode",
+        "licence": "CC0",
+        "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirkjufell_in_winter.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A lone, stratified, church-shaped mountain beside the sea on a snow-covered peninsula in the North Atlantic."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Iceland"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Kirkjufell",
+        "country": "Iceland",
+        "region": "Vesturland",
+        "cc": "IS",
+        "lat": 64.9417,
+        "lng": -23.3066,
+        "viewKm": 150
+      },
+      "explanation": "Kirkjufell, meaning 'Church Mountain', is a 463 m mountain on the north coast of the Snaefellsnes peninsula in western Iceland, close to the town of Grundarfjordur. Its distinctive layered, conical shape has made it one of the most photographed mountains in Iceland. It appeared as 'Arrowhead Mountain' in Game of Thrones.",
+      "travel": {
+        "city": "Reykjavik",
+        "country": "Iceland",
+        "stay": "Grundarfjordur",
+        "note": "Fly to Keflavik, then drive about 2.5 hours north-west to Grundarfjordur on the Snaefellsnes peninsula."
+      },
+      "sources": [
+        {
+          "title": "Kirkjufell - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kirkjufell"
+        }
+      ]
+    },
+    {
+      "id": "geo-guatemala-antigua-arch",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-guatemala-antigua-arch.jpg",
+        "title": "File:Santa Catalina Arch - Antigua Guatemala Feb 2020.jpg",
+        "author": "Chad Davis",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Catalina_Arch_-_Antigua_Guatemala_Feb_2020.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A yellow colonial arch with a clock tower spans a cobbled street, with a volcano rising behind it in Central America."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Guatemala"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Santa Catalina Arch, Antigua Guatemala",
+        "country": "Guatemala",
+        "region": "Sacatepequez",
+        "cc": "GT",
+        "lat": 14.5611,
+        "lng": -90.7345,
+        "viewKm": 100
+      },
+      "explanation": "The Santa Catalina Arch is a landmark of Antigua Guatemala, built in the 17th century so that nuns of the adjoining Santa Catalina convent could cross the street without being seen. The clock tower was added in the 18th century. Antigua, a UNESCO World Heritage Site, was the colonial capital of the region until earthquakes in 1773, and Volcan de Agua rises behind the arch.",
+      "travel": {
+        "city": "Guatemala City",
+        "country": "Guatemala",
+        "stay": "Antigua Guatemala",
+        "note": "Fly to Guatemala City (GUA); Antigua is about an hour's drive south-west."
+      },
+      "sources": [
+        {
+          "title": "Santa Catalina Arch - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Arch"
+        }
+      ]
+    },
+    {
+      "id": "geo-china-zhangjiajie",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-china-zhangjiajie.jpg",
+        "title": "File:1 tianzishan wulingyuan zhangjiajie 2012.jpg",
+        "author": "chensiyuan",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "Thousands of narrow quartz-sandstone pillars rise from misty forest in a UNESCO-listed scenic area in the east of a huge Asian country."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "China"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Zhangjiajie sandstone pillars (Wulingyuan)",
+        "country": "China",
+        "region": "Hunan",
+        "cc": "CN",
+        "lat": 29.3167,
+        "lng": 110.4333,
+        "viewKm": 300
+      },
+      "explanation": "Wulingyuan, in the Zhangjiajie area of Hunan Province, is a UNESCO World Heritage Site known for more than 3,000 quartzite sandstone pillars, many over 200 m high. The pillars were shaped by erosion along vertical joints. The scenery inspired the floating mountains in the film Avatar, and one pillar was officially renamed 'Avatar Hallelujah Mountain'.",
+      "travel": {
+        "city": "Zhangjiajie",
+        "country": "China",
+        "stay": "Wulingyuan",
+        "note": "Fly into Zhangjiajie Hehua Airport; the national forest park entrance is around 30 minutes by road."
+      },
+      "sources": [
+        {
+          "title": "Wulingyuan - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wulingyuan"
+        }
+      ]
+    },
+    {
+      "id": "geo-chile-torres-del-paine",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-chile-torres-del-paine.jpg",
+        "title": "File:Cuernos del Paine, Parque Nacional Torres del Paine, Chile1.jpg",
+        "author": "Diego Delso",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuernos_del_Paine,_Parque_Nacional_Torres_del_Paine,_Chile1.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "Dark-capped granite horns above a red-flowered shrub, in a national park at the far southern tip of South America."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Chile"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Cuernos del Paine, Torres del Paine",
+        "country": "Chile",
+        "region": "Magallanes",
+        "cc": "CL",
+        "lat": -50.95,
+        "lng": -73.0,
+        "viewKm": 300
+      },
+      "explanation": "The Cuernos del Paine ('Horns of Paine') are granite peaks in Torres del Paine National Park in Chilean Patagonia, capped with darker metamorphic sedimentary rock, which gives them their two-tone look. The park, a UNESCO Biosphere Reserve, is known for its W and O hiking circuits. The central massif was uplifted around 12 million years ago.",
+      "travel": {
+        "city": "Punta Arenas",
+        "country": "Chile",
+        "stay": "Puerto Natales",
+        "note": "Fly to Punta Arenas and travel about 3 hours by road to Puerto Natales, then on to the park."
+      },
+      "sources": [
+        {
+          "title": "Torres del Paine National Park - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Torres_del_Paine_National_Park"
+        }
+      ]
+    },
+    {
+      "id": "geo-bhutan-tigers-nest",
+      "category": "geoguessr",
+      "text": "Which country is this?",
+      "photo": {
+        "file": "q2/geo-bhutan-tigers-nest.jpg",
+        "title": "File:Taktsang Monastery, Bhutan 01.jpg",
+        "author": "Bernard Gagnon",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taktsang_Monastery,_Bhutan_01.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A Buddhist monastery clings to a sheer cliff about 900 m above a Himalayan valley, in a small mountain kingdom."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Bhutan"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Paro Taktsang (Tiger's Nest)",
+        "country": "Bhutan",
+        "region": "Paro",
+        "cc": "BT",
+        "lat": 27.4916,
+        "lng": 89.3638,
+        "viewKm": 100
+      },
+      "explanation": "Paro Taktsang, the Tiger's Nest, is a Buddhist monastery complex on a cliff about 900 m above the Paro valley floor, at roughly 3,120 m altitude. Tradition says Padmasambhava meditated in a cave here in the 8th century, and the main temple complex was built in 1692. A fire in 1998 badly damaged the buildings, which were rebuilt and reopened in 2005.",
+      "travel": {
+        "city": "Paro",
+        "country": "Bhutan",
+        "stay": "Paro",
+        "note": "Fly into Paro International Airport, the country's only international airport; the trailhead is about 10 km from town and the hike takes roughly 2-3 hours up."
+      },
+      "sources": [
+        {
+          "title": "Paro Taktsang - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paro_Taktsang"
+        }
+      ]
+    }
+  ]
+}

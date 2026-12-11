@@ -1,0 +1,724 @@
+{
+ "places": [
+  {
+   "id": "lake-hillier",
+   "name": "Lake Hillier",
+   "country": "Australia",
+   "region": "Recherche Archipelago, Western Australia",
+   "lat": -34.09583333,
+   "lng": 123.20277778,
+   "viewKm": 60,
+   "blurb": "A saline lake on Middle Island in the Recherche Archipelago, notable for its pink colour and separated from the Southern Ocean by a long, thin shore.",
+   "gateway": {
+    "city": "Perth",
+    "country": "Australia"
+   },
+   "stay": "Esperance",
+   "source": "https://en.wikipedia.org/wiki/Lake_Hillier"
+  },
+  {
+   "id": "wadi-rum",
+   "name": "Wadi Rum",
+   "country": "Jordan",
+   "region": "Aqaba Governorate",
+   "lat": 29.59305556,
+   "lng": 35.42,
+   "viewKm": 80,
+   "blurb": "A valley cut into sandstone and granite in southern Jordan, about 60 km east of Aqaba, and the largest wadi in the country at 720 km2.",
+   "gateway": {
+    "city": "Aqaba",
+    "country": "Jordan"
+   },
+   "stay": "Wadi Rum Village",
+   "source": "https://en.wikipedia.org/wiki/Wadi_Rum"
+  },
+  {
+   "id": "socotra",
+   "name": "Socotra",
+   "country": "Yemen",
+   "region": "Socotra Governorate",
+   "lat": 12.51,
+   "lng": 53.92,
+   "viewKm": 150,
+   "blurb": "An island in the Indian Ocean that is part of Yemen and makes up around 95% of the landmass of the Socotra archipelago.",
+   "gateway": {
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates"
+   },
+   "stay": "Hadibu",
+   "source": "https://en.wikipedia.org/wiki/Socotra"
+  },
+  {
+   "id": "salar-de-uyuni",
+   "name": "Salar de Uyuni",
+   "country": "Bolivia",
+   "region": "Potosi Department",
+   "lat": -20.133775,
+   "lng": -67.48913333,
+   "viewKm": 200,
+   "blurb": "The largest salt flat in the world, about 10,582 square kilometres in area and 3,656 m above sea level in southwestern Bolivia.",
+   "gateway": {
+    "city": "La Paz",
+    "country": "Bolivia"
+   },
+   "stay": "Uyuni",
+   "source": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  },
+  {
+   "id": "zhangye-danxia",
+   "name": "Zhangye Danxia (Zhangye National Geopark)",
+   "country": "China",
+   "region": "Gansu",
+   "lat": 38.91555,
+   "lng": 100.1332,
+   "viewKm": 80,
+   "blurb": "A 322 square kilometre geopark in Sunan and Linze counties of Gansu, which became a quasi-national geopark on 23 April 2012.",
+   "gateway": {
+    "city": "Lanzhou",
+    "country": "China"
+   },
+   "stay": "Zhangye",
+   "source": "https://en.wikipedia.org/wiki/Zhangye_National_Geopark"
+  },
+  {
+   "id": "son-doong-cave",
+   "name": "Son Doong Cave",
+   "country": "Vietnam",
+   "region": "Quang Tri Province",
+   "lat": 17.45694444,
+   "lng": 106.2875,
+   "viewKm": 70,
+   "blurb": "The world's largest natural cave, in Phong Nha-Ke Bang National Park near the Laos-Vietnam border, with a fast-flowing subterranean river.",
+   "gateway": {
+    "city": "Hanoi",
+    "country": "Vietnam"
+   },
+   "stay": "Phong Nha",
+   "source": "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng"
+  },
+  {
+   "id": "karakul-lake",
+   "name": "Karakul",
+   "country": "Tajikistan",
+   "region": "Gorno-Badakhshan, Pamir Mountains",
+   "lat": 39.04,
+   "lng": 73.42,
+   "viewKm": 100,
+   "blurb": "An endorheic lake 25 km in diameter inside a 52 km impact crater in the Pamir Mountains.",
+   "gateway": {
+    "city": "Dushanbe",
+    "country": "Tajikistan"
+   },
+   "stay": "Karakul village",
+   "source": "https://en.wikipedia.org/wiki/Karakul_(Tajikistan)"
+  },
+  {
+   "id": "darvaza-gas-crater",
+   "name": "Darvaza gas crater",
+   "country": "Turkmenistan",
+   "region": "Ahal Region, Karakum Desert",
+   "lat": 40.2525,
+   "lng": 58.4396,
+   "viewKm": 60,
+   "blurb": "A burning natural gas field that collapsed into a cavern, known as the Door to Hell, with hundreds of gas fires lighting its floor and rim.",
+   "gateway": {
+    "city": "Ashgabat",
+    "country": "Turkmenistan"
+   },
+   "stay": "Darvaza",
+   "source": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+  },
+  {
+   "id": "goreme",
+   "name": "Goreme",
+   "country": "Turkey",
+   "region": "Nevsehir Province, Cappadocia",
+   "lat": 38.64305556,
+   "lng": 34.82888889,
+   "viewKm": 60,
+   "blurb": "A town in Central Anatolia known for its fairy chimneys, eroded rock formations hollowed out in the Middle Ages into churches, houses and underground cities.",
+   "gateway": {
+    "city": "Kayseri",
+    "country": "Turkey"
+   },
+   "stay": "Goreme",
+   "source": "https://en.wikipedia.org/wiki/G%C3%B6reme"
+  },
+  {
+   "id": "spiti-valley",
+   "name": "Spiti Valley",
+   "country": "India",
+   "region": "Himachal Pradesh",
+   "lat": 32.24694444,
+   "lng": 78.05222222,
+   "viewKm": 120,
+   "blurb": "A high-altitude Himalayan region in north-eastern Himachal Pradesh whose name means 'the middle land', between Tibet and India.",
+   "gateway": {
+    "city": "Chandigarh",
+    "country": "India"
+   },
+   "stay": "Kaza",
+   "source": "https://en.wikipedia.org/wiki/Spiti"
+  },
+  {
+   "id": "cherrapunji",
+   "name": "Cherrapunji (Sohra)",
+   "country": "India",
+   "region": "Meghalaya",
+   "lat": 25.284,
+   "lng": 91.721,
+   "viewKm": 60,
+   "blurb": "A town in the East Khasi Hills of Meghalaya, once credited as the wettest place on Earth, with that title now held by nearby Mawsynram.",
+   "gateway": {
+    "city": "Guwahati",
+    "country": "India"
+   },
+   "stay": "Shillong",
+   "source": "https://en.wikipedia.org/wiki/Cherrapunji"
+  },
+  {
+   "id": "majuli",
+   "name": "Majuli",
+   "country": "India",
+   "region": "Assam",
+   "lat": 27,
+   "lng": 94.21666667,
+   "viewKm": 70,
+   "blurb": "The largest river island in Assam, bordered by the Brahmaputra and Subansiri rivers and inhabited by Mising, Deori and Sonowal Kachari communities.",
+   "gateway": {
+    "city": "Jorhat",
+    "country": "India"
+   },
+   "stay": "Kamalabari",
+   "source": "https://en.wikipedia.org/wiki/Majuli"
+  },
+  {
+   "id": "hampi",
+   "name": "Hampi",
+   "country": "India",
+   "region": "Karnataka",
+   "lat": 15.33444444,
+   "lng": 76.46222222,
+   "viewKm": 50,
+   "blurb": "A UNESCO World Heritage Site in Karnataka, mentioned in the Ramayana and the Puranas and still a religious centre with the active Virupaksha Temple.",
+   "gateway": {
+    "city": "Hubli",
+    "country": "India"
+   },
+   "stay": "Hospet",
+   "source": "https://en.wikipedia.org/wiki/Hampi"
+  },
+  {
+   "id": "dholavira",
+   "name": "Dholavira",
+   "country": "India",
+   "region": "Kutch, Gujarat",
+   "lat": 23.88860556,
+   "lng": 70.21363611,
+   "viewKm": 80,
+   "blurb": "An archaeological site in Kutch district, Gujarat, named after a village 1 km to the south and also known locally as Kotada timba.",
+   "gateway": {
+    "city": "Bhuj",
+    "country": "India"
+   },
+   "stay": "Bhachau",
+   "source": "https://en.wikipedia.org/wiki/Dholavira"
+  },
+  {
+   "id": "lake-retba",
+   "name": "Lake Retba (Lac Rose)",
+   "country": "Senegal",
+   "region": "Dakar Region",
+   "lat": 14.83833889,
+   "lng": -17.24482222,
+   "viewKm": 50,
+   "blurb": "A lake about 35 km north-east of Dakar named for its pink water, caused by Dunaliella salina algae, and for salt content of up to 40%.",
+   "gateway": {
+    "city": "Dakar",
+    "country": "Senegal"
+   },
+   "stay": "Niaga",
+   "source": "https://en.wikipedia.org/wiki/Lake_Retba"
+  },
+  {
+   "id": "danakil-depression",
+   "name": "Danakil Depression",
+   "country": "Ethiopia",
+   "region": "Afar Region",
+   "lat": 14.2417,
+   "lng": 40.3,
+   "viewKm": 150,
+   "blurb": "A valley of about 200 by 50 km in the Afar Region, around 125 m below sea level and the third lowest-lying location in Africa.",
+   "gateway": {
+    "city": "Mek'ele",
+    "country": "Ethiopia"
+   },
+   "stay": "Hamed Ela",
+   "source": "https://en.wikipedia.org/wiki/Danakil_Depression"
+  },
+  {
+   "id": "lalibela",
+   "name": "Lalibela",
+   "country": "Ethiopia",
+   "region": "Amhara Region",
+   "lat": 12.03166667,
+   "lng": 39.04111111,
+   "viewKm": 60,
+   "blurb": "A town in the Amhara Region famous for its rock-cut monolithic churches.",
+   "gateway": {
+    "city": "Addis Ababa",
+    "country": "Ethiopia"
+   },
+   "stay": "Lalibela",
+   "source": "https://en.wikipedia.org/wiki/Lalibela"
+  },
+  {
+   "id": "sossusvlei",
+   "name": "Sossusvlei",
+   "country": "Namibia",
+   "region": "Hardap Region, Namib Desert",
+   "lat": -24.73983,
+   "lng": 15.28765,
+   "viewKm": 70,
+   "blurb": "A salt and clay pan surrounded by high red dunes in the southern Namib Desert, within Namib-Naukluft National Park.",
+   "gateway": {
+    "city": "Windhoek",
+    "country": "Namibia"
+   },
+   "stay": "Sesriem",
+   "source": "https://en.wikipedia.org/wiki/Sossusvlei"
+  },
+  {
+   "id": "ennedi-plateau",
+   "name": "Ennedi Plateau",
+   "country": "Chad",
+   "region": "Ennedi-Ouest and Ennedi-Est",
+   "lat": 17.04166667,
+   "lng": 21.86277778,
+   "viewKm": 180,
+   "blurb": "A sandstone bulwark in the middle of the Sahara in north-eastern Chad, shaped by erosion from wind and temperature.",
+   "gateway": {
+    "city": "N'Djamena",
+    "country": "Chad"
+   },
+   "stay": "Fada",
+   "source": "https://en.wikipedia.org/wiki/Ennedi_Plateau"
+  },
+  {
+   "id": "richat-structure",
+   "name": "Richat Structure",
+   "country": "Mauritania",
+   "region": "Adrar Region",
+   "lat": 21.1147,
+   "lng": -11.3943,
+   "viewKm": 100,
+   "blurb": "A prominent circular geological feature on the Adrar Plateau of the Sahara near Ouadane, often called the Eye of Africa.",
+   "gateway": {
+    "city": "Nouakchott",
+    "country": "Mauritania"
+   },
+   "stay": "Ouadane",
+   "source": "https://en.wikipedia.org/wiki/Richat_Structure"
+  },
+  {
+   "id": "tsingy-de-bemaraha",
+   "name": "Tsingy de Bemaraha",
+   "country": "Madagascar",
+   "region": "Melaky Region",
+   "lat": -18.66666667,
+   "lng": 44.75,
+   "viewKm": 100,
+   "blurb": "A strict nature reserve near Madagascar's western coast, listed as a UNESCO World Heritage Site in 1990 for its unique geography and preserved mangrove forests.",
+   "gateway": {
+    "city": "Antananarivo",
+    "country": "Madagascar"
+   },
+   "stay": "Bekopaka",
+   "source": "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve"
+  },
+  {
+   "id": "lencois-maranhenses",
+   "name": "Lencois Maranhenses",
+   "country": "Brazil",
+   "region": "Maranhao",
+   "lat": -2.53333333,
+   "lng": -43.11666667,
+   "viewKm": 120,
+   "blurb": "A national park in Maranhao protected in 1981, with 70 km of coastline and an interior of rolling sand dunes.",
+   "gateway": {
+    "city": "Sao Luis",
+    "country": "Brazil"
+   },
+   "stay": "Barreirinhas",
+   "source": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park"
+  },
+  {
+   "id": "easter-island",
+   "name": "Easter Island (Rapa Nui)",
+   "country": "Chile",
+   "region": "Valparaiso Region, Pacific Ocean",
+   "lat": -27.12,
+   "lng": -109.35,
+   "viewKm": 100,
+   "blurb": "A Chilean island in the southeastern Pacific renowned for its nearly 1,000 extant monumental statues called moai, a UNESCO World Heritage Site since 1995.",
+   "gateway": {
+    "city": "Santiago",
+    "country": "Chile"
+   },
+   "stay": "Hanga Roa",
+   "source": "https://en.wikipedia.org/wiki/Easter_Island"
+  },
+  {
+   "id": "vinicunca",
+   "name": "Vinicunca (Rainbow Mountain)",
+   "country": "Peru",
+   "region": "Cusco Region",
+   "lat": -13.870227,
+   "lng": -71.302951,
+   "viewKm": 60,
+   "blurb": "A mountain in the Andes of Peru, 5,036 m above sea level, reached from Cusco by a two-hour drive and a walk of about 5 km.",
+   "gateway": {
+    "city": "Cusco",
+    "country": "Peru"
+   },
+   "stay": "Pitumarca",
+   "source": "https://en.wikipedia.org/wiki/Vinicunca"
+  },
+  {
+   "id": "kaieteur-falls",
+   "name": "Kaieteur Falls",
+   "country": "Guyana",
+   "region": "Potaro-Siparuni, Kaieteur National Park",
+   "lat": 5.175,
+   "lng": -59.4805,
+   "viewKm": 150,
+   "blurb": "One of the most powerful single-drop waterfalls in the world, 226 m high from its plunge to the first break, on the Potaro River.",
+   "gateway": {
+    "city": "Georgetown",
+    "country": "Guyana"
+   },
+   "stay": "Mahdia",
+   "source": "https://en.wikipedia.org/wiki/Kaieteur_Falls"
+  },
+  {
+   "id": "cano-cristales",
+   "name": "Cano Cristales",
+   "country": "Colombia",
+   "region": "Meta Department, Serrania de la Macarena",
+   "lat": 2.26416667,
+   "lng": -73.79444444,
+   "viewKm": 100,
+   "blurb": "A river in the isolated Serrania de la Macarena range, a tributary of the Guayabero River found in 1969 by a group of cattle farmers.",
+   "gateway": {
+    "city": "Bogota",
+    "country": "Colombia"
+   },
+   "stay": "La Macarena",
+   "source": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales"
+  },
+  {
+   "id": "milford-sound",
+   "name": "Milford Sound (Piopiotahi)",
+   "country": "New Zealand",
+   "region": "Fiordland, Southland",
+   "lat": -44.64805556,
+   "lng": 167.90555556,
+   "viewKm": 80,
+   "blurb": "A fiord in the south west of New Zealand's South Island, within Fiordland National Park, which Rudyard Kipling called the eighth Wonder of the World.",
+   "gateway": {
+    "city": "Queenstown",
+    "country": "New Zealand"
+   },
+   "stay": "Te Anau",
+   "source": "https://en.wikipedia.org/wiki/Milford_Sound"
+  },
+  {
+   "id": "purnululu",
+   "name": "Purnululu (Bungle Bungle Range)",
+   "country": "Australia",
+   "region": "East Kimberley, Western Australia",
+   "lat": -17.46305556,
+   "lng": 128.56416667,
+   "viewKm": 100,
+   "blurb": "A World Heritage national park in the East Kimberley region, about 300 km south of Kununurra, managed as remote wilderness.",
+   "gateway": {
+    "city": "Kununurra",
+    "country": "Australia"
+   },
+   "stay": "Kununurra",
+   "source": "https://en.wikipedia.org/wiki/Purnululu_National_Park"
+  },
+  {
+   "id": "nan-madol",
+   "name": "Nan Madol",
+   "country": "Micronesia",
+   "region": "Pohnpei State",
+   "lat": 6.84194444,
+   "lng": 158.33222222,
+   "viewKm": 60,
+   "blurb": "An archaeological site on Pohnpei, once capital of the Saudeleur dynasty, built in a lagoon from small artificial islands linked by canals.",
+   "gateway": {
+    "city": "Pohnpei",
+    "country": "Micronesia"
+   },
+   "stay": "Kolonia",
+   "source": "https://en.wikipedia.org/wiki/Nan_Madol"
+  },
+  {
+   "id": "mount-yasur",
+   "name": "Mount Yasur",
+   "country": "Vanuatu",
+   "region": "Tafea Province, Tanna Island",
+   "lat": -19.52833333,
+   "lng": 169.44833333,
+   "viewKm": 80,
+   "blurb": "An active volcano on Tanna Island, 361 m high, with a nearly circular summit crater 400 m in diameter.",
+   "gateway": {
+    "city": "Port Vila",
+    "country": "Vanuatu"
+   },
+   "stay": "Lenakel",
+   "source": "https://en.wikipedia.org/wiki/Mount_Yasur"
+  },
+  {
+   "id": "gasadalur",
+   "name": "Gasadalur",
+   "country": "Faeroe Is.",
+   "region": "Vagar, Faroe Islands",
+   "lat": 62.11222222,
+   "lng": -7.43472222,
+   "viewKm": 60,
+   "blurb": "A village on the west side of Vagar with a panoramic view over the island of Mykines, surrounded by the highest mountains on Vagar.",
+   "gateway": {
+    "city": "Vagar",
+    "country": "Faeroe Is."
+   },
+   "stay": "Sorvagur",
+   "source": "https://en.wikipedia.org/wiki/G%C3%A1sadalur"
+  },
+  {
+   "id": "moynaq",
+   "name": "Moynaq (Aral Sea ship graveyard)",
+   "country": "Uzbekistan",
+   "region": "Karakalpakstan",
+   "lat": 43.76666667,
+   "lng": 59.03333333,
+   "viewKm": 120,
+   "blurb": "A former port on the Aral Sea in Karakalpakstan that now lies 150 km from the water in the Aralkum Desert.",
+   "gateway": {
+    "city": "Nukus",
+    "country": "Uzbekistan"
+   },
+   "stay": "Moynaq",
+   "source": "https://en.wikipedia.org/wiki/Moynaq"
+  },
+  {
+   "id": "orkhon-valley",
+   "name": "Orkhon Valley",
+   "country": "Mongolia",
+   "region": "Central Mongolia",
+   "lat": 47.55666667,
+   "lng": 102.83138889,
+   "viewKm": 100,
+   "blurb": "A cultural landscape along the Orkhon River in central Mongolia, some 320 km west of Ulaanbaatar, inscribed by UNESCO for its more than two millennia of nomadic pastoral tradition.",
+   "gateway": {
+    "city": "Ulaanbaatar",
+    "country": "Mongolia"
+   },
+   "stay": "Kharkhorin",
+   "source": "https://en.wikipedia.org/wiki/Orkhon_Valley"
+  },
+  {
+   "id": "bagan",
+   "name": "Bagan",
+   "country": "Myanmar",
+   "region": "Mandalay Region",
+   "lat": 21.1725,
+   "lng": 94.86,
+   "viewKm": 60,
+   "blurb": "A medieval city and UNESCO World Heritage Site that was the capital of the Pagan Kingdom from the 9th to 13th centuries.",
+   "gateway": {
+    "city": "Mandalay",
+    "country": "Myanmar"
+   },
+   "stay": "Nyaung-U",
+   "source": "https://en.wikipedia.org/wiki/Bagan"
+  },
+  {
+   "id": "ushguli",
+   "name": "Ushguli",
+   "country": "Georgia",
+   "region": "Svaneti",
+   "lat": 42.917797,
+   "lng": 43.015672,
+   "viewKm": 60,
+   "blurb": "A community of five medieval villages at the head of the Enguri gorge, one of the highest continuously inhabited settlements in Europe.",
+   "gateway": {
+    "city": "Kutaisi",
+    "country": "Georgia"
+   },
+   "stay": "Mestia",
+   "source": "https://en.wikipedia.org/wiki/Ushguli"
+  },
+  {
+   "id": "raja-ampat",
+   "name": "Raja Ampat Islands",
+   "country": "Indonesia",
+   "region": "Southwest Papua",
+   "lat": -0.2333115,
+   "lng": 130.5078908,
+   "viewKm": 200,
+   "blurb": "An archipelago of over 1,500 small islands off the Bird's Head Peninsula of New Guinea, in the Coral Triangle just south of the equator.",
+   "gateway": {
+    "city": "Sorong",
+    "country": "Indonesia"
+   },
+   "stay": "Waisai",
+   "source": "https://en.wikipedia.org/wiki/Raja_Ampat_Islands"
+  },
+  {
+   "id": "sigiriya",
+   "name": "Sigiriya",
+   "country": "Sri Lanka",
+   "region": "Matale District, Central Province",
+   "lat": 7.95694444,
+   "lng": 80.75972222,
+   "viewKm": 50,
+   "blurb": "An ancient rock fortress near Dambulla dominated by a massive granite column about 180 m high.",
+   "gateway": {
+    "city": "Colombo",
+    "country": "Sri Lanka"
+   },
+   "stay": "Dambulla",
+   "source": "https://en.wikipedia.org/wiki/Sigiriya"
+  },
+  {
+   "id": "lo-manthang",
+   "name": "Lo Manthang (Upper Mustang)",
+   "country": "Nepal",
+   "region": "Mustang District, Gandaki Province",
+   "lat": 29.18305556,
+   "lng": 83.95666667,
+   "viewKm": 100,
+   "blurb": "A rural municipality at the northern end of Mustang district, bordering the Tibet Autonomous Region of China.",
+   "gateway": {
+    "city": "Pokhara",
+    "country": "Nepal"
+   },
+   "stay": "Jomsom",
+   "source": "https://en.wikipedia.org/wiki/Lomanthang_Rural_Municipality"
+  },
+  {
+   "id": "paro-taktsang",
+   "name": "Paro Taktsang (Tiger's Nest)",
+   "country": "Bhutan",
+   "region": "Paro District",
+   "lat": 27.49191111,
+   "lng": 89.36348889,
+   "viewKm": 40,
+   "blurb": "A sacred Vajrayana Buddhist site on a cliffside in the upper Paro valley, one of thirteen Tiger's Nest caves where Padmasambhava practiced.",
+   "gateway": {
+    "city": "Paro",
+    "country": "Bhutan"
+   },
+   "stay": "Paro",
+   "source": "https://en.wikipedia.org/wiki/Paro_Taktsang"
+  },
+  {
+   "id": "zanzibar-stone-town",
+   "name": "Stone Town, Zanzibar",
+   "country": "Tanzania",
+   "region": "Zanzibar Urban/West Region",
+   "lat": -6.1624,
+   "lng": 39.1913,
+   "viewKm": 60,
+   "blurb": "The old part of Zanzibar City, on the western coast of Unguja, also known as Mji Mkongwe, Swahili for 'old town'.",
+   "gateway": {
+    "city": "Zanzibar City",
+    "country": "Tanzania"
+   },
+   "stay": "Stone Town",
+   "source": "https://en.wikipedia.org/wiki/Stone_Town"
+  },
+  {
+   "id": "lake-natron",
+   "name": "Lake Natron",
+   "country": "Tanzania",
+   "region": "Arusha Region",
+   "lat": -2.41666667,
+   "lng": 36,
+   "viewKm": 100,
+   "blurb": "A highly alkaline salt lake in north Ngorongoro District, in the Gregory Rift, and a Ramsar wetland site.",
+   "gateway": {
+    "city": "Arusha",
+    "country": "Tanzania"
+   },
+   "stay": "Engare Sero",
+   "source": "https://en.wikipedia.org/wiki/Lake_Natron"
+  },
+  {
+   "id": "okavango-delta",
+   "name": "Okavango Delta",
+   "country": "Botswana",
+   "region": "North-West District",
+   "lat": -19.4,
+   "lng": 22.9,
+   "viewKm": 180,
+   "blurb": "A vast inland delta in the Kalahari basin and a UNESCO World Heritage Site where floodwater spreads over sandy floodplains and islands instead of reaching the sea.",
+   "gateway": {
+    "city": "Maun",
+    "country": "Botswana"
+   },
+   "stay": "Maun",
+   "source": "https://en.wikipedia.org/wiki/Okavango_Delta"
+  },
+  {
+   "id": "island-of-mozambique",
+   "name": "Island of Mozambique",
+   "country": "Mozambique",
+   "region": "Nampula Province",
+   "lat": -15.03666667,
+   "lng": 40.73277778,
+   "viewKm": 50,
+   "blurb": "A small island off northern Mozambique that was capital of Portuguese East Africa before 1898, now a UNESCO World Heritage Site.",
+   "gateway": {
+    "city": "Nampula",
+    "country": "Mozambique"
+   },
+   "stay": "Mossuril",
+   "source": "https://en.wikipedia.org/wiki/Island_of_Mozambique"
+  },
+  {
+   "id": "lake-assal",
+   "name": "Lake Assal",
+   "country": "Djibouti",
+   "region": "Tadjoura Region",
+   "lat": 11.65,
+   "lng": 42.41666667,
+   "viewKm": 70,
+   "blurb": "A saline crater lake 155 m below sea level in the Afar Triangle, the lowest point on land in Africa.",
+   "gateway": {
+    "city": "Djibouti",
+    "country": "Djibouti"
+   },
+   "stay": "Tadjoura",
+   "source": "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)"
+  },
+  {
+   "id": "band-e-amir",
+   "name": "Band-e Amir",
+   "country": "Afghanistan",
+   "region": "Bamyan Province",
+   "lat": 34.83972222,
+   "lng": 67.23083333,
+   "viewKm": 70,
+   "blurb": "Afghanistan's first national park, protecting a chain of six intensely blue lakes created by natural dams high in the Hindu Kush.",
+   "gateway": {
+    "city": "Kabul",
+    "country": "Afghanistan"
+   },
+   "stay": "Bamyan",
+   "source": "https://en.wikipedia.org/wiki/Band-e_Amir_National_Park"
+  }
+ ]
+}

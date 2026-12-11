@@ -1,0 +1,648 @@
+{
+ "questions": [
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-chile-easter-island-moai",
+   "text": "Where is this island?",
+   "photo": {
+    "file": "q2/geo-chile-easter-island-moai.jpg",
+    "title": "File:Easter Island, Ahu Tongariki (6696298947).jpg",
+    "author": "Arian Zwegers",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Easter_Island,_Ahu_Tongariki_(6696298947).jpg"
+   },
+   "hint": {
+    "text": "One of the most remote inhabited islands on Earth, in the southeastern Pacific Ocean, thousands of kilometres from any continent."
+   },
+   "answer": {
+    "granularity": "point",
+    "countries": [],
+    "admins": [],
+    "points": [
+     {
+      "lat": -27.12,
+      "lng": -109.35,
+      "radiusKm": 350
+     }
+    ]
+   },
+   "dest": {
+    "name": "Easter Island (Ahu Tongariki)",
+    "country": "Chile",
+    "region": "Rapa Nui",
+    "cc": "CL",
+    "lat": -27.12583,
+    "lng": -109.27694,
+    "viewKm": 1200
+   },
+   "explanation": "These are moai of Ahu Tongariki, the largest ahu on Easter Island (Rapa Nui). It has fifteen moai, including one weighing 86 tonnes, the heaviest ever erected on the island, and it was restored after the statues were toppled and a tsunami swept the platform inland. The island is a special territory of Chile; Chile took it over in 1888.",
+   "travel": {
+    "city": "Hanga Roa",
+    "country": "Chile",
+    "stay": "Hanga Roa",
+    "note": "The island is served by Mataveri International Airport near Hanga Roa; check current flight routes before planning."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Ahu Tongariki",
+     "url": "https://en.wikipedia.org/wiki/Ahu_Tongariki"
+    },
+    {
+     "title": "Wikipedia: Easter Island",
+     "url": "https://en.wikipedia.org/wiki/Easter_Island"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-morocco-marrakech-souk",
+   "text": "Which country is this market in?",
+   "photo": {
+    "file": "q2/geo-morocco-marrakech-souk.jpg",
+    "title": "File:Medina souk, Marrakech, Morocco - panoramio (3).jpg",
+    "author": "David Broad",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medina_souk,_Marrakech,_Morocco_-_panoramio_(3).jpg"
+   },
+   "hint": {
+    "text": "A busy market in the walled old city of a red-hued North African city beneath the Atlas Mountains."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Morocco"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Marrakech medina",
+    "country": "Morocco",
+    "region": "Marrakesh-Safi",
+    "cc": "MA",
+    "lat": 31.62583,
+    "lng": -7.98944,
+    "viewKm": 300
+   },
+   "explanation": "The medina of Marrakech grew from a city founded around 1070 as the Almoravid capital. Its red walls, built in 1122-1123, and its red sandstone buildings earned it the nickname the Red City. The medina quarter contains Jemaa el-Fnaa, the main square and market place of the city.",
+   "travel": {
+    "city": "Marrakech",
+    "country": "Morocco",
+    "stay": "Marrakech",
+    "note": "Marrakech has its own airport (RAK); the medina is a short taxi ride away."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Marrakesh",
+     "url": "https://en.wikipedia.org/wiki/Marrakesh"
+    },
+    {
+     "title": "Wikipedia: Jemaa el-Fnaa",
+     "url": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-cuba-havana-vintage-cars",
+   "text": "Which country is this?",
+   "photo": {
+    "file": "q2/geo-cuba-havana-vintage-cars.jpg",
+    "title": "File:Vintage cars in Cuba18.jpg",
+    "author": "Enrico Pighetti",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vintage_cars_in_Cuba18.jpg"
+   },
+   "hint": {
+    "text": "A Caribbean island nation where mid-20th-century American cars are still on the road."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Cuba"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Havana",
+    "country": "Cuba",
+    "region": "La Habana",
+    "cc": "CU",
+    "lat": 23.13594,
+    "lng": -82.35833,
+    "viewKm": 300
+   },
+   "explanation": "The classic American cars parked here are a famous sight in Havana, the capital of Cuba. Old Havana, the original core of the city, was inscribed on the UNESCO World Heritage List in 1982 for its baroque and neoclassical architecture and its fortifications.",
+   "travel": {
+    "city": "Havana",
+    "country": "Cuba",
+    "stay": "Havana",
+    "note": "Fly into Havana (Jose Marti International Airport, HAV)."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Old Havana",
+     "url": "https://en.wikipedia.org/wiki/Old_Havana"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-austria-hallstatt",
+   "text": "Which country is this village in?",
+   "photo": {
+    "file": "q2/geo-austria-hallstatt.jpg",
+    "title": "File:View of Hallstatt waterfront and churches from Hallstätter See.jpg",
+    "author": "David Kernan",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Hallstatt_waterfront_and_churches_from_Hallst%C3%A4tter_See.jpg"
+   },
+   "hint": {
+    "text": "A lakeside village squeezed between water and steep Alpine slopes in German-speaking Central Europe."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Austria"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Hallstatt",
+    "country": "Austria",
+    "region": "Upper Austria",
+    "cc": "AT",
+    "lat": 47.562,
+    "lng": 13.649,
+    "viewKm": 300
+   },
+   "explanation": "Hallstatt lies between the shore of Hallstätter See and the steep Dachstein massif in the Salzkammergut. Salt has been produced here since prehistoric times, and the village gave its name to the Early Iron Age Hallstatt culture. It is part of a UNESCO World Heritage cultural landscape declared in 1997.",
+   "travel": {
+    "city": "Salzburg",
+    "country": "Austria",
+    "stay": "Hallstatt",
+    "note": "Salzburg (SZG) is the nearest major arrival city; Hallstatt itself is a village with no airport."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Hallstatt",
+     "url": "https://en.wikipedia.org/wiki/Hallstatt"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-czechia-prague-old-town",
+   "text": "Which country is this square in?",
+   "photo": {
+    "file": "q2/geo-czechia-prague-old-town.jpg",
+    "title": "File:Prague Old Town Square, Czech Republic - Oct 2010.jpg",
+    "author": "Diliff",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_Old_Town_Square,_Czech_Republic_-_Oct_2010.jpg"
+   },
+   "hint": {
+    "text": "A medieval square in a river city in the heart of Central Europe, dominated by a Gothic tower with a famous astronomical clock."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Czechia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Old Town Square, Prague",
+    "country": "Czechia",
+    "region": "Prague",
+    "cc": "CZ",
+    "lat": 50.0875,
+    "lng": 14.42056,
+    "viewKm": 300
+   },
+   "explanation": "This is Old Town Square in the Old Town of Prague, which is notable for the Astronomical Clock. Prague was the capital of the Kingdom of Bohemia and the residence of several Holy Roman Emperors, and it is known for its Romanesque, Gothic, Renaissance and Baroque architecture.",
+   "travel": {
+    "city": "Prague",
+    "country": "Czechia",
+    "stay": "Prague",
+    "note": "Fly into Prague (PRG); Old Town is in the city centre."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Old Town (Prague)",
+     "url": "https://en.wikipedia.org/wiki/Old_Town_(Prague)"
+    },
+    {
+     "title": "Wikipedia: Prague",
+     "url": "https://en.wikipedia.org/wiki/Prague"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-portugal-lisbon-yellow-tram",
+   "text": "Which country is this?",
+   "photo": {
+    "file": "q2/geo-portugal-lisbon-yellow-tram.jpg",
+    "title": "File:Yellow tram in Lisbon, Portugal.jpg",
+    "author": "Bex Walton from London, England",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_tram_in_Lisbon,_Portugal.jpg"
+   },
+   "hint": {
+    "text": "A hilly Atlantic-facing capital at the south-western edge of mainland Europe, where vintage yellow trams still rattle through old streets."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Portugal"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Lisbon",
+    "country": "Portugal",
+    "region": "Lisbon",
+    "cc": "PT",
+    "lat": 38.72528,
+    "lng": -9.15,
+    "viewKm": 300
+   },
+   "explanation": "Lisbon has had trams since 1873, and its network now has six lines. Among the 63 trams in operation are 45 historic Remodelados and 8 historic Ligeiros.",
+   "travel": {
+    "city": "Lisbon",
+    "country": "Portugal",
+    "stay": "Lisbon",
+    "note": "Fly into Lisbon (LIS); the tram network is in the city."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Trams in Lisbon",
+     "url": "https://en.wikipedia.org/wiki/Trams_in_Lisbon"
+    },
+    {
+     "title": "Wikipedia: Lisbon",
+     "url": "https://en.wikipedia.org/wiki/Lisbon"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-vietnam-ha-long-bay",
+   "text": "Which country is this bay in?",
+   "photo": {
+    "file": "q2/geo-vietnam-ha-long-bay.jpg",
+    "title": "File:Halong Bay in Vietnam.jpg",
+    "author": "Thomas Hirsch / User:Ravn",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg"
+   },
+   "hint": {
+    "text": "Tropical Southeast Asia: thousands of limestone islets rise from sheltered sea water."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Vietnam"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Ha Long Bay",
+    "country": "Vietnam",
+    "region": "Quang Ninh",
+    "cc": "VN",
+    "lat": 20.9,
+    "lng": 107.2,
+    "viewKm": 300
+   },
+   "explanation": "Ha Long Bay in north-eastern Vietnam features thousands of limestone karsts and islets, 1,969 of them in an area of about 1,553 square kilometres. Its name means \"descending dragon\", and it is a UNESCO World Heritage Site.",
+   "travel": {
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "stay": "Ha Long",
+    "note": "Hanoi (HAN) is the practical arrival city; Ha Long city on the bay is reached overland."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: H%E1%BA%A1 Long Bay",
+     "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-myanmar-bagan-temples",
+   "text": "Which country is this?",
+   "photo": {
+    "file": "q2/geo-myanmar-bagan-temples.jpg",
+    "title": "File:A Beautiful Morning.jpg",
+    "author": "Mrsoethuaung",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg"
+   },
+   "hint": {
+    "text": "Mainland Southeast Asia: ancient brick pagodas stud a broad plain, with hot-air balloons drifting overhead at dawn."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Myanmar"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Bagan",
+    "country": "Myanmar",
+    "region": "Mandalay",
+    "cc": "MM",
+    "lat": 21.1725,
+    "lng": 94.86,
+    "viewKm": 400
+   },
+   "explanation": "Bagan was the capital of the Pagan Kingdom from the 9th to 13th centuries. More than 10,000 Buddhist temples, pagodas and monasteries were built on the plain during the kingdom's height, and the remains of over 2,300 survive. It is a UNESCO World Heritage Site.",
+   "travel": {
+    "city": "Yangon",
+    "country": "Myanmar",
+    "stay": "Nyaung-U",
+    "note": "Practical gateway is Yangon or Mandalay, then onward travel to Bagan; Nyaung-U is a town in the Bagan Archaeological Zone. Check current travel advice and flights."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Bagan",
+     "url": "https://en.wikipedia.org/wiki/Bagan"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-india-rajasthan-hawa-mahal",
+   "text": "Which Indian state is this in?",
+   "photo": {
+    "file": "q2/geo-india-rajasthan-hawa-mahal.jpg",
+    "title": "File:Hawa Mahal in Jaipur India.jpg",
+    "author": "Wander-earth",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_in_Jaipur_India.jpg"
+   },
+   "hint": {
+    "text": "A honeycomb-windowed pink sandstone palace in a north-western Indian state."
+   },
+   "answer": {
+    "granularity": "admin",
+    "countries": [],
+    "admins": [
+     {
+      "name": "Rajasthan",
+      "country": "India"
+     }
+    ],
+    "points": []
+   },
+   "dest": {
+    "name": "Hawa Mahal",
+    "country": "India",
+    "region": "Rajasthan",
+    "cc": "IN",
+    "lat": 26.9239,
+    "lng": 75.8267,
+    "viewKm": 500
+   },
+   "explanation": "The Hawa Mahal, or Palace of Winds, in Jaipur was built in 1799 by Maharaja Sawai Pratap Singh from red and pink sandstone. Its honeycomb facade has 953 small windows called jharokhas, which help ventilate the palace and keep it cool in summer.",
+   "travel": {
+    "city": "Jaipur",
+    "country": "India",
+    "stay": "Jaipur",
+    "note": "Jaipur has its own airport (JAI); the Hawa Mahal is in the old city."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Hawa Mahal",
+     "url": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-india-kerala-backwaters",
+   "text": "Which Indian state is this in?",
+   "photo": {
+    "file": "q2/geo-india-kerala-backwaters.jpg",
+    "title": "File:Kerala backwaters, Vembanad Lake, Houseboats, India.jpg",
+    "author": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_backwaters,_Vembanad_Lake,_Houseboats,_India.jpg"
+   },
+   "hint": {
+    "text": "Palm-fringed lagoons and canals running parallel to the Arabian Sea on India's tropical south-west coast."
+   },
+   "answer": {
+    "granularity": "admin",
+    "countries": [],
+    "admins": [
+     {
+      "name": "Kerala",
+      "country": "India"
+     }
+    ],
+    "points": []
+   },
+   "dest": {
+    "name": "Kerala backwaters",
+    "country": "India",
+    "region": "Kerala",
+    "cc": "IN",
+    "lat": 9.86348,
+    "lng": 76.3594,
+    "viewKm": 500
+   },
+   "explanation": "The Kerala backwaters are a network of brackish lagoons, lakes, canals and rivers with more than 900 km of waterways, fed by 38 rivers and stretching along about half the length of the state. Boats once used as living quarters by royalty have been converted into houseboats that serve as floating cottages for tourists.",
+   "travel": {
+    "city": "Kochi",
+    "country": "India",
+    "stay": "Alappuzha",
+    "note": "Kochi (COK) is the usual arrival city; Alappuzha district is part of the backwater region where houseboat trips run."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Kerala backwaters",
+     "url": "https://en.wikipedia.org/wiki/Kerala_backwaters"
+    },
+    {
+     "title": "Wikipedia: Kerala",
+     "url": "https://en.wikipedia.org/wiki/Kerala"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-india-punjab-golden-temple",
+   "text": "Which Indian state is this in?",
+   "photo": {
+    "file": "q2/geo-india-punjab-golden-temple.jpg",
+    "title": "File:Golden Temple, Amritsar 01.jpg",
+    "author": "Bernard Gagnon",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Temple,_Amritsar_01.jpg"
+   },
+   "hint": {
+    "text": "The holiest shrine of Sikhism, a gilded temple on a pool in a north-western Indian state."
+   },
+   "answer": {
+    "granularity": "admin",
+    "countries": [],
+    "admins": [
+     {
+      "name": "Punjab",
+      "country": "India"
+     }
+    ],
+    "points": []
+   },
+   "dest": {
+    "name": "Golden Temple (Harmandir Sahib)",
+    "country": "India",
+    "region": "Punjab",
+    "cc": "IN",
+    "lat": 31.62,
+    "lng": 74.87639,
+    "viewKm": 500
+   },
+   "explanation": "The Golden Temple in Amritsar is the pre-eminent spiritual site of Sikhism. The complex is built around the sanctum and the holy pool called the Amrit Sarovar, and its langar free kitchen serves a vegetarian meal to all visitors. Over 150,000 people visit every day.",
+   "travel": {
+    "city": "Amritsar",
+    "country": "India",
+    "stay": "Amritsar",
+    "note": "Amritsar has an international airport (ATQ); the temple is in the old city."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Golden Temple",
+     "url": "https://en.wikipedia.org/wiki/Golden_Temple"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-croatia-dubrovnik",
+   "text": "Which country is this walled city in?",
+   "photo": {
+    "file": "q2/geo-croatia-dubrovnik.jpg",
+    "title": "File:Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 04.JPG",
+    "author": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_04.JPG"
+   },
+   "hint": {
+    "text": "A walled medieval port with terracotta roofs on the Adriatic coast of southern Europe, once an independent maritime republic."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Croatia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Dubrovnik Old Town",
+    "country": "Croatia",
+    "region": "Dubrovnik-Neretva",
+    "cc": "HR",
+    "lat": 42.64028,
+    "lng": 18.10833,
+    "viewKm": 300
+   },
+   "explanation": "Dubrovnik, historically known as Ragusa, lies in southern Dalmatia on the Adriatic Sea. Between the 14th and 19th centuries it ruled itself as a free maritime state, and UNESCO inscribed its Old City as a World Heritage Site in 1979 for its outstanding medieval architecture and fortifications.",
+   "travel": {
+    "city": "Dubrovnik",
+    "country": "Croatia",
+    "stay": "Dubrovnik",
+    "note": "Dubrovnik has its own airport (DBV); the Old Town is pedestrian-only."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: Dubrovnik",
+     "url": "https://en.wikipedia.org/wiki/Dubrovnik"
+    }
+   ]
+  },
+  {
+   "category": "geoguessr",
+   "revealPhoto": null,
+   "id": "geo-argentina-la-boca",
+   "text": "Which country is this neighbourhood in?",
+   "photo": {
+    "file": "q2/geo-argentina-la-boca.jpg",
+    "title": "File:Calle Caminito in La Boca, Buenos Aires-5.JPG",
+    "author": "Lars Curfs (Grashoofd)",
+    "licence": "CC BY-SA 3.0 nl",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_Caminito_in_La_Boca,_Buenos_Aires-5.JPG"
+   },
+   "hint": {
+    "text": "Brightly painted corrugated-metal houses in an old port district of a South American capital, once settled by Italian immigrants."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Argentina"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "La Boca, Buenos Aires",
+    "country": "Argentina",
+    "region": "Buenos Aires",
+    "cc": "AR",
+    "lat": -34.63556,
+    "lng": -58.36472,
+    "viewKm": 300
+   },
+   "explanation": "La Boca is a neighbourhood of Buenos Aires near the Port of Buenos Aires, where many settlers came from the Italian region of Liguria. It was an important site in the early development of tango, and it is the home of the Boca Juniors football club.",
+   "travel": {
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "stay": "Buenos Aires",
+    "note": "Fly into Buenos Aires (Ezeiza, EZE); La Boca is in the south-east of the city."
+   },
+   "sources": [
+    {
+     "title": "Wikipedia: La Boca",
+     "url": "https://en.wikipedia.org/wiki/La_Boca"
+    }
+   ]
+  }
+ ]
+}

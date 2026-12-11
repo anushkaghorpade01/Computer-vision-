@@ -1,0 +1,474 @@
+{
+  "questions": [
+    {
+      "id": "geo-georgia-ushguli-svaneti",
+      "category": "geoguessr",
+      "text": "Which country is this mountain village of medieval stone defence towers?",
+      "photo": {
+        "file": "q2/geo-georgia-ushguli-svaneti.jpg",
+        "title": "File:Ushguli Georgie.jpg",
+        "author": "Rkoster",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ushguli_Georgie.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A high Caucasus valley, among the highest permanently inhabited settlements in Europe, where families once built stone towers to defend against feuds and avalanches."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Georgia"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Ushguli",
+        "country": "Georgia",
+        "region": "Samegrelo-Zemo Svaneti",
+        "cc": "GE",
+        "lat": 42.9159,
+        "lng": 43.0113,
+        "viewKm": 250
+      },
+      "explanation": "Ushguli is a community of villages in the Upper Svaneti region of the Greater Caucasus, at about 2,100 m among the highest continuously inhabited settlements in Europe. It is known for its Svan towers, medieval stone defensive houses, and is part of a UNESCO World Heritage Site covering Upper Svaneti.",
+      "travel": {
+        "city": "Mestia",
+        "country": "Georgia",
+        "stay": "Mestia",
+        "note": "Fly or take a minibus from Tbilisi to Mestia, then continue by 4x4 to Ushguli; the road is usually open only from late spring to autumn."
+      },
+      "sources": [
+        {
+          "title": "Ushguli - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ushguli"
+        }
+      ]
+    },
+    {
+      "id": "geo-norway-trolltunga",
+      "category": "geoguessr",
+      "text": "Which country is this cliff jutting out above a lake?",
+      "photo": {
+        "file": "q2/geo-norway-trolltunga.jpg",
+        "title": "File:Trolltunga 2.jpg",
+        "author": "Steinar Talmoen",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trolltunga_2.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A rock ledge hanging some 700 m above a long, narrow glacial lake, reached by a hike of about ten hours return in a country famous for its fjords."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Norway"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Trolltunga",
+        "country": "Norway",
+        "region": "Vestland",
+        "cc": "NO",
+        "lat": 60.1242,
+        "lng": 6.74,
+        "viewKm": 200
+      },
+      "explanation": "Trolltunga is a rock formation that sticks out horizontally from a mountain about 700 metres above the north side of lake Ringedalsvatnet in Odda municipality, Norway. The name means 'troll's tongue'. It is reached by a long day hike from Skjeggedal and has become one of Norway's best-known hiking destinations.",
+      "travel": {
+        "city": "Odda",
+        "country": "Norway",
+        "stay": "Odda",
+        "note": "Fly to Bergen and take a bus or drive about 3 hours to Odda; the trailhead at Skjeggedal is a short drive from town."
+      },
+      "sources": [
+        {
+          "title": "Trolltunga - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trolltunga"
+        }
+      ]
+    },
+    {
+      "id": "geo-ethiopia-lalibela-bete-giyorgis",
+      "category": "geoguessr",
+      "text": "Which country is this church carved from a single block of rock?",
+      "photo": {
+        "file": "q2/geo-ethiopia-lalibela-bete-giyorgis.jpg",
+        "title": "File:Bete Giyorgis 03.jpg",
+        "author": "Bernard Gagnon",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_03.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A cross-shaped monolithic church cut downward into volcanic rock in a highland town that is a major pilgrimage site for one of the world's oldest Christian traditions."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Ethiopia"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Church of Saint George, Lalibela",
+        "country": "Ethiopia",
+        "region": "Amhara",
+        "cc": "ET",
+        "lat": 12.0319,
+        "lng": 39.0474,
+        "viewKm": 250
+      },
+      "explanation": "The Church of Saint George (Bete Giyorgis) is one of eleven rock-hewn churches of Lalibela, Ethiopia, dating from about the 12th or 13th century. It was carved downward from the rock in the shape of a cross, so that its roof lies level with the surrounding ground. Lalibela's churches were inscribed as a UNESCO World Heritage Site in 1978.",
+      "travel": {
+        "city": "Lalibela",
+        "country": "Ethiopia",
+        "stay": "Lalibela",
+        "note": "Ethiopian Airlines flies from Addis Ababa to Lalibela Airport, about 25 km from town; the major pilgrimage festival of Genna (Ethiopian Christmas) is in January."
+      },
+      "sources": [
+        {
+          "title": "Church of Saint George, Lalibela - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Church_of_Saint_George,_Lalibela"
+        }
+      ]
+    },
+    {
+      "id": "geo-iran-isfahan-naqsh-e-jahan",
+      "category": "geoguessr",
+      "text": "Which country is this vast royal square lined with two-storey arcades?",
+      "photo": {
+        "file": "q2/geo-iran-isfahan-naqsh-e-jahan.jpg",
+        "title": "File:Naghsh-e Jahan Square.jpg",
+        "author": "Arosha-photo(Reza Sobhani)",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naghsh-e_Jahan_Square.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A 17th-century city square ringed by tiled mosques and a palace, built by the Safavid shah in a city sometimes called 'half of the world' in a Persian proverb."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Iran"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Naqsh-e Jahan Square",
+        "country": "Iran",
+        "region": "Isfahan",
+        "cc": "IR",
+        "lat": 32.6577,
+        "lng": 51.6779,
+        "viewKm": 300
+      },
+      "explanation": "Naqsh-e Jahan Square in Isfahan, Iran, was built between 1598 and 1629 under Shah Abbas I. Measuring about 510 by 165 metres, it is surrounded by buildings of the Safavid era, including the Shah Mosque, the Sheikh Lotfollah Mosque, the Ali Qapu Palace and the Qeysarie Gate of the bazaar. It has been a UNESCO World Heritage Site since 1979.",
+      "travel": {
+        "city": "Isfahan",
+        "country": "Iran",
+        "stay": "Isfahan",
+        "note": "Isfahan has an international airport and is linked to Tehran by train and domestic flights; the square is in the centre of the old city."
+      },
+      "sources": [
+        {
+          "title": "Naqsh-e Jahan Square - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square"
+        }
+      ]
+    },
+    {
+      "id": "geo-montenegro-kotor-bay",
+      "category": "geoguessr",
+      "text": "Which country is this walled port town at the end of a deep bay?",
+      "photo": {
+        "file": "q2/geo-montenegro-kotor-bay.jpg",
+        "title": "File:Kotor and Boka kotorska - view from city wall.jpg",
+        "author": "Pudelek (Marcin Szala)",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kotor_and_Boka_kotorska_-_view_from_city_wall.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A medieval Adriatic town tucked below steep limestone mountains at the end of Europe's southernmost fjord-like inlet, with fortress walls climbing the hillside."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Montenegro"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Kotor",
+        "country": "Montenegro",
+        "region": "Kotor",
+        "cc": "ME",
+        "lat": 42.4247,
+        "lng": 18.7712,
+        "viewKm": 150
+      },
+      "explanation": "Kotor is a coastal town in Montenegro at the innermost point of the Bay of Kotor, one of the most indented parts of the Adriatic Sea. Its old town, with medieval walls climbing the hill of St John, is part of the UNESCO-listed Natural and Culturo-Historical Region of Kotor, inscribed in 1979. The bay is often called Europe's southernmost fjord, though it is geologically a ria, a drowned river canyon.",
+      "travel": {
+        "city": "Tivat",
+        "country": "Montenegro",
+        "stay": "Kotor",
+        "note": "Fly to Tivat (about 10 km away) or Podgorica, or arrive by cruise ship; the old town is compact and pedestrian-only."
+      },
+      "sources": [
+        {
+          "title": "Kotor - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kotor"
+        }
+      ]
+    },
+    {
+      "id": "geo-albania-gjirokaster",
+      "category": "geoguessr",
+      "text": "Which country is this hilltop fortress town with a stone clock tower?",
+      "photo": {
+        "file": "q2/geo-albania-gjirokaster.jpg",
+        "title": "File:Gjirokaster in Albania.jpg",
+        "author": "Julianruizp",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gjirokaster_in_Albania.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A Balkan 'city of stone' with slate-roofed Ottoman-era tower houses beneath a huge castle, in the birthplace of a long-ruling 20th-century communist leader."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Albania"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Gjirokastër Castle",
+        "country": "Albania",
+        "region": "Gjirokastër",
+        "cc": "AL",
+        "lat": 40.0758,
+        "lng": 20.1389,
+        "viewKm": 150
+      },
+      "explanation": "Gjirokastër is a city in southern Albania, built on a hillside in the Drino valley beneath the Gjirokastër Castle. It is noted for its Ottoman-era houses with stone-slab roofs and was inscribed on the UNESCO World Heritage List in 2005 as a rare example of a well-preserved Ottoman town. The castle contains a clock tower, and the Mali i Gjerë range rises behind the city.",
+      "travel": {
+        "city": "Gjirokastër",
+        "country": "Albania",
+        "stay": "Gjirokastër",
+        "note": "Buses run from Tirana (about 4 hours) and from Saranda on the coast, which is also near the Greek border."
+      },
+      "sources": [
+        {
+          "title": "Gjirokastër - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gjirokast%C3%ABr"
+        }
+      ]
+    },
+    {
+      "id": "geo-mali-djenne-great-mosque",
+      "category": "geoguessr",
+      "text": "Which country is this huge mud-brick mosque rising above a market?",
+      "photo": {
+        "file": "q2/geo-mali-djenne-great-mosque.jpg",
+        "title": "File:The Great Clay Mosque in Djenne, Mali.jpg",
+        "author": "Dr. Ondřej Havelka (cestovatel)",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Clay_Mosque_in_Djenne,_Mali.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "The largest mud-brick building in the world, in a trading town on an inland delta of the Niger River on the southern edge of the Sahara; it is re-plastered by the whole community every year."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Mali"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Great Mosque of Djenné",
+        "country": "Mali",
+        "region": "Mopti",
+        "cc": "ML",
+        "lat": 13.9059,
+        "lng": -4.5555,
+        "viewKm": 500
+      },
+      "explanation": "The Great Mosque of Djenné is a large adobe building in the city of Djenné, Mali, in the Inner Niger Delta. The present structure dates from 1907 and stands on the site of an earlier mosque, in the Sudano-Sahelian style. It is considered one of the largest mud-brick buildings in the world, and Djenné was inscribed as a UNESCO World Heritage Site in 1988.",
+      "travel": {
+        "city": "Djenné",
+        "country": "Mali",
+        "stay": "Djenné",
+        "note": "Travel is difficult and many governments advise against travel to much of Mali; check current official travel advice before planning any visit."
+      },
+      "sources": [
+        {
+          "title": "Great Mosque of Djenné - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+        }
+      ]
+    },
+    {
+      "id": "geo-brazil-lencois-maranhenses",
+      "category": "geoguessr",
+      "text": "Which country is this field of white dunes dotted with turquoise lagoons?",
+      "photo": {
+        "file": "q2/geo-brazil-lencois-maranhenses.jpg",
+        "title": "File:Parque Nacional dos Lençóis Maranhenses Paulo Cattelan (03).jpg",
+        "author": "Paulo Cattelan",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_dos_Lençóis_Maranhenses_Paulo_Cattelan_(03).jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A coastal dune field in the north-east of a South American giant, where seasonal rains fill the hollows between white sand ridges with fresh water."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Brazil"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Lençóis Maranhenses National Park",
+        "country": "Brazil",
+        "region": "Maranhão",
+        "cc": "BR",
+        "lat": -2.5,
+        "lng": -43.1,
+        "viewKm": 400
+      },
+      "explanation": "Lençóis Maranhenses National Park is in the state of Maranhão in north-eastern Brazil. It consists of large, white sand dunes with seasonal freshwater lagoons that form from rainwater between roughly January and June. The name means 'bed sheets of Maranhão', after the way the dunes look from above.",
+      "travel": {
+        "city": "Barreirinhas",
+        "country": "Brazil",
+        "stay": "Barreirinhas",
+        "note": "Fly to São Luís and travel about 4 hours by road to Barreirinhas, the usual gateway; lagoons are fullest around June and July."
+      },
+      "sources": [
+        {
+          "title": "Lençóis Maranhenses National Park - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park"
+        }
+      ]
+    },
+    {
+      "id": "geo-australia-kata-tjuta",
+      "category": "geoguessr",
+      "text": "Which country are these huge red domed rocks in?",
+      "photo": {
+        "file": "q2/geo-australia-kata-tjuta.jpg",
+        "title": "File:Lascar Kata Tjuta (The Olgas) (4563011892).jpg",
+        "author": "Jorge Láscar from Australia",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lascar_Kata_Tjuta_(The_Olgas)_(4563011892).jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A cluster of rounded rock domes in the arid interior, a short drive from a far more famous monolith, sacred to the local Anangu people."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Australia"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Kata Tjuta",
+        "country": "Australia",
+        "region": "Northern Territory",
+        "cc": "AU",
+        "lat": -25.3,
+        "lng": 130.72,
+        "viewKm": 500
+      },
+      "explanation": "Kata Tjuta, also known as the Olgas, is a group of large domed rock formations in the Northern Territory of Australia, about 360 km south-west of Alice Springs. It lies in Uluru-Kata Tjuta National Park, roughly 25 km west of Uluru, and is sacred to the Anangu. The name means 'many heads' in the Pitjantjatjara language.",
+      "travel": {
+        "city": "Yulara",
+        "country": "Australia",
+        "stay": "Yulara",
+        "note": "Fly to Ayers Rock (Connellan) Airport at Yulara, the resort village; Kata Tjuta is about 50 km by road."
+      },
+      "sources": [
+        {
+          "title": "Kata Tjuta - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kata_Tjuta"
+        }
+      ]
+    },
+    {
+      "id": "geo-srilanka-sigiriya",
+      "category": "geoguessr",
+      "text": "Which country is this ancient rock fortress with giant stone lion paws at its entrance?",
+      "photo": {
+        "file": "q2/geo-srilanka-sigiriya.jpg",
+        "title": "File:Lion Rock - Sigiriya, Sri Lanka.jpg",
+        "author": "TravelingOtter",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_Rock_-_Sigiriya,_Sri_Lanka.jpg"
+      },
+      "revealPhoto": null,
+      "hint": {
+        "text": "A 5th-century palace-fortress on top of a towering rock on an island south-east of the Indian subcontinent, once entered through the mouth of a giant lion."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Sri Lanka"
+        ],
+        "admins": [],
+        "points": []
+      },
+      "dest": {
+        "name": "Sigiriya",
+        "country": "Sri Lanka",
+        "region": "Central Province",
+        "cc": "LK",
+        "lat": 7.957,
+        "lng": 80.76,
+        "viewKm": 150
+      },
+      "explanation": "Sigiriya is an ancient rock fortress in the Central Province of Sri Lanka, built on a granite column nearly 200 metres high. King Kashyapa had a palace built on top around the 5th century AD, and the entrance was once a gigantic lion, of which only the paws remain. It was inscribed as a UNESCO World Heritage Site in 1982.",
+      "travel": {
+        "city": "Dambulla",
+        "country": "Sri Lanka",
+        "stay": "Sigiriya",
+        "note": "Fly to Colombo and travel about 4 hours by road; start early to climb before the heat and the crowds."
+      },
+      "sources": [
+        {
+          "title": "Sigiriya - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sigiriya"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "questions": [
+    {
+      "id": "food-ethiopia-injera",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-ethiopia-injera.jpg",
+        "title": "File:Ethiopian vegetarian food plate at a restaurant, Paris, December 2024.jpg",
+        "author": "Suyash Dwivedi",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethiopian_vegetarian_food_plate_at_a_restaurant,_Paris,_December_2024.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-ethiopia-injera-reveal.jpg",
+        "title": "File:Meskel Square, Addis Ababa.jpg",
+        "author": "Radosław Botev",
+        "licence": "CC BY 3.0 pl",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meskel_Square,_Addis_Ababa.jpg"
+      },
+      "hint": {
+        "text": "A sour, spongy, fermented flatbread made from a tiny cereal grain called teff; it doubles as plate and spoon for spicy stews. Look to a highland corner of the Horn of Africa."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Ethiopia",
+          "Eritrea"
+        ]
+      },
+      "dest": {
+        "name": "Addis Ababa",
+        "country": "Ethiopia",
+        "region": "Addis Ababa",
+        "cc": "ET",
+        "lat": 9.0358,
+        "lng": 38.7525,
+        "viewKm": 900
+      },
+      "explanation": "Injera is a sour, fermented, pancake-like flatbread with a slightly spongy texture, traditionally made from teff flour. It is a staple in Ethiopia and, like bread or rice elsewhere, is central to the dining process in Amhara society; it is mostly consumed in Ethiopia and Eritrea, which is why both are accepted here.",
+      "travel": {
+        "city": "Addis Ababa",
+        "country": "Ethiopia",
+        "stay": "Addis Ababa",
+        "note": "Bole International Airport (ADD) is the main international gateway."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Injera",
+          "url": "https://en.wikipedia.org/wiki/Injera"
+        }
+      ]
+    },
+    {
+      "id": "food-morocco-tagine",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-morocco-tagine.jpg",
+        "title": "File:Moroccan tagine.jpg",
+        "author": "Khammal92",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_tagine.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-morocco-tagine-reveal.jpg",
+        "title": "File:Jemaa el-Fnaa Marrakech at sunset.jpg",
+        "author": "Herokk",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg"
+      },
+      "hint": {
+        "text": "A slow-braised stew named after the cone-lidded clay pot it cooks in, often with preserved lemon, olives and warm spices. Think of the western end of North Africa."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Morocco",
+          "Algeria",
+          "Tunisia"
+        ]
+      },
+      "dest": {
+        "name": "Marrakesh",
+        "country": "Morocco",
+        "region": "Marrakesh-Safi",
+        "cc": "MA",
+        "lat": 31.63,
+        "lng": -8.0089,
+        "viewKm": 900
+      },
+      "explanation": "A tagine (or tajine) is a Maghrebi stew named for the earthenware pot in which it is cooked; the cone-shaped lid returns condensation so the food braises in minimal water. The cone-lidded pot is said to have originated in Tafraout, Morocco, and Algerian and Moroccan tagines are both slow-cooked stews of meat, poultry or fish with vegetables or fruit (Tunisia has its own lidless tagine), so all three Maghreb countries are accepted.",
+      "travel": {
+        "city": "Marrakesh",
+        "country": "Morocco",
+        "stay": "Marrakesh",
+        "note": "Marrakesh Menara Airport (RAK) has direct European flights; Casablanca is the main national hub."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Tajine",
+          "url": "https://en.wikipedia.org/wiki/Tajine"
+        }
+      ]
+    },
+    {
+      "id": "food-senegal-jollof",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-senegal-jollof.jpg",
+        "title": "File:JOLLOF RICE WITH CHICKEN.jpg",
+        "author": "DromoTetteh",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:JOLLOF_RICE_WITH_CHICKEN.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-senegal-jollof-reveal.jpg",
+        "title": "File:Dakar skyline da gorè.jpg",
+        "author": "Vincenzo Fotoguru Iaconianni",
+        "licence": "CC BY-SA 2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakar_skyline_da_gor%C3%A8.jpg"
+      },
+      "hint": {
+        "text": "A one-pot rice dish cooked in a rich tomato, pepper and onion base, often served with fried chicken; several West African nations playfully argue over who makes it best."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Senegal",
+          "Nigeria",
+          "Ghana",
+          "Gambia"
+        ]
+      },
+      "dest": {
+        "name": "Dakar",
+        "country": "Senegal",
+        "region": "Dakar",
+        "cc": "SN",
+        "lat": 14.6928,
+        "lng": -17.4467,
+        "viewKm": 1500
+      },
+      "explanation": "Jollof rice is described as a rice dish from Senegal, made in one pot with tomatoes, chilis, onions and spices. Its origins are traced to the area of the Jolof (Wolof) Empire, covering parts of modern Senegal and The Gambia, where the original dish was thieboudienne. Nigeria and Ghana now compete in a friendly rivalry known as the \"Jollof wars\", so Senegal, Nigeria, Ghana and The Gambia are all accepted.",
+      "travel": {
+        "city": "Dakar",
+        "country": "Senegal",
+        "stay": "Dakar",
+        "note": "Blaise Diagne International Airport (DSS) serves Dakar; Lagos (LOS) and Accra (ACC) are the gateways for Nigeria and Ghana."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Jollof rice",
+          "url": "https://en.wikipedia.org/wiki/Jollof_rice"
+        }
+      ]
+    },
+    {
+      "id": "food-india-hyderabadi-biryani",
+      "category": "cuisine",
+      "text": "Which Indian state or region is this famous regional rice dish named after?",
+      "photo": {
+        "file": "q2/food-india-hyderabadi-biryani.jpg",
+        "title": "File:Hyderabadi Dum Ki Biryani.JPG",
+        "author": "Miansari66",
+        "licence": "CC0",
+        "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyderabadi_Dum_Ki_Biryani.JPG"
+      },
+      "revealPhoto": {
+        "file": "q2/food-india-hyderabadi-biryani-reveal.jpg",
+        "title": "File:Charminar-Hyderabad-Monument.jpg",
+        "author": "Rashid Jorvee",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charminar-Hyderabad-Monument.jpg"
+      },
+      "hint": {
+        "text": "Fragrant basmati rice layered with marinated meat and slow-cooked in a sealed pot (\"dum\" style). It was perfected in the royal kitchens of the Nizams, rulers of a southern Indian city."
+      },
+      "answer": {
+        "granularity": "admin",
+        "countries": [
+          "India"
+        ],
+        "admins": [
+          {
+            "name": "Telangana",
+            "country": "India"
+          }
+        ]
+      },
+      "dest": {
+        "name": "Hyderabad",
+        "country": "India",
+        "region": "Telangana",
+        "cc": "IN",
+        "lat": 17.3617,
+        "lng": 78.4747,
+        "viewKm": 600
+      },
+      "explanation": "Hyderabadi biryani is a style of biryani originating from Hyderabad, made with basmati rice and meat (mostly goat). It came out of the kitchens of the Nizams of Hyderabad, combining Hyderabadi and Mughlai traditions, and is so famous it is considered synonymous with the city, which is the capital of the state of Telangana.",
+      "travel": {
+        "city": "Hyderabad",
+        "country": "India",
+        "stay": "Hyderabad",
+        "note": "Rajiv Gandhi International Airport (HYD) serves the city."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Hyderabadi biryani",
+          "url": "https://en.wikipedia.org/wiki/Hyderabadi_biryani"
+        },
+        {
+          "title": "Wikipedia: Hyderabad, Telangana",
+          "url": "https://en.wikipedia.org/wiki/Hyderabad,_Telangana"
+        }
+      ]
+    },
+    {
+      "id": "food-singapore-laksa",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-singapore-laksa.jpg",
+        "title": "File:Bowl of Katong Laksa.jpg",
+        "author": "JaventheAlderick",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_Katong_Laksa.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-singapore-laksa-reveal.jpg",
+        "title": "File:Colorful shophouses in Koon Seng Road, Singapore.jpg",
+        "author": "Basile Morin",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_shophouses_in_Koon_Seng_Road,_Singapore.jpg"
+      },
+      "hint": {
+        "text": "A spicy noodle soup in a rich coconut-curry or tamarind-soured broth with prawns or fish; it grew out of Peranakan Chinese cooking in tropical Southeast Asia."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Singapore",
+          "Malaysia",
+          "Indonesia"
+        ]
+      },
+      "dest": {
+        "name": "Singapore",
+        "country": "Singapore",
+        "region": "Singapore",
+        "cc": "SG",
+        "lat": 1.2833,
+        "lng": 103.8333,
+        "viewKm": 600
+      },
+      "explanation": "Laksa is a spicy noodle dish popular in Southeast Asia, usually served with thick rice noodles and toppings such as chicken, prawns or fish in a spicy coconut-curry soup or a broth soured with tamarind. It originated in Peranakan Chinese cuisine and is commonly served in Singapore, Indonesia and Malaysia; the bowl pictured is Katong laksa from Singapore.",
+      "travel": {
+        "city": "Singapore",
+        "country": "Singapore",
+        "stay": "Singapore",
+        "note": "Changi Airport (SIN) is one of Asia's major hubs; Kuala Lumpur (KUL) is the gateway for Malaysia."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Laksa",
+          "url": "https://en.wikipedia.org/wiki/Laksa"
+        }
+      ]
+    },
+    {
+      "id": "food-indonesia-nasi-goreng",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-indonesia-nasi-goreng.jpg",
+        "title": "File:Nasi goreng indonesia.jpg",
+        "author": "Helito",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nasi_goreng_indonesia.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-indonesia-nasi-goreng-reveal.jpg",
+        "title": "File:Skyline of Kuningan Area, Jakarta.jpg",
+        "author": "Muhammad Rasyid Prabowo",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_of_Kuningan_Area,_Jakarta.jpg"
+      },
+      "hint": {
+        "text": "Fried rice seasoned with sweet soy sauce, shallots and shrimp paste, often topped with a fried egg and prawn crackers; sold from street carts across the islands and peninsula of Southeast Asia."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Indonesia",
+          "Malaysia",
+          "Singapore",
+          "Brunei"
+        ]
+      },
+      "dest": {
+        "name": "Jakarta",
+        "country": "Indonesia",
+        "region": "Jakarta",
+        "cc": "ID",
+        "lat": -6.18,
+        "lng": 106.83,
+        "viewKm": 1500
+      },
+      "explanation": "Nasi goreng (Indonesian and Malay for \"fried rice\") is pre-cooked rice stir-fried with sweet soy sauce, shallots, garlic, shrimp paste, tamarind and chilli, and is widely eaten in Indonesia, Malaysia, Singapore, Brunei and southern Thailand. It is regarded as a national dish of Indonesia, while Malaysia officially recognises it as part of its national culinary heritage, so the neighbouring countries are accepted too.",
+      "travel": {
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "stay": "Jakarta",
+        "note": "Soekarno-Hatta International Airport (CGK) serves Jakarta; Bali (DPS) is the other major gateway."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Nasi goreng",
+          "url": "https://en.wikipedia.org/wiki/Nasi_goreng"
+        }
+      ]
+    },
+    {
+      "id": "food-korea-kimchi",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-korea-kimchi.jpg",
+        "title": "File:Korean cuisine-Kimchi-08.jpg",
+        "author": "Jeremy Keith",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi-08.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-korea-kimchi-reveal.jpg",
+        "title": "File:Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg",
+        "author": "Frank Schulenburg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg"
+      },
+      "hint": {
+        "text": "Salted, fermented cabbage or radish seasoned with chili, garlic and ginger, eaten with almost every meal; whole villages traditionally made huge batches together in late autumn."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "South Korea",
+          "North Korea"
+        ]
+      },
+      "dest": {
+        "name": "Seoul",
+        "country": "South Korea",
+        "region": "Seoul",
+        "cc": "KR",
+        "lat": 37.56,
+        "lng": 126.99,
+        "viewKm": 600
+      },
+      "explanation": "Kimchi is a traditional Korean side dish of salted and fermented vegetables, most often Chinese cabbage or Korean radish, seasoned with gochugaru (chili powder), spring onion, garlic, ginger and salted seafood. It is eaten with almost every Korean meal, and kimchi-related traditions have been inscribed on UNESCO's intangible heritage list by both South Korea (kimjang, 2013) and North Korea.",
+      "travel": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "stay": "Seoul",
+        "note": "Incheon International Airport (ICN) is the main gateway; South Korea is the practical destination for visitors."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Kimchi",
+          "url": "https://en.wikipedia.org/wiki/Kimchi"
+        }
+      ]
+    },
+    {
+      "id": "food-china-dim-sum",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-china-dim-sum.jpg",
+        "title": "File:Dim Sum Breakfast.jpg",
+        "author": "afterdog",
+        "licence": "CC0",
+        "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dim_Sum_Breakfast.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-china-dim-sum-reveal.jpg",
+        "title": "File:Canton Tower 20241027.jpg",
+        "author": "Tim Wu",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027.jpg"
+      },
+      "hint": {
+        "text": "Bite-sized dishes served in bamboo steamer baskets alongside tea at brunch time; the style is most closely associated with Cantonese cooking in a huge East Asian country's south."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "China",
+          "Hong Kong"
+        ]
+      },
+      "dest": {
+        "name": "Guangzhou",
+        "country": "China",
+        "region": "Guangdong",
+        "cc": "CN",
+        "lat": 23.13,
+        "lng": 113.26,
+        "viewKm": 1500
+      },
+      "explanation": "Dim sum is a large range of small Chinese dishes traditionally eaten in restaurants for brunch, and most modern dim sum is associated with Cantonese cuisine. Around the tenth century, as commerce grew in Canton (Guangzhou), people frequented teahouses for small portions with tea, which evolved into today's yum cha. The photo was taken in Hong Kong, so Hong Kong is accepted alongside China.",
+      "travel": {
+        "city": "Guangzhou",
+        "country": "China",
+        "stay": "Guangzhou",
+        "note": "Guangzhou Baiyun International Airport (CAN); Hong Kong (HKG) is a nearby alternative gateway."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Dim sum",
+          "url": "https://en.wikipedia.org/wiki/Dim_sum"
+        }
+      ]
+    },
+    {
+      "id": "food-uk-fish-and-chips",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-uk-fish-and-chips.jpg",
+        "title": "File:Fish and chips plate with peas.jpg",
+        "author": "Grendelkhan",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_plate_with_peas.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-uk-fish-and-chips-reveal.jpg",
+        "title": "File:Tower Bridge from London City Hall 2015.jpg",
+        "author": "Colin",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_London_City_Hall_2015.jpg"
+      },
+      "hint": {
+        "text": "Battered, deep-fried white fish with thick-cut chips, often with mushy peas, a lemon wedge and tartare sauce; a classic takeaway of an island nation's seaside towns."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      "dest": {
+        "name": "London",
+        "country": "United Kingdom",
+        "region": "England",
+        "cc": "GB",
+        "lat": 51.5072,
+        "lng": -0.1275,
+        "viewKm": 700
+      },
+      "explanation": "Fish and chips is a hot dish of battered, fried fish served with chips, often considered the national dish of the United Kingdom, and it originated in England in the 19th century. Fish-and-chip shops first appeared in the 1860s and by 1910 there were over 25,000 in the UK; it was one of the few foods not rationed during the two World Wars. This plate was photographed in Scotland.",
+      "travel": {
+        "city": "London",
+        "country": "United Kingdom",
+        "stay": "London",
+        "note": "Heathrow (LHR) is the main international gateway."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Fish and chips",
+          "url": "https://en.wikipedia.org/wiki/Fish_and_chips"
+        }
+      ]
+    },
+    {
+      "id": "food-austria-wiener-schnitzel",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-austria-wiener-schnitzel.jpg",
+        "title": "File:Wiener Schnitzel vom Kalb im Bellaria Wien.jpg",
+        "author": "Dr. Bernd Gross",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Schnitzel_vom_Kalb_im_Bellaria_Wien.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-austria-wiener-schnitzel-reveal.jpg",
+        "title": "File:Wien - Stephansplatz - View NNE on Stephansdom.jpg",
+        "author": "Txllxt TxllxT",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansplatz_-_View_NNE_on_Stephansdom.jpg"
+      },
+      "hint": {
+        "text": "A thin, breaded and pan-fried veal cutlet served with a lemon wedge; its German name literally refers to a famous imperial capital of Central Europe."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Austria"
+        ]
+      },
+      "dest": {
+        "name": "Vienna",
+        "country": "Austria",
+        "region": "Vienna",
+        "cc": "AT",
+        "lat": 48.2083,
+        "lng": 16.3725,
+        "viewKm": 400
+      },
+      "explanation": "Wiener schnitzel (\"Viennese cutlet\") is a thin, breaded, pan-fried veal cutlet, one of the best-known specialities of Viennese cuisine and one of the national dishes of Austria. The name Wiener Schnitzel first appears in the 19th century, with the first known mention in a cookbook from 1831.",
+      "travel": {
+        "city": "Vienna",
+        "country": "Austria",
+        "stay": "Vienna",
+        "note": "Vienna International Airport (VIE); trains from Munich, Prague and Budapest are also straightforward."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Wiener schnitzel",
+          "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel"
+        }
+      ]
+    },
+    {
+      "id": "food-belgium-waffles",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-belgium-waffles.jpg",
+        "title": "File:Belgian Wafels near Manneke Pis - panoramio.jpg",
+        "author": "Sira611",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belgian_Wafels_near_Manneke_Pis_-_panoramio.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-belgium-waffles-reveal.jpg",
+        "title": "File:Grand-Place, Brussels - panorama, June 2018.jpg",
+        "author": "Celuici",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg"
+      },
+      "hint": {
+        "text": "Golden grid-patterned waffles piled with cream, strawberries and chocolate sauce at a street stall in a Western European capital; this country has more than a dozen regional waffle varieties."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Belgium"
+        ]
+      },
+      "dest": {
+        "name": "Brussels",
+        "country": "Belgium",
+        "region": "Brussels",
+        "cc": "BE",
+        "lat": 50.8467,
+        "lng": 4.3525,
+        "viewKm": 250
+      },
+      "explanation": "Waffles are eaten throughout the world, particularly in Belgium, which has over a dozen regional varieties. The stall pictured sells waffles with cream, fruit and chocolate near the Manneken Pis statue in Brussels.",
+      "travel": {
+        "city": "Brussels",
+        "country": "Belgium",
+        "stay": "Brussels",
+        "note": "Brussels Airport (BRU); Eurostar and Thalys trains connect Brussels to London, Paris and Amsterdam."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Waffle",
+          "url": "https://en.wikipedia.org/wiki/Waffle"
+        }
+      ]
+    },
+    {
+      "id": "food-switzerland-fondue",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-switzerland-fondue.jpg",
+        "title": "File:Swiss cheese fondue.JPG",
+        "author": "Brücke-Osteuropa",
+        "licence": "CC0",
+        "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG"
+      },
+      "revealPhoto": {
+        "file": "q2/food-switzerland-fondue-reveal.jpg",
+        "title": "File:Matterhorn as seen from Zermatt, Wallis, Switzerland, 2012 August.jpg",
+        "author": "Ximonic (Simo Räsänen)",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn_as_seen_from_Zermatt,_Wallis,_Switzerland,_2012_August.jpg"
+      },
+      "hint": {
+        "text": "A communal pot of melted cheese and wine kept warm over a small burner, into which diners dip bread cubes on long forks. A national cheese union promoted it as a national dish in the 1930s."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Switzerland"
+        ]
+      },
+      "dest": {
+        "name": "Bern",
+        "country": "Switzerland",
+        "region": "Bern",
+        "cc": "CH",
+        "lat": 46.948,
+        "lng": 7.4475,
+        "viewKm": 300
+      },
+      "explanation": "Fondue is a Swiss dish of melted cheese and wine served in a communal pot over a portable stove and eaten by dipping bread on long-stemmed forks. The Swiss Cheese Union promoted it as a Swiss national dish in the 1930s to increase cheese consumption. The photo was taken in a restaurant in Geneva.",
+      "travel": {
+        "city": "Zurich",
+        "country": "Switzerland",
+        "stay": "Bern",
+        "note": "Zurich Airport (ZRH) and Geneva Airport (GVA) are the main gateways; Swiss trains reach Bern easily."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Fondue",
+          "url": "https://en.wikipedia.org/wiki/Fondue"
+        }
+      ]
+    },
+    {
+      "id": "food-hungary-goulash",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-hungary-goulash.jpg",
+        "title": "File:Goulash in Budapest.jpg",
+        "author": "Asif Masimov",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goulash_in_Budapest.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-hungary-goulash-reveal.jpg",
+        "title": "File:Hungarian Parliament Building 2023-9.jpg",
+        "author": "Pierre Blaché",
+        "licence": "CC0",
+        "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg"
+      },
+      "hint": {
+        "text": "A paprika-spiced stew of meat and vegetables traditionally cooked outdoors in a hanging kettle; it started as food for shepherds of Central Europe and is now a national symbol."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Hungary"
+        ]
+      },
+      "dest": {
+        "name": "Budapest",
+        "country": "Hungary",
+        "region": "Budapest",
+        "cc": "HU",
+        "lat": 47.4925,
+        "lng": 19.0514,
+        "viewKm": 400
+      },
+      "explanation": "Goulash is a meal of meat and vegetables seasoned with paprika. Originating in Hungary, it is one of the national dishes of Hungary and a symbol of the country, and its origins may be traced back to stews eaten by Hungarian shepherds as far back as the 10th century. Earlier versions had no paprika, which only reached Europe in the 16th century.",
+      "travel": {
+        "city": "Budapest",
+        "country": "Hungary",
+        "stay": "Budapest",
+        "note": "Budapest Ferenc Liszt International Airport (BUD)."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Goulash",
+          "url": "https://en.wikipedia.org/wiki/Goulash"
+        }
+      ]
+    },
+    {
+      "id": "food-portugal-pastel-de-nata",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-portugal-pastel-de-nata.jpg",
+        "title": "File:Pastel de nata septembre 2015.jpg",
+        "author": "Photo Claude TRUONG-NGOC",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-portugal-pastel-de-nata-reveal.jpg",
+        "title": "File:Lisbon Torre de Belém BW 2018-10-03 16-33-21.jpg",
+        "author": "Berthold Werner",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisbon_Torre_de_Bel%C3%A9m_BW_2018-10-03_16-33-21.jpg"
+      },
+      "hint": {
+        "text": "Small flaky egg-custard tarts with a blistered, caramelised top, dusted with cinnamon; traditionally linked to monks of a monastery in a riverside district of a southwestern European capital."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Portugal"
+        ]
+      },
+      "dest": {
+        "name": "Lisbon",
+        "country": "Portugal",
+        "region": "Lisbon",
+        "cc": "PT",
+        "lat": 38.75,
+        "lng": -9.15,
+        "viewKm": 500
+      },
+      "explanation": "Pastel de nata is a Portuguese egg custard tart pastry, optionally dusted with cinnamon. It is traditionally attributed to the monks of the Jeronimos Monastery in Belem, Lisbon, and after the monastery closed in 1837 a nearby sugar refinery began selling the pastries, a business that continues today.",
+      "travel": {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "stay": "Lisbon",
+        "note": "Humberto Delgado Airport (LIS) serves Lisbon."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Pastel de nata",
+          "url": "https://en.wikipedia.org/wiki/Pastel_de_nata"
+        }
+      ]
+    },
+    {
+      "id": "food-venezuela-arepa",
+      "category": "cuisine",
+      "text": "Which country is this dish traditionally associated with?",
+      "photo": {
+        "file": "q2/food-venezuela-arepa.jpg",
+        "title": "File:Arepas (1190640108).jpg",
+        "author": "Gary Stevens",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepas_(1190640108).jpg"
+      },
+      "revealPhoto": {
+        "file": "q2/food-venezuela-arepa-reveal.jpg",
+        "title": "File:Panoramic View of Caracas.jpg",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Caracas.jpg"
+      },
+      "hint": {
+        "text": "Round flatbreads of ground maize dough, griddled and often split and stuffed with cheese or meat; eaten in northern South America since before European contact."
+      },
+      "answer": {
+        "granularity": "country",
+        "countries": [
+          "Venezuela",
+          "Colombia"
+        ]
+      },
+      "dest": {
+        "name": "Caracas",
+        "country": "Venezuela",
+        "region": "Distrito Capital",
+        "cc": "VE",
+        "lat": 10.5061,
+        "lng": -66.9144,
+        "viewKm": 900
+      },
+      "explanation": "An arepa is a flatbread made of ground maize dough that may be stuffed with a filling, eaten in northern parts of South America since pre-Columbian times. It is notable primarily in the cuisine of Colombia and Venezuela, which is why both countries are accepted, though it is also present in Bolivia, Ecuador and Central America.",
+      "travel": {
+        "city": "Caracas",
+        "country": "Venezuela",
+        "stay": "Caracas",
+        "note": "Simon Bolivar International Airport (CCS) at Maiquetia serves Caracas; check current travel advisories before planning."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Arepa",
+          "url": "https://en.wikipedia.org/wiki/Arepa"
+        }
+      ]
+    }
+  ]
+}

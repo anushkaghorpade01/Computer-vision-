@@ -1,0 +1,3572 @@
+{
+ "version": 1,
+ "convention": "195-country convention: 193 UN member states + 2 UN non-member observer states (Holy See/Vatican City and State of Palestine). counts=true only for those 195; territories, dependencies and disputed/partially recognised entities (Taiwan, Kosovo, Western Sahara, Somaliland, N. Cyprus, Greenland, Hong Kong, ...) are counts=false and tracked separately.",
+ "asOf": {
+  "population": "2025"
+ },
+ "countries": {
+  "Zimbabwe": {
+   "iso2": "ZW",
+   "iso3": "ZWE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 16950795,
+   "languages": [
+    "Chibarwe",
+    "English",
+    "Kalanga",
+    "Khoisan",
+    "Ndau",
+    "Northern Ndebele",
+    "Chewa",
+    "Shona",
+    "Sotho",
+    "Tonga",
+    "Tswana",
+    "Tsonga",
+    "Venda",
+    "Xhosa",
+    "Zimbabwean Sign Language"
+   ],
+   "currencies": [
+    "BWP",
+    "CNY",
+    "EUR",
+    "GBP",
+    "INR",
+    "JPY",
+    "USD",
+    "ZAR",
+    "ZWG"
+   ]
+  },
+  "Zambia": {
+   "iso2": "ZM",
+   "iso3": "ZMB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 21913874,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "ZMW"
+   ]
+  },
+  "Yemen": {
+   "iso2": "YE",
+   "iso3": "YEM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 41773878,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "YER"
+   ]
+  },
+  "Vietnam": {
+   "iso2": "VN",
+   "iso3": "VNM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 101598527,
+   "languages": [
+    "Vietnamese"
+   ],
+   "currencies": [
+    "VND"
+   ]
+  },
+  "Venezuela": {
+   "iso2": "VE",
+   "iso3": "VEN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 28516896,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "VES"
+   ]
+  },
+  "Vatican": {
+   "iso2": "VA",
+   "iso3": "VAT",
+   "status": "un-observer",
+   "counts": true,
+   "continent": "Europe",
+   "population": null,
+   "languages": [
+    "Italian",
+    "Latin"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Vanuatu": {
+   "iso2": "VU",
+   "iso3": "VUT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 335169,
+   "languages": [
+    "Bislama",
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "VUV"
+   ]
+  },
+  "Uzbekistan": {
+   "iso2": "UZ",
+   "iso3": "UZB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 37053428,
+   "languages": [
+    "Russian",
+    "Uzbek"
+   ],
+   "currencies": [
+    "UZS"
+   ]
+  },
+  "Uruguay": {
+   "iso2": "UY",
+   "iso3": "URY",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 3384688,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "UYU"
+   ]
+  },
+  "Micronesia": {
+   "iso2": "FM",
+   "iso3": "FSM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 113683,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Marshall Is.": {
+   "iso2": "MH",
+   "iso3": "MHL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 36282,
+   "languages": [
+    "English",
+    "Marshallese"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "N. Mariana Is.": {
+   "iso2": "MP",
+   "iso3": "MNP",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": 43541,
+   "languages": [
+    "Carolinian",
+    "Chamorro",
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "U.S. Virgin Is.": {
+   "iso2": "VI",
+   "iso3": "VIR",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 103792,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Guam": {
+   "iso2": "GU",
+   "iso3": "GUM",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": 168999,
+   "languages": [
+    "Chamorro",
+    "English",
+    "Spanish"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "American Samoa": {
+   "iso2": "AS",
+   "iso3": "ASM",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": 46029,
+   "languages": [
+    "English",
+    "Samoan"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Puerto Rico": {
+   "iso2": "PR",
+   "iso3": "PRI",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 3184835,
+   "languages": [
+    "English",
+    "Spanish"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "United States of America": {
+   "iso2": "US",
+   "iso3": "USA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 341784857,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "S. Geo. and the Is.": {
+   "iso2": "GS",
+   "iso3": "SGS",
+   "status": "territory",
+   "counts": false,
+   "continent": "Antarctica",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "SHP"
+   ]
+  },
+  "Br. Indian Ocean Ter.": {
+   "iso2": "IO",
+   "iso3": "IOT",
+   "status": "territory",
+   "counts": false,
+   "continent": "Africa",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Saint Helena": {
+   "iso2": "SH",
+   "iso3": "SHN",
+   "status": "territory",
+   "counts": false,
+   "continent": "Africa",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "GBP",
+    "SHP"
+   ]
+  },
+  "Pitcairn Is.": {
+   "iso2": "PN",
+   "iso3": "PCN",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "NZD"
+   ]
+  },
+  "Anguilla": {
+   "iso2": "AI",
+   "iso3": "AIA",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Falkland Is.": {
+   "iso2": "FK",
+   "iso3": "FLK",
+   "status": "territory",
+   "counts": false,
+   "continent": "South America",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "FKP"
+   ]
+  },
+  "Cayman Is.": {
+   "iso2": "KY",
+   "iso3": "CYM",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 75844,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "KYD"
+   ]
+  },
+  "Bermuda": {
+   "iso2": "BM",
+   "iso3": "BMU",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 64555,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "BMD"
+   ]
+  },
+  "British Virgin Is.": {
+   "iso2": "VG",
+   "iso3": "VGB",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 39732,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Turks and Caicos Is.": {
+   "iso2": "TC",
+   "iso3": "TCA",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 46855,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Montserrat": {
+   "iso2": "MS",
+   "iso3": "MSR",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Jersey": {
+   "iso2": "JE",
+   "iso3": "JEY",
+   "status": "territory",
+   "counts": false,
+   "continent": "Europe",
+   "population": null,
+   "languages": [
+    "English",
+    "French",
+    "Jèrriais"
+   ],
+   "currencies": [
+    "GBP",
+    "JEP"
+   ]
+  },
+  "Guernsey": {
+   "iso2": "GG",
+   "iso3": "GGY",
+   "status": "territory",
+   "counts": false,
+   "continent": "Europe",
+   "population": null,
+   "languages": [
+    "English",
+    "French",
+    "Guernésiais"
+   ],
+   "currencies": [
+    "GBP",
+    "GGP"
+   ]
+  },
+  "Isle of Man": {
+   "iso2": "IM",
+   "iso3": "IMN",
+   "status": "territory",
+   "counts": false,
+   "continent": "Europe",
+   "population": 84118,
+   "languages": [
+    "English",
+    "Manx"
+   ],
+   "currencies": [
+    "GBP",
+    "IMP"
+   ]
+  },
+  "United Kingdom": {
+   "iso2": "GB",
+   "iso3": "GBR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 69487000,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "GBP"
+   ]
+  },
+  "United Arab Emirates": {
+   "iso2": "AE",
+   "iso3": "ARE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 11513149,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "AED"
+   ]
+  },
+  "Ukraine": {
+   "iso2": "UA",
+   "iso3": "UKR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 38980376,
+   "languages": [
+    "Ukrainian"
+   ],
+   "currencies": [
+    "UAH"
+   ]
+  },
+  "Uganda": {
+   "iso2": "UG",
+   "iso3": "UGA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 51384894,
+   "languages": [
+    "English",
+    "Swahili"
+   ],
+   "currencies": [
+    "UGX"
+   ]
+  },
+  "Turkmenistan": {
+   "iso2": "TM",
+   "iso3": "TKM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 7618847,
+   "languages": [
+    "Russian",
+    "Turkmen"
+   ],
+   "currencies": [
+    "TMT"
+   ]
+  },
+  "Turkey": {
+   "iso2": "TR",
+   "iso3": "TUR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 85878556,
+   "languages": [
+    "Turkish"
+   ],
+   "currencies": [
+    "TRY"
+   ]
+  },
+  "Tunisia": {
+   "iso2": "TN",
+   "iso3": "TUN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 12348573,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "TND"
+   ]
+  },
+  "Trinidad and Tobago": {
+   "iso2": "TT",
+   "iso3": "TTO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 1367764,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "TTD"
+   ]
+  },
+  "Tonga": {
+   "iso2": "TO",
+   "iso3": "TON",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 103742,
+   "languages": [
+    "English",
+    "Tongan"
+   ],
+   "currencies": [
+    "TOP"
+   ]
+  },
+  "Togo": {
+   "iso2": "TG",
+   "iso3": "TGO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 8591626,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Timor-Leste": {
+   "iso2": "TL",
+   "iso3": "TLS",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 1418517,
+   "languages": [
+    "Portuguese",
+    "Tetum"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Thailand": {
+   "iso2": "TH",
+   "iso3": "THA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 71619863,
+   "languages": [
+    "Thai"
+   ],
+   "currencies": [
+    "THB"
+   ]
+  },
+  "Tanzania": {
+   "iso2": "TZ",
+   "iso3": "TZA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 70545865,
+   "languages": [
+    "English",
+    "Swahili"
+   ],
+   "currencies": [
+    "TZS"
+   ]
+  },
+  "Tajikistan": {
+   "iso2": "TJ",
+   "iso3": "TJK",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 10786734,
+   "languages": [
+    "Russian",
+    "Tajik"
+   ],
+   "currencies": [
+    "TJS"
+   ]
+  },
+  "Taiwan": {
+   "iso2": "TW",
+   "iso3": "TWN",
+   "status": "disputed",
+   "counts": false,
+   "continent": "Asia",
+   "population": null,
+   "languages": [
+    "Chinese"
+   ],
+   "currencies": [
+    "TWD"
+   ]
+  },
+  "Syria": {
+   "iso2": "SY",
+   "iso3": "SYR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 25620427,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "SYP"
+   ]
+  },
+  "Switzerland": {
+   "iso2": "CH",
+   "iso3": "CHE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 9092436,
+   "languages": [
+    "French",
+    "Swiss German",
+    "Italian",
+    "Romansh"
+   ],
+   "currencies": [
+    "CHF"
+   ]
+  },
+  "Sweden": {
+   "iso2": "SE",
+   "iso3": "SWE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 10596620,
+   "languages": [
+    "Swedish"
+   ],
+   "currencies": [
+    "SEK"
+   ]
+  },
+  "eSwatini": {
+   "iso2": "SZ",
+   "iso3": "SWZ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 1256174,
+   "languages": [
+    "English",
+    "Swazi"
+   ],
+   "currencies": [
+    "SZL",
+    "ZAR"
+   ]
+  },
+  "Suriname": {
+   "iso2": "SR",
+   "iso3": "SUR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 639850,
+   "languages": [
+    "Dutch"
+   ],
+   "currencies": [
+    "SRD"
+   ]
+  },
+  "S. Sudan": {
+   "iso2": "SS",
+   "iso3": "SSD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 12188788,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "SSP"
+   ]
+  },
+  "Sudan": {
+   "iso2": "SD",
+   "iso3": "SDN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 51662147,
+   "languages": [
+    "Arabic",
+    "English"
+   ],
+   "currencies": [
+    "SDG"
+   ]
+  },
+  "Sri Lanka": {
+   "iso2": "LK",
+   "iso3": "LKA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 21756000,
+   "languages": [
+    "Sinhala",
+    "Tamil"
+   ],
+   "currencies": [
+    "LKR"
+   ]
+  },
+  "Spain": {
+   "iso2": "ES",
+   "iso3": "ESP",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 49355143,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "South Korea": {
+   "iso2": "KR",
+   "iso3": "KOR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 51684564,
+   "languages": [
+    "Korean"
+   ],
+   "currencies": [
+    "KRW"
+   ]
+  },
+  "South Africa": {
+   "iso2": "ZA",
+   "iso3": "ZAF",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 64747319,
+   "languages": [
+    "Afrikaans",
+    "English",
+    "Southern Ndebele",
+    "Northern Sotho",
+    "Southern Sotho",
+    "Swazi",
+    "Tswana",
+    "Tsonga",
+    "Venda",
+    "Xhosa",
+    "Zulu"
+   ],
+   "currencies": [
+    "ZAR"
+   ]
+  },
+  "Somalia": {
+   "iso2": "SO",
+   "iso3": "SOM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 19654739,
+   "languages": [
+    "Arabic",
+    "Somali"
+   ],
+   "currencies": [
+    "SOS"
+   ]
+  },
+  "Somaliland": {
+   "iso2": null,
+   "iso3": null,
+   "status": "disputed",
+   "counts": false,
+   "continent": "Africa",
+   "population": null,
+   "languages": [
+    "Somali",
+    "Arabic"
+   ],
+   "currencies": [
+    "SLS"
+   ]
+  },
+  "Solomon Is.": {
+   "iso2": "SB",
+   "iso3": "SLB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 838645,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "SBD"
+   ]
+  },
+  "Slovakia": {
+   "iso2": "SK",
+   "iso3": "SVK",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 5413813,
+   "languages": [
+    "Slovak"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Slovenia": {
+   "iso2": "SI",
+   "iso3": "SVN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 2130986,
+   "languages": [
+    "Slovene"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Singapore": {
+   "iso2": "SG",
+   "iso3": "SGP",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 6111175,
+   "languages": [
+    "English",
+    "Malay",
+    "Tamil",
+    "Chinese"
+   ],
+   "currencies": [
+    "SGD"
+   ]
+  },
+  "Sierra Leone": {
+   "iso2": "SL",
+   "iso3": "SLE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 8819794,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "SLE"
+   ]
+  },
+  "Seychelles": {
+   "iso2": "SC",
+   "iso3": "SYC",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 122730,
+   "languages": [
+    "Seychellois Creole",
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "SCR"
+   ]
+  },
+  "Serbia": {
+   "iso2": "RS",
+   "iso3": "SRB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 6549143,
+   "languages": [
+    "Serbian"
+   ],
+   "currencies": [
+    "RSD"
+   ]
+  },
+  "Senegal": {
+   "iso2": "SN",
+   "iso3": "SEN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 18931966,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Saudi Arabia": {
+   "iso2": "SA",
+   "iso3": "SAU",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 36973555,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "SAR"
+   ]
+  },
+  "São Tomé and Principe": {
+   "iso2": "ST",
+   "iso3": "STP",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 240254,
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "STN"
+   ]
+  },
+  "San Marino": {
+   "iso2": "SM",
+   "iso3": "SMR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 34109,
+   "languages": [
+    "Italian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Samoa": {
+   "iso2": "WS",
+   "iso3": "WSM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 219306,
+   "languages": [
+    "English",
+    "Samoan"
+   ],
+   "currencies": [
+    "WST"
+   ]
+  },
+  "St. Vin. and Gren.": {
+   "iso2": "VC",
+   "iso3": "VCT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 99924,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Saint Lucia": {
+   "iso2": "LC",
+   "iso3": "LCA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 180149,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "St. Kitts and Nevis": {
+   "iso2": "KN",
+   "iso3": "KNA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 46922,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Rwanda": {
+   "iso2": "RW",
+   "iso3": "RWA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 14569341,
+   "languages": [
+    "English",
+    "French",
+    "Kinyarwanda"
+   ],
+   "currencies": [
+    "RWF"
+   ]
+  },
+  "Russia": {
+   "iso2": "RU",
+   "iso3": "RUS",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 143513328,
+   "languages": [
+    "Russian"
+   ],
+   "currencies": [
+    "RUB"
+   ]
+  },
+  "Romania": {
+   "iso2": "RO",
+   "iso3": "ROU",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 19020271,
+   "languages": [
+    "Romanian"
+   ],
+   "currencies": [
+    "RON"
+   ]
+  },
+  "Qatar": {
+   "iso2": "QA",
+   "iso3": "QAT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 2972215,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "QAR"
+   ]
+  },
+  "Portugal": {
+   "iso2": "PT",
+   "iso3": "PRT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 10804871,
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Poland": {
+   "iso2": "PL",
+   "iso3": "POL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 36435861,
+   "languages": [
+    "Polish"
+   ],
+   "currencies": [
+    "PLN"
+   ]
+  },
+  "Philippines": {
+   "iso2": "PH",
+   "iso3": "PHL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 116786962,
+   "languages": [
+    "English",
+    "Filipino"
+   ],
+   "currencies": [
+    "PHP"
+   ]
+  },
+  "Peru": {
+   "iso2": "PE",
+   "iso3": "PER",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 34576665,
+   "languages": [
+    "Aymara",
+    "Quechua",
+    "Spanish"
+   ],
+   "currencies": [
+    "PEN"
+   ]
+  },
+  "Paraguay": {
+   "iso2": "PY",
+   "iso3": "PRY",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 7013078,
+   "languages": [
+    "Guaraní",
+    "Spanish"
+   ],
+   "currencies": [
+    "PYG"
+   ]
+  },
+  "Papua New Guinea": {
+   "iso2": "PG",
+   "iso3": "PNG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 10762817,
+   "languages": [
+    "English",
+    "Hiri Motu",
+    "Tok Pisin"
+   ],
+   "currencies": [
+    "PGK"
+   ]
+  },
+  "Panama": {
+   "iso2": "PA",
+   "iso3": "PAN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 4571189,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "PAB",
+    "USD"
+   ]
+  },
+  "Palau": {
+   "iso2": "PW",
+   "iso3": "PLW",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 17663,
+   "languages": [
+    "English",
+    "Palauan"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Pakistan": {
+   "iso2": "PK",
+   "iso3": "PAK",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 255219554,
+   "languages": [
+    "English",
+    "Urdu"
+   ],
+   "currencies": [
+    "PKR"
+   ]
+  },
+  "Oman": {
+   "iso2": "OM",
+   "iso3": "OMN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 5494691,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "OMR"
+   ]
+  },
+  "Norway": {
+   "iso2": "NO",
+   "iso3": "NOR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 5610870,
+   "languages": [
+    "Norwegian Nynorsk",
+    "Norwegian Bokmål",
+    "Sami"
+   ],
+   "currencies": [
+    "NOK"
+   ]
+  },
+  "North Korea": {
+   "iso2": "KP",
+   "iso3": "PRK",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 26571036,
+   "languages": [
+    "Korean"
+   ],
+   "currencies": [
+    "KPW"
+   ]
+  },
+  "Nigeria": {
+   "iso2": "NG",
+   "iso3": "NGA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 237527782,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "NGN"
+   ]
+  },
+  "Niger": {
+   "iso2": "NE",
+   "iso3": "NER",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 27917831,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Nicaragua": {
+   "iso2": "NI",
+   "iso3": "NIC",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 7007502,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "NIO"
+   ]
+  },
+  "New Zealand": {
+   "iso2": "NZ",
+   "iso3": "NZL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 5324700,
+   "languages": [
+    "English",
+    "Māori",
+    "New Zealand Sign Language"
+   ],
+   "currencies": [
+    "NZD"
+   ]
+  },
+  "Niue": {
+   "iso2": "NU",
+   "iso3": "NIU",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": null,
+   "languages": [
+    "English",
+    "Niuean"
+   ],
+   "currencies": [
+    "NZD"
+   ]
+  },
+  "Cook Is.": {
+   "iso2": "CK",
+   "iso3": "COK",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": null,
+   "languages": [
+    "English",
+    "Cook Islands Māori"
+   ],
+   "currencies": [
+    "CKD",
+    "NZD"
+   ]
+  },
+  "Netherlands": {
+   "iso2": "NL",
+   "iso3": "NLD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 18087633,
+   "languages": [
+    "Dutch"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Aruba": {
+   "iso2": "AW",
+   "iso3": "ABW",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 108785,
+   "languages": [
+    "Dutch",
+    "Papiamento"
+   ],
+   "currencies": [
+    "AWG"
+   ]
+  },
+  "Curaçao": {
+   "iso2": "CW",
+   "iso3": "CUW",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 156263,
+   "languages": [
+    "English",
+    "Dutch",
+    "Papiamento"
+   ],
+   "currencies": [
+    "XCG"
+   ]
+  },
+  "Nepal": {
+   "iso2": "NP",
+   "iso3": "NPL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 29618118,
+   "languages": [
+    "Nepali"
+   ],
+   "currencies": [
+    "NPR"
+   ]
+  },
+  "Nauru": {
+   "iso2": "NR",
+   "iso3": "NRU",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 12025,
+   "languages": [
+    "English",
+    "Nauru"
+   ],
+   "currencies": [
+    "AUD"
+   ]
+  },
+  "Namibia": {
+   "iso2": "NA",
+   "iso3": "NAM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 3092816,
+   "languages": [
+    "Afrikaans",
+    "German",
+    "English",
+    "Herero",
+    "Khoekhoe",
+    "Kwangali",
+    "Lozi",
+    "Ndonga",
+    "Tswana"
+   ],
+   "currencies": [
+    "NAD",
+    "ZAR"
+   ]
+  },
+  "Mozambique": {
+   "iso2": "MZ",
+   "iso3": "MOZ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 35631653,
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "MZN"
+   ]
+  },
+  "Morocco": {
+   "iso2": "MA",
+   "iso3": "MAR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 38430770,
+   "languages": [
+    "Arabic",
+    "Berber"
+   ],
+   "currencies": [
+    "MAD"
+   ]
+  },
+  "W. Sahara": {
+   "iso2": "EH",
+   "iso3": "ESH",
+   "status": "disputed",
+   "counts": false,
+   "continent": "Africa",
+   "population": null,
+   "languages": [
+    "Arabic",
+    "Spanish"
+   ],
+   "currencies": [
+    "MAD"
+   ]
+  },
+  "Montenegro": {
+   "iso2": "ME",
+   "iso3": "MNE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 623129,
+   "languages": [
+    "Montenegrin"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Mongolia": {
+   "iso2": "MN",
+   "iso3": "MNG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 3568978,
+   "languages": [
+    "Mongolian"
+   ],
+   "currencies": [
+    "MNT"
+   ]
+  },
+  "Moldova": {
+   "iso2": "MD",
+   "iso3": "MDA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 2360527,
+   "languages": [
+    "Moldavian"
+   ],
+   "currencies": [
+    "MDL"
+   ]
+  },
+  "Monaco": {
+   "iso2": "MC",
+   "iso3": "MCO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 38341,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Mexico": {
+   "iso2": "MX",
+   "iso3": "MEX",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 131946900,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "MXN"
+   ]
+  },
+  "Mauritius": {
+   "iso2": "MU",
+   "iso3": "MUS",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 1243741,
+   "languages": [
+    "English",
+    "French",
+    "Mauritian Creole"
+   ],
+   "currencies": [
+    "MUR"
+   ]
+  },
+  "Mauritania": {
+   "iso2": "MR",
+   "iso3": "MRT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 5315065,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "MRU"
+   ]
+  },
+  "Malta": {
+   "iso2": "MT",
+   "iso3": "MLT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 579704,
+   "languages": [
+    "English",
+    "Maltese"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Mali": {
+   "iso2": "ML",
+   "iso3": "MLI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 25198821,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Maldives": {
+   "iso2": "MV",
+   "iso3": "MDV",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 529676,
+   "languages": [
+    "Maldivian"
+   ],
+   "currencies": [
+    "MVR"
+   ]
+  },
+  "Malaysia": {
+   "iso2": "MY",
+   "iso3": "MYS",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 35977838,
+   "languages": [
+    "English",
+    "Malay"
+   ],
+   "currencies": [
+    "MYR"
+   ]
+  },
+  "Malawi": {
+   "iso2": "MW",
+   "iso3": "MWI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 22216120,
+   "languages": [
+    "English",
+    "Chewa"
+   ],
+   "currencies": [
+    "MWK"
+   ]
+  },
+  "Madagascar": {
+   "iso2": "MG",
+   "iso3": "MDG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 32740678,
+   "languages": [
+    "French",
+    "Malagasy"
+   ],
+   "currencies": [
+    "MGA"
+   ]
+  },
+  "Macedonia": {
+   "iso2": "MK",
+   "iso3": "MKD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 1820909,
+   "languages": [
+    "Macedonian"
+   ],
+   "currencies": [
+    "MKD"
+   ]
+  },
+  "Luxembourg": {
+   "iso2": "LU",
+   "iso3": "LUX",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 686970,
+   "languages": [
+    "German",
+    "French",
+    "Luxembourgish"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Lithuania": {
+   "iso2": "LT",
+   "iso3": "LTU",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 2888774,
+   "languages": [
+    "Lithuanian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Liechtenstein": {
+   "iso2": "LI",
+   "iso3": "LIE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 41024,
+   "languages": [
+    "German"
+   ],
+   "currencies": [
+    "CHF"
+   ]
+  },
+  "Libya": {
+   "iso2": "LY",
+   "iso3": "LBY",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 7458555,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "LYD"
+   ]
+  },
+  "Liberia": {
+   "iso2": "LR",
+   "iso3": "LBR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 5731206,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "LRD"
+   ]
+  },
+  "Lesotho": {
+   "iso2": "LS",
+   "iso3": "LSO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 2363325,
+   "languages": [
+    "English",
+    "Sotho"
+   ],
+   "currencies": [
+    "LSL",
+    "ZAR"
+   ]
+  },
+  "Lebanon": {
+   "iso2": "LB",
+   "iso3": "LBN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 5849421,
+   "languages": [
+    "Arabic",
+    "French"
+   ],
+   "currencies": [
+    "LBP"
+   ]
+  },
+  "Latvia": {
+   "iso2": "LV",
+   "iso3": "LVA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 1847785,
+   "languages": [
+    "Latvian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Laos": {
+   "iso2": "LA",
+   "iso3": "LAO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 7873046,
+   "languages": [
+    "Lao"
+   ],
+   "currencies": [
+    "LAK"
+   ]
+  },
+  "Kyrgyzstan": {
+   "iso2": "KG",
+   "iso3": "KGZ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 7343064,
+   "languages": [
+    "Kyrgyz",
+    "Russian"
+   ],
+   "currencies": [
+    "KGS"
+   ]
+  },
+  "Kuwait": {
+   "iso2": "KW",
+   "iso3": "KWT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 4865298,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "KWD"
+   ]
+  },
+  "Kosovo": {
+   "iso2": "XK",
+   "iso3": "UNK",
+   "status": "disputed",
+   "counts": false,
+   "continent": "Europe",
+   "population": 1576876,
+   "languages": [
+    "Albanian",
+    "Serbian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Kiribati": {
+   "iso2": "KI",
+   "iso3": "KIR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 136488,
+   "languages": [
+    "English",
+    "Gilbertese"
+   ],
+   "currencies": [
+    "AUD",
+    "KID"
+   ]
+  },
+  "Kenya": {
+   "iso2": "KE",
+   "iso3": "KEN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 57532493,
+   "languages": [
+    "English",
+    "Swahili"
+   ],
+   "currencies": [
+    "KES"
+   ]
+  },
+  "Kazakhstan": {
+   "iso2": "KZ",
+   "iso3": "KAZ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 20843754,
+   "languages": [
+    "Kazakh",
+    "Russian"
+   ],
+   "currencies": [
+    "KZT"
+   ]
+  },
+  "Jordan": {
+   "iso2": "JO",
+   "iso3": "JOR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 11520684,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "JOD"
+   ]
+  },
+  "Japan": {
+   "iso2": "JP",
+   "iso3": "JPN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 123366734,
+   "languages": [
+    "Japanese"
+   ],
+   "currencies": [
+    "JPY"
+   ]
+  },
+  "Jamaica": {
+   "iso2": "JM",
+   "iso3": "JAM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 2837077,
+   "languages": [
+    "English",
+    "Jamaican Patois"
+   ],
+   "currencies": [
+    "JMD"
+   ]
+  },
+  "Italy": {
+   "iso2": "IT",
+   "iso3": "ITA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 58915656,
+   "languages": [
+    "Italian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Israel": {
+   "iso2": "IL",
+   "iso3": "ISR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 10122800,
+   "languages": [
+    "Arabic",
+    "Hebrew"
+   ],
+   "currencies": [
+    "ILS"
+   ]
+  },
+  "Palestine": {
+   "iso2": "PS",
+   "iso3": "PSE",
+   "status": "un-observer",
+   "counts": true,
+   "continent": "Asia",
+   "population": 5413596,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "ILS",
+    "JOD"
+   ]
+  },
+  "Ireland": {
+   "iso2": "IE",
+   "iso3": "IRL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 5484367,
+   "languages": [
+    "English",
+    "Irish"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Iraq": {
+   "iso2": "IQ",
+   "iso3": "IRQ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 47020774,
+   "languages": [
+    "Arabic",
+    "Aramaic",
+    "Sorani"
+   ],
+   "currencies": [
+    "IQD"
+   ]
+  },
+  "Iran": {
+   "iso2": "IR",
+   "iso3": "IRN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 92417681,
+   "languages": [
+    "Persian (Farsi)"
+   ],
+   "currencies": [
+    "IRR"
+   ]
+  },
+  "Indonesia": {
+   "iso2": "ID",
+   "iso3": "IDN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 285721236,
+   "languages": [
+    "Indonesian"
+   ],
+   "currencies": [
+    "IDR"
+   ]
+  },
+  "India": {
+   "iso2": "IN",
+   "iso3": "IND",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 1463865525,
+   "languages": [
+    "English",
+    "Hindi",
+    "Tamil"
+   ],
+   "currencies": [
+    "INR"
+   ]
+  },
+  "Iceland": {
+   "iso2": "IS",
+   "iso3": "ISL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 392404,
+   "languages": [
+    "Icelandic"
+   ],
+   "currencies": [
+    "ISK"
+   ]
+  },
+  "Hungary": {
+   "iso2": "HU",
+   "iso3": "HUN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 9514251,
+   "languages": [
+    "Hungarian"
+   ],
+   "currencies": [
+    "HUF"
+   ]
+  },
+  "Honduras": {
+   "iso2": "HN",
+   "iso3": "HND",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 11005850,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "HNL"
+   ]
+  },
+  "Haiti": {
+   "iso2": "HT",
+   "iso3": "HTI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 11906095,
+   "languages": [
+    "French",
+    "Haitian Creole"
+   ],
+   "currencies": [
+    "HTG"
+   ]
+  },
+  "Guyana": {
+   "iso2": "GY",
+   "iso3": "GUY",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 835986,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "GYD"
+   ]
+  },
+  "Guinea-Bissau": {
+   "iso2": "GW",
+   "iso3": "GNB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 2249515,
+   "languages": [
+    "Portuguese",
+    "Upper Guinea Creole"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Guinea": {
+   "iso2": "GN",
+   "iso3": "GIN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 15099727,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "GNF"
+   ]
+  },
+  "Guatemala": {
+   "iso2": "GT",
+   "iso3": "GTM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 18687881,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "GTQ"
+   ]
+  },
+  "Grenada": {
+   "iso2": "GD",
+   "iso3": "GRD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 117303,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Greece": {
+   "iso2": "GR",
+   "iso3": "GRC",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 10413962,
+   "languages": [
+    "Greek"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Ghana": {
+   "iso2": "GH",
+   "iso3": "GHA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 35064272,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "GHS"
+   ]
+  },
+  "Germany": {
+   "iso2": "DE",
+   "iso3": "DEU",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 83491249,
+   "languages": [
+    "German"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Georgia": {
+   "iso2": "GE",
+   "iso3": "GEO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 3935766,
+   "languages": [
+    "Georgian"
+   ],
+   "currencies": [
+    "GEL"
+   ]
+  },
+  "Gambia": {
+   "iso2": "GM",
+   "iso3": "GMB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 2822093,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "GMD"
+   ]
+  },
+  "Gabon": {
+   "iso2": "GA",
+   "iso3": "GAB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 2593130,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XAF"
+   ]
+  },
+  "France": {
+   "iso2": "FR",
+   "iso3": "FRA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 68720337,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "St. Pierre and Miquelon": {
+   "iso2": "PM",
+   "iso3": "SPM",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": null,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Wallis and Futuna Is.": {
+   "iso2": "WF",
+   "iso3": "WLF",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": null,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XPF"
+   ]
+  },
+  "St-Martin": {
+   "iso2": "MF",
+   "iso3": "MAF",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 24941,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "St-Barthélemy": {
+   "iso2": "BL",
+   "iso3": "BLM",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": null,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Fr. Polynesia": {
+   "iso2": "PF",
+   "iso3": "PYF",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": 282465,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XPF"
+   ]
+  },
+  "New Caledonia": {
+   "iso2": "NC",
+   "iso3": "NCL",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": 295333,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XPF"
+   ]
+  },
+  "Fr. S. Antarctic Lands": {
+   "iso2": "TF",
+   "iso3": "ATF",
+   "status": "territory",
+   "counts": false,
+   "continent": "Antarctica",
+   "population": null,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Åland": {
+   "iso2": "AX",
+   "iso3": "ALA",
+   "status": "territory",
+   "counts": false,
+   "continent": "Europe",
+   "population": null,
+   "languages": [
+    "Swedish"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Finland": {
+   "iso2": "FI",
+   "iso3": "FIN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 5646436,
+   "languages": [
+    "Finnish",
+    "Swedish"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Fiji": {
+   "iso2": "FJ",
+   "iso3": "FJI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 933154,
+   "languages": [
+    "English",
+    "Fijian",
+    "Fiji Hindi"
+   ],
+   "currencies": [
+    "FJD"
+   ]
+  },
+  "Ethiopia": {
+   "iso2": "ET",
+   "iso3": "ETH",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 135472051,
+   "languages": [
+    "Amharic"
+   ],
+   "currencies": [
+    "ETB"
+   ]
+  },
+  "Estonia": {
+   "iso2": "EE",
+   "iso3": "EST",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 1366475,
+   "languages": [
+    "Estonian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Eritrea": {
+   "iso2": "ER",
+   "iso3": "ERI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 3607003,
+   "languages": [
+    "Arabic",
+    "English",
+    "Tigrinya"
+   ],
+   "currencies": [
+    "ERN"
+   ]
+  },
+  "Eq. Guinea": {
+   "iso2": "GQ",
+   "iso3": "GNQ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 1938431,
+   "languages": [
+    "French",
+    "Portuguese",
+    "Spanish"
+   ],
+   "currencies": [
+    "XAF"
+   ]
+  },
+  "El Salvador": {
+   "iso2": "SV",
+   "iso3": "SLV",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 6365503,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Egypt": {
+   "iso2": "EG",
+   "iso3": "EGY",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 118365995,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "EGP"
+   ]
+  },
+  "Ecuador": {
+   "iso2": "EC",
+   "iso3": "ECU",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 18289896,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "USD"
+   ]
+  },
+  "Dominican Rep.": {
+   "iso2": "DO",
+   "iso3": "DOM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 11520487,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "DOP"
+   ]
+  },
+  "Dominica": {
+   "iso2": "DM",
+   "iso3": "DMA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 65871,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Djibouti": {
+   "iso2": "DJ",
+   "iso3": "DJI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 1184076,
+   "languages": [
+    "Arabic",
+    "French"
+   ],
+   "currencies": [
+    "DJF"
+   ]
+  },
+  "Greenland": {
+   "iso2": "GL",
+   "iso3": "GRL",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 56831,
+   "languages": [
+    "Greenlandic"
+   ],
+   "currencies": [
+    "DKK"
+   ]
+  },
+  "Faeroe Is.": {
+   "iso2": "FO",
+   "iso3": "FRO",
+   "status": "territory",
+   "counts": false,
+   "continent": "Europe",
+   "population": 54900,
+   "languages": [
+    "Danish",
+    "Faroese"
+   ],
+   "currencies": [
+    "DKK",
+    "FOK"
+   ]
+  },
+  "Denmark": {
+   "iso2": "DK",
+   "iso3": "DNK",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 6009169,
+   "languages": [
+    "Danish"
+   ],
+   "currencies": [
+    "DKK"
+   ]
+  },
+  "Czechia": {
+   "iso2": "CZ",
+   "iso3": "CZE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 10886878,
+   "languages": [
+    "Czech",
+    "Slovak"
+   ],
+   "currencies": [
+    "CZK"
+   ]
+  },
+  "N. Cyprus": {
+   "iso2": null,
+   "iso3": null,
+   "status": "disputed",
+   "counts": false,
+   "continent": "Asia",
+   "population": null,
+   "languages": [
+    "Turkish"
+   ],
+   "currencies": [
+    "TRY"
+   ]
+  },
+  "Cyprus": {
+   "iso2": "CY",
+   "iso3": "CYP",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 1370754,
+   "languages": [
+    "Greek",
+    "Turkish"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Cuba": {
+   "iso2": "CU",
+   "iso3": "CUB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 10937203,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "CUP"
+   ]
+  },
+  "Croatia": {
+   "iso2": "HR",
+   "iso3": "HRV",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 3876200,
+   "languages": [
+    "Croatian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Côte d'Ivoire": {
+   "iso2": "CI",
+   "iso3": "CIV",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 32711547,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Costa Rica": {
+   "iso2": "CR",
+   "iso3": "CRI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 5152950,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "CRC"
+   ]
+  },
+  "Dem. Rep. Congo": {
+   "iso2": "CD",
+   "iso3": "COD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 112832473,
+   "languages": [
+    "French",
+    "Kikongo",
+    "Lingala",
+    "Tshiluba",
+    "Swahili"
+   ],
+   "currencies": [
+    "CDF"
+   ]
+  },
+  "Congo": {
+   "iso2": "CG",
+   "iso3": "COG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 6484437,
+   "languages": [
+    "French",
+    "Kikongo",
+    "Lingala"
+   ],
+   "currencies": [
+    "XAF"
+   ]
+  },
+  "Comoros": {
+   "iso2": "KM",
+   "iso3": "COM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 882847,
+   "languages": [
+    "Arabic",
+    "French",
+    "Comorian"
+   ],
+   "currencies": [
+    "KMF"
+   ]
+  },
+  "Colombia": {
+   "iso2": "CO",
+   "iso3": "COL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 53425635,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "COP"
+   ]
+  },
+  "China": {
+   "iso2": "CN",
+   "iso3": "CHN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 1406585000,
+   "languages": [
+    "Chinese"
+   ],
+   "currencies": [
+    "CNY"
+   ]
+  },
+  "Macao": {
+   "iso2": "MO",
+   "iso3": "MAC",
+   "status": "territory",
+   "counts": false,
+   "continent": "Asia",
+   "population": 685900,
+   "languages": [
+    "Portuguese",
+    "Chinese"
+   ],
+   "currencies": [
+    "MOP"
+   ]
+  },
+  "Hong Kong": {
+   "iso2": "HK",
+   "iso3": "HKG",
+   "status": "territory",
+   "counts": false,
+   "continent": "Asia",
+   "population": 7498900,
+   "languages": [
+    "English",
+    "Chinese"
+   ],
+   "currencies": [
+    "HKD"
+   ]
+  },
+  "Chile": {
+   "iso2": "CL",
+   "iso3": "CHL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 19859921,
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "CLP"
+   ]
+  },
+  "Chad": {
+   "iso2": "TD",
+   "iso3": "TCD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 21003705,
+   "languages": [
+    "Arabic",
+    "French"
+   ],
+   "currencies": [
+    "XAF"
+   ]
+  },
+  "Central African Rep.": {
+   "iso2": "CF",
+   "iso3": "CAF",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 5513282,
+   "languages": [
+    "French",
+    "Sango"
+   ],
+   "currencies": [
+    "XAF"
+   ]
+  },
+  "Cabo Verde": {
+   "iso2": "CV",
+   "iso3": "CPV",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 527326,
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "CVE"
+   ]
+  },
+  "Canada": {
+   "iso2": "CA",
+   "iso3": "CAN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 41651653,
+   "languages": [
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "CAD"
+   ]
+  },
+  "Cameroon": {
+   "iso2": "CM",
+   "iso3": "CMR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 29879337,
+   "languages": [
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "XAF"
+   ]
+  },
+  "Cambodia": {
+   "iso2": "KH",
+   "iso3": "KHM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 17847982,
+   "languages": [
+    "Khmer"
+   ],
+   "currencies": [
+    "KHR",
+    "USD"
+   ]
+  },
+  "Myanmar": {
+   "iso2": "MM",
+   "iso3": "MMR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 54850648,
+   "languages": [
+    "Burmese"
+   ],
+   "currencies": [
+    "MMK"
+   ]
+  },
+  "Burundi": {
+   "iso2": "BI",
+   "iso3": "BDI",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 14390003,
+   "languages": [
+    "French",
+    "Kirundi"
+   ],
+   "currencies": [
+    "BIF"
+   ]
+  },
+  "Burkina Faso": {
+   "iso2": "BF",
+   "iso3": "BFA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 24074580,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Bulgaria": {
+   "iso2": "BG",
+   "iso3": "BGR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 6433302,
+   "languages": [
+    "Bulgarian"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Brunei": {
+   "iso2": "BN",
+   "iso3": "BRN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 466330,
+   "languages": [
+    "Malay"
+   ],
+   "currencies": [
+    "BND",
+    "SGD"
+   ]
+  },
+  "Brazil": {
+   "iso2": "BR",
+   "iso3": "BRA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 212812405,
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "BRL"
+   ]
+  },
+  "Botswana": {
+   "iso2": "BW",
+   "iso3": "BWA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 2562122,
+   "languages": [
+    "English",
+    "Tswana"
+   ],
+   "currencies": [
+    "BWP"
+   ]
+  },
+  "Bosnia and Herz.": {
+   "iso2": "BA",
+   "iso3": "BIH",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 3140095,
+   "languages": [
+    "Bosnian",
+    "Croatian",
+    "Serbian"
+   ],
+   "currencies": [
+    "BAM"
+   ]
+  },
+  "Bolivia": {
+   "iso2": "BO",
+   "iso3": "BOL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 12581843,
+   "languages": [
+    "Aymara",
+    "Guaraní",
+    "Quechua",
+    "Spanish"
+   ],
+   "currencies": [
+    "BOB"
+   ]
+  },
+  "Bhutan": {
+   "iso2": "BT",
+   "iso3": "BTN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 796682,
+   "languages": [
+    "Dzongkha"
+   ],
+   "currencies": [
+    "BTN",
+    "INR"
+   ]
+  },
+  "Benin": {
+   "iso2": "BJ",
+   "iso3": "BEN",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 14814460,
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "XOF"
+   ]
+  },
+  "Belize": {
+   "iso2": "BZ",
+   "iso3": "BLZ",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 422924,
+   "languages": [
+    "Belizean Creole",
+    "English",
+    "Spanish"
+   ],
+   "currencies": [
+    "BZD"
+   ]
+  },
+  "Belgium": {
+   "iso2": "BE",
+   "iso3": "BEL",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 11941781,
+   "languages": [
+    "German",
+    "French",
+    "Dutch"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Belarus": {
+   "iso2": "BY",
+   "iso3": "BLR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 9085991,
+   "languages": [
+    "Belarusian",
+    "Russian"
+   ],
+   "currencies": [
+    "BYN"
+   ]
+  },
+  "Barbados": {
+   "iso2": "BB",
+   "iso3": "BRB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 282623,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "BBD"
+   ]
+  },
+  "Bangladesh": {
+   "iso2": "BD",
+   "iso3": "BGD",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 175686899,
+   "languages": [
+    "Bengali"
+   ],
+   "currencies": [
+    "BDT"
+   ]
+  },
+  "Bahrain": {
+   "iso2": "BH",
+   "iso3": "BHR",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 1600366,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "BHD"
+   ]
+  },
+  "Bahamas": {
+   "iso2": "BS",
+   "iso3": "BHS",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 403033,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "BSD",
+    "USD"
+   ]
+  },
+  "Azerbaijan": {
+   "iso2": "AZ",
+   "iso3": "AZE",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 10246996,
+   "languages": [
+    "Azerbaijani",
+    "Russian"
+   ],
+   "currencies": [
+    "AZN"
+   ]
+  },
+  "Austria": {
+   "iso2": "AT",
+   "iso3": "AUT",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 9208163,
+   "languages": [
+    "Austro-Bavarian German"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Australia": {
+   "iso2": "AU",
+   "iso3": "AUS",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 27614411,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "AUD"
+   ]
+  },
+  "Indian Ocean Ter.": {
+   "iso2": null,
+   "iso3": null,
+   "status": "territory",
+   "counts": false,
+   "continent": "Asia",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "AUD"
+   ]
+  },
+  "Heard I. and McDonald Is.": {
+   "iso2": "HM",
+   "iso3": "HMD",
+   "status": "territory",
+   "counts": false,
+   "continent": "Antarctica",
+   "population": null,
+   "languages": [
+    "English"
+   ],
+   "currencies": []
+  },
+  "Norfolk Island": {
+   "iso2": "NF",
+   "iso3": "NFK",
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": null,
+   "languages": [
+    "English",
+    "Norfuk"
+   ],
+   "currencies": [
+    "AUD"
+   ]
+  },
+  "Ashmore and Cartier Is.": {
+   "iso2": null,
+   "iso3": null,
+   "status": "territory",
+   "counts": false,
+   "continent": "Oceania",
+   "population": 0,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "AUD"
+   ]
+  },
+  "Armenia": {
+   "iso2": "AM",
+   "iso3": "ARM",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 3086700,
+   "languages": [
+    "Armenian"
+   ],
+   "currencies": [
+    "AMD"
+   ]
+  },
+  "Argentina": {
+   "iso2": "AR",
+   "iso3": "ARG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "South America",
+   "population": 45851378,
+   "languages": [
+    "Guaraní",
+    "Spanish"
+   ],
+   "currencies": [
+    "ARS"
+   ]
+  },
+  "Antigua and Barb.": {
+   "iso2": "AG",
+   "iso3": "ATG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "North America",
+   "population": 94209,
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "XCD"
+   ]
+  },
+  "Angola": {
+   "iso2": "AO",
+   "iso3": "AGO",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 39040039,
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "AOA"
+   ]
+  },
+  "Andorra": {
+   "iso2": "AD",
+   "iso3": "AND",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 82904,
+   "languages": [
+    "Catalan"
+   ],
+   "currencies": [
+    "EUR"
+   ]
+  },
+  "Algeria": {
+   "iso2": "DZ",
+   "iso3": "DZA",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Africa",
+   "population": 47435312,
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "DZD"
+   ]
+  },
+  "Albania": {
+   "iso2": "AL",
+   "iso3": "ALB",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Europe",
+   "population": 2349580,
+   "languages": [
+    "Albanian"
+   ],
+   "currencies": [
+    "ALL"
+   ]
+  },
+  "Afghanistan": {
+   "iso2": "AF",
+   "iso3": "AFG",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Asia",
+   "population": 43844111,
+   "languages": [
+    "Dari",
+    "Pashto",
+    "Turkmen"
+   ],
+   "currencies": [
+    "AFN"
+   ]
+  },
+  "Siachen Glacier": {
+   "iso2": null,
+   "iso3": null,
+   "status": "disputed",
+   "counts": false,
+   "continent": "Asia",
+   "population": null,
+   "languages": [],
+   "currencies": []
+  },
+  "Antarctica": {
+   "iso2": "AQ",
+   "iso3": "ATA",
+   "status": "antarctica",
+   "counts": false,
+   "continent": "Antarctica",
+   "population": null,
+   "languages": [],
+   "currencies": []
+  },
+  "Sint Maarten": {
+   "iso2": "SX",
+   "iso3": "SXM",
+   "status": "territory",
+   "counts": false,
+   "continent": "North America",
+   "population": 43923,
+   "languages": [
+    "English",
+    "French",
+    "Dutch"
+   ],
+   "currencies": [
+    "XCG"
+   ]
+  }
+ },
+ "missingFromAtlas": {
+  "Tuvalu": {
+   "iso2": "TV",
+   "iso3": "TUV",
+   "status": "un-member",
+   "counts": true,
+   "continent": "Oceania",
+   "population": 9492,
+   "languages": [
+    "English",
+    "Tuvaluan"
+   ],
+   "currencies": [
+    "AUD"
+   ]
+  }
+ }
+}

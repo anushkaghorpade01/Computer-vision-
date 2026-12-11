@@ -1,0 +1,792 @@
+{
+ "questions": [
+  {
+   "id": "nature-australia-eastern-grey-kangaroo",
+   "category": "nature",
+   "text": "Which country is this animal native to?",
+   "photo": {
+    "file": "q2/nature-australia-eastern-grey-kangaroo.jpg",
+    "title": "File:Cute Kangaroo 1 (Unsplash).jpg",
+    "author": "Mark Galer markgaler",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cute_Kangaroo_1_(Unsplash).jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A hopping marsupial that carries its young in a pouch. It lives in grassland and coastal bush in the southern hemisphere."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Australia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "North Stradbroke Island",
+    "country": "Australia",
+    "region": "Queensland",
+    "cc": "AU",
+    "lat": -27.58333,
+    "lng": 153.46667,
+    "viewKm": 900
+   },
+   "explanation": "The eastern grey kangaroo is found in the eastern third of Australia, with a population of several million. This one was photographed on North Stradbroke Island (Minjerribah) in Moreton Bay, Queensland, about 30 km southeast of Brisbane.",
+   "travel": {
+    "city": "Brisbane",
+    "country": "Australia",
+    "stay": "Dunwich",
+    "note": "Brisbane is the main arrival city; North Stradbroke Island is reached from the mainland by ferry (check current services)."
+   },
+   "sources": [
+    {
+     "title": "Eastern grey kangaroo - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Eastern_grey_kangaroo"
+    },
+    {
+     "title": "North Stradbroke Island - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/North_Stradbroke_Island"
+    }
+   ]
+  },
+  {
+   "id": "nature-madagascar-ring-tailed-lemur",
+   "category": "nature",
+   "text": "Which country are these animals native to?",
+   "photo": {
+    "file": "q2/nature-madagascar-ring-tailed-lemur.jpg",
+    "title": "File:Ring-tailed lemur (Lemur catta) in tree.jpg",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_(Lemur_catta)_in_tree.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "They live on a large island off the coast of southeastern Africa, in dry forests and rocky scrubland."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Madagascar"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Anja Community Reserve",
+    "country": "Madagascar",
+    "region": "Haute Matsiatra",
+    "cc": "MG",
+    "lat": -21.85203,
+    "lng": 46.8427,
+    "viewKm": 500
+   },
+   "explanation": "The ring-tailed lemur is the most internationally recognised lemur, thanks to its long black-and-white ringed tail. Like all lemurs it is endemic to Madagascar, where it ranges from gallery forests to spiny scrub in the south, and it is the lemur most adapted to life on the ground.",
+   "travel": {
+    "city": "Antananarivo",
+    "country": "Madagascar",
+    "stay": "Ambalavao",
+    "note": "Fly or drive to the southern highlands from the capital Antananarivo; check current routes and road conditions."
+   },
+   "sources": [
+    {
+     "title": "Ring-tailed lemur - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ring-tailed_lemur"
+    },
+    {
+     "title": "Anja Community Reserve - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Anja_Community_Reserve"
+    }
+   ]
+  },
+  {
+   "id": "nature-ecuador-galapagos-giant-tortoise",
+   "category": "nature",
+   "text": "Which country do these giant tortoises belong to in the wild?",
+   "photo": {
+    "file": "q2/nature-ecuador-galapagos-giant-tortoise.jpg",
+    "title": "File:Santa Cruz giant tortoise 01.jpg",
+    "author": "Bernard Gagnon",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_giant_tortoise_01.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "They roam volcanic islands in the Pacific Ocean, on the equator, about a thousand kilometres from the South American mainland."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Ecuador"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Santa Cruz Island, Galápagos",
+    "country": "Ecuador",
+    "region": "Galápagos Province",
+    "cc": "EC",
+    "lat": -0.6255,
+    "lng": -90.3679,
+    "viewKm": 400
+   },
+   "explanation": "The Galápagos tortoise is the largest living species of tortoise and can weigh up to 417 kg; it comprises 15 subspecies. This one was photographed on Santa Cruz Island in Galápagos National Park, part of the Galápagos Islands of Ecuador.",
+   "travel": {
+    "city": "Quito",
+    "country": "Ecuador",
+    "stay": "Puerto Ayora",
+    "note": "Visitors reach the islands on domestic flights from mainland Ecuador; check current routes, park fees and entry rules before booking."
+   },
+   "sources": [
+    {
+     "title": "Galápagos tortoise - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise"
+    },
+    {
+     "title": "Santa Cruz Island (Galápagos) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Island_(Gal%C3%A1pagos)"
+    }
+   ]
+  },
+  {
+   "id": "nature-china-giant-panda",
+   "category": "nature",
+   "text": "Which country are wild giant pandas native to?",
+   "photo": {
+    "file": "q2/nature-china-giant-panda.jpg",
+    "title": "File:Giant Panda Eating.jpg",
+    "author": "Chen Wu from Shanghai, China",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Panda_Eating.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "These bamboo-eaters live only in a few misty mountain ranges in eastern Asia."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "China"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Wolong National Nature Reserve",
+    "country": "China",
+    "region": "Sichuan",
+    "cc": "CN",
+    "lat": 31.02,
+    "lng": 103.1,
+    "viewKm": 600
+   },
+   "explanation": "The giant panda is endemic to China, found in small, fragmented populations in six mountainous regions, mainly in Sichuan and also in neighbouring Shaanxi and Gansu. Its diet consists almost entirely of bamboo and bamboo shoots. Wolong National Nature Reserve in Sichuan was established in 1963.",
+   "travel": {
+    "city": "Chengdu",
+    "country": "China",
+    "stay": "Wenchuan",
+    "note": "Chengdu is the usual arrival city for visiting Sichuan; check current access to the reserve before travelling."
+   },
+   "sources": [
+    {
+     "title": "Giant panda - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Giant_panda"
+    },
+    {
+     "title": "Wolong National Nature Reserve - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wolong_National_Nature_Reserve"
+    }
+   ]
+  },
+  {
+   "id": "nature-borneo-bornean-orangutan",
+   "category": "nature",
+   "text": "Which country are these orangutans found in? (Either of the two countries that share their island habitat counts.)",
+   "photo": {
+    "file": "q2/nature-borneo-bornean-orangutan.jpg",
+    "title": "File:Bornean orangutan (Pongo pygmaeus), Tanjung Putting National Park 02.jpg",
+    "author": "Thomas Fuhrmann",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_02.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Red-haired apes of the tropical rainforests of a very large island in Southeast Asia, which is shared by three countries."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Indonesia",
+     "Malaysia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Tanjung Puting National Park",
+    "country": "Indonesia",
+    "region": "Central Kalimantan",
+    "cc": "ID",
+    "lat": -3.05,
+    "lng": 111.95,
+    "viewKm": 700
+   },
+   "explanation": "The Bornean orangutan lives only on Borneo: its subspecies occur in Sarawak, West, Central and East Kalimantan, and Sabah, so wild populations are found in both Indonesia and Malaysia. Tanjung Puting National Park in Central Kalimantan, along the Sekonyer River, is famous for its orangutans.",
+   "travel": {
+    "city": "Pangkalan Bun",
+    "country": "Indonesia",
+    "stay": "Pangkalan Bun",
+    "note": "Pangkalan Bun is the nearest main town to the park; boat trips run up the Sekonyer River. Check current flight options from Java."
+   },
+   "sources": [
+    {
+     "title": "Bornean orangutan - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bornean_orangutan"
+    },
+    {
+     "title": "Tanjung Puting - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tanjung_Puting"
+    }
+   ]
+  },
+  {
+   "id": "nature-indonesia-komodo-dragon",
+   "category": "nature",
+   "text": "Which country is the only home of this giant lizard in the wild?",
+   "photo": {
+    "file": "q2/nature-indonesia-komodo-dragon.jpg",
+    "title": "File:Komodo dragon, Varanus komodoensis, Komodo Island, Indonesia, 20250822 1319 2752.jpg",
+    "author": "Jakub Hałun",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon,_Varanus_komodoensis,_Komodo_Island,_Indonesia,_20250822_1319_2752.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "The world's largest lizard lives on a few dry, volcanic islands in a tropical island nation of Southeast Asia and Oceania."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Indonesia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Komodo National Park",
+    "country": "Indonesia",
+    "region": "East Nusa Tenggara",
+    "cc": "ID",
+    "lat": -8.54333,
+    "lng": 119.48944,
+    "viewKm": 400
+   },
+   "explanation": "The Komodo dragon is endemic to the Indonesian islands of Komodo, Rinca, Flores, Gili Dasami and Gili Motang, with its largest population in Komodo National Park. The park was founded in 1980 to protect the species and became a UNESCO World Heritage Site in 1991.",
+   "travel": {
+    "city": "Labuan Bajo",
+    "country": "Indonesia",
+    "stay": "Labuan Bajo",
+    "note": "Labuan Bajo on western Flores is the usual base for boat trips to the park; check current flight and permit information."
+   },
+   "sources": [
+    {
+     "title": "Komodo dragon - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Komodo_dragon"
+    },
+    {
+     "title": "Komodo National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Komodo_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-arctic-polar-bear",
+   "category": "nature",
+   "text": "Which country is home to wild populations of these bears? (Any of the five countries with wild polar bears counts.)",
+   "photo": {
+    "file": "q2/nature-arctic-polar-bear.jpg",
+    "title": "File:Female polar bear (Ursus maritimus) with cub, Svalbard.jpg",
+    "author": "AWeith",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_polar_bear_(Ursus_maritimus)_with_cub,_Svalbard.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "They hunt seals on sea ice around the Arctic Ocean, far north of the Arctic Circle."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Canada",
+     "United States of America",
+     "Russia",
+     "Norway",
+     "Greenland"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Svalbard",
+    "country": "Norway",
+    "region": "Svalbard",
+    "cc": "NO",
+    "lat": 78.22,
+    "lng": 15.65,
+    "viewKm": 1500
+   },
+   "explanation": "Polar bears inhabit the Arctic and adjacent areas: their range includes Greenland, Canada, Alaska, Russia and the Svalbard archipelago of Norway. They are divided into at least 18 subpopulations. This mother and cub were photographed on drift ice in the Hinlopen Strait, Svalbard.",
+   "travel": {
+    "city": "Longyearbyen",
+    "country": "Norway",
+    "stay": "Longyearbyen",
+    "note": "Longyearbyen is the largest settlement in Svalbard; wildlife trips are normally booked with local guides, and travellers must be prepared for polar bear safety rules."
+   },
+   "sources": [
+    {
+     "title": "Polar bear - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Polar_bear"
+    },
+    {
+     "title": "Svalbard - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Svalbard"
+    }
+   ]
+  },
+  {
+   "id": "nature-antarctica-emperor-penguin",
+   "category": "nature",
+   "text": "On which continent do emperor penguins live and breed?",
+   "photo": {
+    "file": "q2/nature-antarctica-emperor-penguin.jpg",
+    "title": "File:Penguin in Antarctica jumping out of the water.jpg",
+    "author": "Christopher Michel",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "They breed on sea ice at the coldest, windiest edge of the planet, in the middle of winter."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Antarctica"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Weddell Sea coast",
+    "country": "Antarctica",
+    "region": "Weddell Sea",
+    "cc": "AQ",
+    "lat": -77.72,
+    "lng": -47.52,
+    "viewKm": 1500
+   },
+   "explanation": "The emperor penguin is the tallest and heaviest of all living penguin species and is endemic to Antarctica. This photo was geotagged on the Commons file page to the Weddell Sea coast at about 77.7 degrees south.",
+   "travel": {
+    "city": "Ushuaia",
+    "country": "Argentina",
+    "stay": "Ushuaia",
+    "note": "Antarctica has no commercial arrival city; visits are by organised expedition, and emperor colonies are remote. Check which operators currently run trips."
+   },
+   "sources": [
+    {
+     "title": "Emperor penguin - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+    },
+    {
+     "title": "Weddell Sea - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Weddell_Sea"
+    }
+   ]
+  },
+  {
+   "id": "nature-japan-snow-monkey-hot-spring",
+   "category": "nature",
+   "text": "In which country do these monkeys bathe in hot springs?",
+   "photo": {
+    "file": "q2/nature-japan-snow-monkey-hot-spring.jpg",
+    "title": "File:Japanese Macaque Onsen Day 2015.jpg",
+    "author": "azkin",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Macaque_Onsen_Day_2015.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "In winter, snow covers their mountain valley for months. These monkeys live farther north than any other non-human primate."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Japan"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Jigokudani Monkey Park",
+    "country": "Japan",
+    "region": "Nagano Prefecture",
+    "cc": "JP",
+    "lat": 36.73306,
+    "lng": 138.46333,
+    "viewKm": 500
+   },
+   "explanation": "The Japanese macaque is native to Japan, and no other non-human primate lives farther north or in a colder climate. In Jigokudani Monkey Park in Nagano Prefecture, wild macaques come down from the cliffs and forest in winter to sit in the warm waters of the hot springs.",
+   "travel": {
+    "city": "Nagano",
+    "country": "Japan",
+    "stay": "Yamanouchi",
+    "note": "The park is in Yamanouchi, Nagano Prefecture, about 3.5 hours from Tokyo, and is reached by a narrow footpath through the forest."
+   },
+   "sources": [
+    {
+     "title": "Japanese macaque - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Japanese_macaque"
+    },
+    {
+     "title": "Jigokudani Monkey Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jigokudani_Monkey_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-rwanda-mountain-gorilla",
+   "category": "nature",
+   "text": "In which country can these gorillas be found in the wild? (Any of the three countries holding wild mountain gorillas counts.)",
+   "photo": {
+    "file": "q2/nature-rwanda-mountain-gorilla.jpg",
+    "title": "File:Mountain gorilla (Gorilla beringei beringei) female with baby.jpg",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_with_baby.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "They live in misty, high-altitude cloud forest on volcanic mountains in the heart of Africa."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Rwanda",
+     "Uganda",
+     "Dem. Rep. Congo"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Volcanoes National Park",
+    "country": "Rwanda",
+    "region": "Northern Province",
+    "cc": "RW",
+    "lat": -1.4675,
+    "lng": 29.4925,
+    "viewKm": 300
+   },
+   "explanation": "Mountain gorillas live in two populations: one in the Virunga Mountains, spread across Mgahinga in southwestern Uganda, Volcanoes National Park in northwestern Rwanda and Virunga National Park in eastern Dem. Rep. Congo, and another in Uganda's Bwindi Impenetrable National Park. They are listed as endangered by the IUCN. This photo shows a female with her baby in Volcanoes National Park, Rwanda.",
+   "travel": {
+    "city": "Kigali",
+    "country": "Rwanda",
+    "stay": "Musanze",
+    "note": "Kigali is the usual arrival city for Rwanda; gorilla trekking requires advance permits, so check current rules."
+   },
+   "sources": [
+    {
+     "title": "Mountain gorilla - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mountain_gorilla"
+    },
+    {
+     "title": "Volcanoes National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Volcanoes_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-serengeti-wildebeest-migration",
+   "category": "nature",
+   "text": "Which country does this great migration pass through? (The herds travel between two countries, and either counts.)",
+   "photo": {
+    "file": "q2/nature-serengeti-wildebeest-migration.jpg",
+    "title": "File:Western white-bearded wildebeest (Connochaetes taurinus mearnsi) Mara River crossing 2c.jpg",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_white-bearded_wildebeest_(Connochaetes_taurinus_mearnsi)_Mara_River_crossing_2c.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Huge herds follow the rains across open savanna in East Africa and cross a river full of crocodiles."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Tanzania",
+     "Kenya"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Serengeti National Park",
+    "country": "Tanzania",
+    "region": "Mara Region",
+    "cc": "TZ",
+    "lat": -2.4,
+    "lng": 34.6,
+    "viewKm": 600
+   },
+   "explanation": "The great wildebeest migration begins in the Ngorongoro Conservation Area of the southern Serengeti in Tanzania and loops clockwise through Serengeti National Park and north towards the Maasai Mara reserve in Kenya. The Serengeti hosts one of the world's largest land animal migrations and is one of the Seven Natural Wonders of Africa. This photo is a Mara River crossing in Serengeti National Park, Tanzania.",
+   "travel": {
+    "city": "Arusha",
+    "country": "Tanzania",
+    "stay": "Arusha",
+    "note": "Arusha is a common starting point for Serengeti safaris; the migration moves through the year, so check where the herds are before booking."
+   },
+   "sources": [
+    {
+     "title": "Serengeti - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Serengeti"
+    },
+    {
+     "title": "Serengeti National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Serengeti_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-india-bengal-tiger",
+   "category": "nature",
+   "text": "Which country is the stronghold of the Bengal tiger? (Any country in its native range counts.)",
+   "photo": {
+    "file": "q2/nature-india-bengal-tiger.jpg",
+    "title": "File:Adult male Royal Bengal tiger.jpg",
+    "author": "Seemaleena",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_male_Royal_Bengal_tiger.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A large striped cat of forests and grasslands in South Asia, crossed by great rivers and the world's tallest mountains to the north."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "India",
+     "Bangladesh",
+     "Nepal",
+     "Bhutan",
+     "China"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Kanha Tiger Reserve",
+    "country": "India",
+    "region": "Madhya Pradesh",
+    "cc": "IN",
+    "lat": 22.2275,
+    "lng": 80.645,
+    "viewKm": 800
+   },
+   "explanation": "The Bengal tiger is distributed from India, southern Nepal, Bangladesh and Bhutan to southwestern China. This tiger was photographed in Kanha National Park (Kanha Tiger Reserve), the largest national park in Madhya Pradesh, India, which covers 940 square kilometres and is also home to leopards, sloth bears and dholes.",
+   "travel": {
+    "city": "Jabalpur",
+    "country": "India",
+    "stay": "Mandla",
+    "note": "Kanha lies in Mandla and Balaghat districts of Madhya Pradesh; Jabalpur is a nearby large city (check current road and rail options). Park entry is by booked safari."
+   },
+   "sources": [
+    {
+     "title": "Bengal tiger - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bengal_tiger"
+    },
+    {
+     "title": "Kanha Tiger Reserve - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kanha_Tiger_Reserve"
+    }
+   ]
+  },
+  {
+   "id": "nature-costa-rica-three-toed-sloth",
+   "category": "nature",
+   "text": "In which country might you find these tree-dwelling animals in the wild? (Any country in their range counts.)",
+   "photo": {
+    "file": "q2/nature-costa-rica-three-toed-sloth.jpg",
+    "title": "File:Bradypus variegatus Costa Rica 01.jpg",
+    "author": "Ken-ichi Ueda",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bradypus_variegatus_Costa_Rica_01.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "They hang almost motionless in the rainforest canopy of the tropical Americas, moving very slowly."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Honduras",
+     "Nicaragua",
+     "Costa Rica",
+     "Panama",
+     "Colombia",
+     "Venezuela",
+     "Ecuador",
+     "Peru",
+     "Bolivia",
+     "Brazil",
+     "Paraguay"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Braulio Carrillo National Park",
+    "country": "Costa Rica",
+    "region": "San José Province",
+    "cc": "CR",
+    "lat": 10.1599,
+    "lng": -83.97443,
+    "viewKm": 400
+   },
+   "explanation": "The brown-throated sloth is the most common of the five three-toed sloth species, found from Honduras through Nicaragua, Costa Rica and Panama into Venezuela, Colombia, Ecuador, Bolivia, Brazil, Peru and Paraguay. It spends most of its life in the forest canopy, rarely comes to the ground and is a strong swimmer. This one was photographed in Braulio Carrillo National Park, Costa Rica.",
+   "travel": {
+    "city": "San José",
+    "country": "Costa Rica",
+    "stay": "San José",
+    "note": "Braulio Carrillo National Park lies in central Costa Rica, partly in San José Province; check access and guided-visit options before travelling."
+   },
+   "sources": [
+    {
+     "title": "Brown-throated sloth - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brown-throated_sloth"
+    },
+    {
+     "title": "Braulio Carrillo National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Braulio_Carrillo_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-kenya-lake-nakuru-flamingos",
+   "category": "nature",
+   "text": "In which country would you find this flamingo-filled soda lake? (Lesser flamingos gather on alkaline lakes in two East African countries; either counts.)",
+   "photo": {
+    "file": "q2/nature-kenya-lake-nakuru-flamingos.jpg",
+    "title": "File:Flamingos in Lake Nakuru 1.jpg",
+    "author": "Daryona",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingos_in_Lake_Nakuru_1.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A shallow alkaline lake in East Africa's Rift Valley, close to the equator, where pink birds feed on algae."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Kenya",
+     "Tanzania"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Lake Nakuru",
+    "country": "Kenya",
+    "region": "Nakuru County",
+    "cc": "KE",
+    "lat": -0.36667,
+    "lng": 36.08333,
+    "viewKm": 500
+   },
+   "explanation": "Lesser flamingos feed primarily on Spirulina algae, which grow only in very alkaline lakes; in Africa they breed principally on Lake Natron in Tanzania. Lake Nakuru, a Rift Valley lake in Kenya at 1,754 m above sea level, is protected by Lake Nakuru National Park, and this photo shows lesser flamingos there.",
+   "travel": {
+    "city": "Nairobi",
+    "country": "Kenya",
+    "stay": "Nakuru",
+    "note": "Lake Nakuru is south of the town of Nakuru; Nairobi is the main arrival city. Flamingo numbers vary with lake conditions, so check recent reports."
+   },
+   "sources": [
+    {
+     "title": "Lesser flamingo - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lesser_flamingo"
+    },
+    {
+     "title": "Lake Nakuru - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lake_Nakuru"
+    }
+   ]
+  },
+  {
+   "id": "nature-australia-koala",
+   "category": "nature",
+   "text": "Which country are koalas native to?",
+   "photo": {
+    "file": "q2/nature-australia-koala.jpg",
+    "title": "File:Koala (Phascolarctos cinereus) female Mount Lofty 4.jpg",
+    "author": "Charles J. Sharp",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koala_(Phascolarctos_cinereus)_female_Mount_Lofty_4.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A tree-climbing marsupial that sleeps most of the day in gum trees, in the southern hemisphere."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Australia"
+    ],
+    "admins": [],
+    "points": []
+   },
+   "dest": {
+    "name": "Mount Lofty",
+    "country": "Australia",
+    "region": "South Australia",
+    "cc": "AU",
+    "lat": -34.96667,
+    "lng": 138.7,
+    "viewKm": 900
+   },
+   "explanation": "The koala is an arboreal herbivorous marsupial native to Australia, found in coastal areas of the eastern and southern parts of the continent, in Queensland, New South Wales, Victoria and South Australia. It typically inhabits open eucalyptus woodland, as eucalyptus leaves make up most of its diet. This photo was taken at Mount Lofty, east of Adelaide.",
+   "travel": {
+    "city": "Adelaide",
+    "country": "Australia",
+    "stay": "Adelaide",
+    "note": "Mount Lofty is about 15 km east of Adelaide city centre, in the Adelaide Hills."
+   },
+   "sources": [
+    {
+     "title": "Koala - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Koala"
+    },
+    {
+     "title": "Mount Lofty - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Lofty"
+    }
+   ]
+  }
+ ]
+}

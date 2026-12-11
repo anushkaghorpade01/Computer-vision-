@@ -1,0 +1,791 @@
+{
+ "questions": [
+  {
+   "id": "nature-zambia-zimbabwe-victoria-falls",
+   "category": "nature",
+   "text": "Which two countries share this waterfall? (Click either)",
+   "photo": {
+    "file": "q2/nature-zambia-zimbabwe-victoria-falls.jpg",
+    "title": "File:Victoria Falls, Zimbabwe 01.jpg",
+    "author": "Bernard Gagnon",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_01.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A very wide curtain of water on a large river in southern Africa, in a savanna landscape."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Zambia",
+     "Zimbabwe"
+    ]
+   },
+   "dest": {
+    "name": "Victoria Falls",
+    "country": "Zimbabwe",
+    "region": "Matabeleland North",
+    "cc": "ZW",
+    "lat": -17.9243,
+    "lng": 25.8572,
+    "viewKm": 300
+   },
+   "explanation": "Victoria Falls, called Mosi-oa-Tunya (\"Thundering Smoke\") in Lozi, spans the Zambezi River on the border of Zambia and Zimbabwe. It is about 1,708 m wide, making it one of the largest waterfalls in the world, and David Livingstone was introduced to it in 1855.",
+   "travel": {
+    "city": "Victoria Falls",
+    "country": "Zimbabwe",
+    "stay": "Victoria Falls",
+    "note": "Visit from the Zimbabwean town of Victoria Falls or from the Zambian side; both countries have national parks and tourism infrastructure at the falls."
+   },
+   "sources": [
+    {
+     "title": "Victoria Falls - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Victoria_Falls"
+    }
+   ]
+  },
+  {
+   "id": "nature-argentina-brazil-iguazu-falls",
+   "category": "nature",
+   "text": "Which two countries share these waterfalls? (Click either)",
+   "photo": {
+    "file": "q2/nature-argentina-brazil-iguazu-falls.jpg",
+    "title": "File:00 1838 Iguazu Falls from the Brazilian side.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1838_Iguazu_Falls_from_the_Brazilian_side.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A huge network of waterfalls plunging through subtropical rainforest in South America, with a red-brown river."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Argentina",
+     "Brazil"
+    ]
+   },
+   "dest": {
+    "name": "Iguazu Falls",
+    "country": "Argentina",
+    "region": "Misiones",
+    "cc": "AR",
+    "lat": -25.6867,
+    "lng": -54.4447,
+    "viewKm": 300
+   },
+   "explanation": "The Iguazu Falls lie on the border of the Argentine province of Misiones and the Brazilian state of Parana, and together form the largest waterfall system in the world. Most of the falls are on the Argentine side, and the name comes from Guarani words meaning \"big water\".",
+   "travel": {
+    "city": "Puerto Iguazu",
+    "country": "Argentina",
+    "stay": "Puerto Iguazu",
+    "note": "Falls are protected in national parks on both the Argentine and Brazilian sides; choose a base on either side of the river."
+   },
+   "sources": [
+    {
+     "title": "Iguazu Falls - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Iguazu_Falls"
+    }
+   ]
+  },
+  {
+   "id": "nature-venezuela-angel-falls",
+   "category": "nature",
+   "text": "In which country is this waterfall, the world's tallest uninterrupted waterfall?",
+   "photo": {
+    "file": "q2/nature-venezuela-angel-falls.jpg",
+    "title": "File:Salto del Angel-Canaima-Venezuela18.JPG",
+    "author": "Diego Delso",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela18.JPG"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A thin ribbon of water dropping from a flat-topped tropical mountain in northern South America."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Venezuela"
+    ]
+   },
+   "dest": {
+    "name": "Angel Falls",
+    "country": "Venezuela",
+    "region": "Bolivar State",
+    "cc": "VE",
+    "lat": 5.9675,
+    "lng": -62.5356,
+    "viewKm": 300
+   },
+   "explanation": "Angel Falls (Salto Angel) is the world's tallest uninterrupted waterfall, with a total height of 979 m and an unbroken plunge of 807 m. It drops from the edge of Auyan-tepui in Canaima National Park, a UNESCO World Heritage Site in Venezuela's Gran Sabana region.",
+   "travel": {
+    "city": "Ciudad Bolivar",
+    "country": "Venezuela",
+    "stay": "Canaima",
+    "note": "Remote site inside Canaima National Park; plan on a guided trip rather than independent travel. Check current access conditions before going."
+   },
+   "sources": [
+    {
+     "title": "Angel Falls - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Angel_Falls"
+    }
+   ]
+  },
+  {
+   "id": "nature-arizona-grand-canyon",
+   "category": "nature",
+   "text": "In which US state is this famous canyon?",
+   "photo": {
+    "file": "q2/nature-arizona-grand-canyon.jpg",
+    "title": "File:Grand canyon march 2013.jpg",
+    "author": "Tomascastelazo",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_canyon_march_2013.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A vast, layered red-rock canyon cut into a high desert plateau in the southwestern part of North America."
+   },
+   "answer": {
+    "granularity": "admin",
+    "countries": [
+     "United States of America"
+    ],
+    "admins": [
+     {
+      "name": "Arizona",
+      "country": "United States of America"
+     }
+    ]
+   },
+   "dest": {
+    "name": "Grand Canyon",
+    "country": "United States of America",
+    "region": "Arizona",
+    "cc": "US",
+    "lat": 36.3,
+    "lng": -112.75,
+    "viewKm": 350
+   },
+   "explanation": "The Grand Canyon in Arizona was carved by the Colorado River and is 277 miles (446 km) long, up to 18 miles wide and over a mile deep. Its walls expose nearly two billion years of Earth's geological history.",
+   "travel": {
+    "city": "Flagstaff",
+    "country": "United States of America",
+    "stay": "Tusayan",
+    "note": "The South Rim is reached by road; Tusayan is a gateway community outside Grand Canyon National Park."
+   },
+   "sources": [
+    {
+     "title": "Grand Canyon - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Grand_Canyon"
+    }
+   ]
+  },
+  {
+   "id": "nature-australia-great-barrier-reef",
+   "category": "nature",
+   "text": "Which country is this coral reef system in?",
+   "photo": {
+    "file": "q2/nature-australia-great-barrier-reef.jpg",
+    "title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
+    "author": "Ank Kumar",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_04.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Turquoise shallow water with dark coral patches and a sand cay, seen from the air in a warm tropical sea in the southern hemisphere."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Australia"
+    ]
+   },
+   "dest": {
+    "name": "Great Barrier Reef (from Cairns)",
+    "country": "Australia",
+    "region": "Queensland",
+    "cc": "AU",
+    "lat": -16.92,
+    "lng": 145.77,
+    "viewKm": 1200
+   },
+   "explanation": "The Great Barrier Reef is the world's largest coral reef system, made of over 2,900 individual reefs and 900 islands stretching over 2,300 km in the Coral Sea off the coast of Queensland. It became a World Heritage Site in 1981.",
+   "travel": {
+    "city": "Cairns",
+    "country": "Australia",
+    "stay": "Port Douglas",
+    "note": "Reef trips operate from Queensland coastal towns such as Port Douglas and Cairns."
+   },
+   "sources": [
+    {
+     "title": "Great Barrier Reef - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+    }
+   ]
+  },
+  {
+   "id": "nature-nepal-china-mount-everest",
+   "category": "nature",
+   "text": "Which two countries share the summit of this mountain, the highest on Earth? (Click either)",
+   "photo": {
+    "file": "q2/nature-nepal-china-mount-everest.jpg",
+    "title": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+    "author": "Luca Galuzzi (Lucag)",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "The tallest peak on the planet, seen here from its quiet northern side across a barren high-altitude valley in Asia."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Nepal",
+     "China"
+    ]
+   },
+   "dest": {
+    "name": "Mount Everest",
+    "country": "Nepal",
+    "region": "Khumbu, Solukhumbu",
+    "cc": "NP",
+    "lat": 27.9883,
+    "lng": 86.9253,
+    "viewKm": 500
+   },
+   "explanation": "Mount Everest, in the Himalayas, marks part of the China-Nepal border at its summit. A joint survey by Nepalese and Chinese authorities in 2020 measured its height at 8,848.86 m. There are two main climbing routes, from the southeast in Nepal and from the north in China.",
+   "travel": {
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "stay": "Namche Bazaar",
+    "note": "Everest region treks from Nepal start from Kathmandu; the northern side is reached through Tibet in China and needs permits."
+   },
+   "sources": [
+    {
+     "title": "Mount Everest - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+    }
+   ]
+  },
+  {
+   "id": "nature-switzerland-italy-matterhorn",
+   "category": "nature",
+   "text": "Which two countries share this famous Alpine peak? (Click either)",
+   "photo": {
+    "file": "q2/nature-switzerland-italy-matterhorn.jpg",
+    "title": "File:Matterhorn, March 2019 (02).jpg",
+    "author": "Liridon",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(02).jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A near-perfect pyramid-shaped peak towering above ski slopes in the European Alps."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Switzerland",
+     "Italy"
+    ]
+   },
+   "dest": {
+    "name": "Matterhorn",
+    "country": "Switzerland",
+    "region": "Valais",
+    "cc": "CH",
+    "lat": 45.9764,
+    "lng": 7.6586,
+    "viewKm": 300
+   },
+   "explanation": "The Matterhorn straddles the border between Switzerland and Italy; its summit is 4,478 m above sea level. Three of its four faces lie on the Swiss side, overlooking the town of Zermatt, and the south face is in Italy.",
+   "travel": {
+    "city": "Zermatt",
+    "country": "Switzerland",
+    "stay": "Zermatt",
+    "note": "Zermatt in the Swiss canton of Valais lies at the foot of the Matterhorn."
+   },
+   "sources": [
+    {
+     "title": "Matterhorn - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Matterhorn"
+    }
+   ]
+  },
+  {
+   "id": "nature-croatia-plitvice-lakes",
+   "category": "nature",
+   "text": "Which country is home to this park of terraced lakes and waterfalls?",
+   "photo": {
+    "file": "q2/nature-croatia-plitvice-lakes.jpg",
+    "title": "File:Waterfalls at Plitvice Lakes.jpg",
+    "author": "OrionCro",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waterfalls_at_Plitvice_Lakes.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A forested karst park in southeastern Europe where lakes cascade into one another through waterfalls."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Croatia"
+    ]
+   },
+   "dest": {
+    "name": "Plitvice Lakes National Park",
+    "country": "Croatia",
+    "region": "Lika-Senj County",
+    "cc": "HR",
+    "lat": 44.8806,
+    "lng": 15.6162,
+    "viewKm": 250
+   },
+   "explanation": "Plitvice Lakes National Park in central Croatia was inscribed on the UNESCO World Heritage list in 1979 for its series of tufa lakes, caves and connected waterfalls. It covers about 297 square kilometres of mountainous karst near the border with Bosnia and Herzegovina.",
+   "travel": {
+    "city": "Zagreb",
+    "country": "Croatia",
+    "stay": "Plitvicka Jezera",
+    "note": "The park is inland in central Croatia; most visitors arrive by road from Zagreb or the Adriatic coast."
+   },
+   "sources": [
+    {
+     "title": "Plitvice Lakes National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-bolivia-salar-de-uyuni",
+   "category": "nature",
+   "text": "Which country is this huge salt flat in?",
+   "photo": {
+    "file": "q2/nature-bolivia-salar-de-uyuni.jpg",
+    "title": "File:Isla del Pescado, Salar de Uyuni, Bolivia, 2016-02-04, DD 42.JPG",
+    "author": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isla_del_Pescado,_Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_42.JPG"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A blindingly white high-altitude salt flat dotted with giant cacti on a rocky island, high in the Andes."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Bolivia"
+    ]
+   },
+   "dest": {
+    "name": "Salar de Uyuni",
+    "country": "Bolivia",
+    "region": "Potosi Department",
+    "cc": "BO",
+    "lat": -20.1338,
+    "lng": -67.4891,
+    "viewKm": 400
+   },
+   "explanation": "Salar de Uyuni is the largest salt flat in the world, covering about 10,582 square kilometres at an elevation of 3,656 m in southwestern Bolivia. After rain, a thin layer of still water turns it into the world's largest mirror.",
+   "travel": {
+    "city": "Uyuni",
+    "country": "Bolivia",
+    "stay": "Uyuni",
+    "note": "The town of Uyuni is the usual starting point for tours onto the salt flat."
+   },
+   "sources": [
+    {
+     "title": "Salar de Uyuni - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+    }
+   ]
+  },
+  {
+   "id": "nature-chile-torres-del-paine",
+   "category": "nature",
+   "text": "Which country is this granite-tower park in?",
+   "photo": {
+    "file": "q2/nature-chile-torres-del-paine.jpg",
+    "title": "File:Towers of Paine - Torres del Paine National Park 13.jpg",
+    "author": "Thomas Fuhrmann",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Towers_of_Paine_-_Torres_del_Paine_National_Park_13.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Three sheer granite spires above a glacial turquoise lake, in the far south of South America."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Chile"
+    ]
+   },
+   "dest": {
+    "name": "Torres del Paine National Park",
+    "country": "Chile",
+    "region": "Magallanes",
+    "cc": "CL",
+    "lat": -51,
+    "lng": -73,
+    "viewKm": 400
+   },
+   "explanation": "Torres del Paine National Park lies in southern Chilean Patagonia, with the Cordillera del Paine mountains as its centrepiece. The park is 112 km north of Puerto Natales, and \"Paine\" means \"blue\" in the Tehuelche language.",
+   "travel": {
+    "city": "Puerto Natales",
+    "country": "Chile",
+    "stay": "Puerto Natales",
+    "note": "Puerto Natales is the nearest town, about 112 km south of the park."
+   },
+   "sources": [
+    {
+     "title": "Torres del Paine National Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Torres_del_Paine_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "nature-united-states-of-america-antelope-canyon",
+   "category": "nature",
+   "text": "Which country is this famous slot canyon in?",
+   "photo": {
+    "file": "q2/nature-united-states-of-america-antelope-canyon.jpg",
+    "title": "File:Upper Antelope Canyon 03 2013.jpg",
+    "author": "Tuxyso",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upper_Antelope_Canyon_03_2013.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Narrow, smoothly sculpted sandstone walls glowing orange, in a dry desert region of North America."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "United States of America"
+    ]
+   },
+   "dest": {
+    "name": "Upper Antelope Canyon",
+    "country": "United States of America",
+    "region": "Arizona",
+    "cc": "US",
+    "lat": 36.862,
+    "lng": -111.3743,
+    "viewKm": 300
+   },
+   "explanation": "Antelope Canyon is a slot canyon on Navajo land east of Lechee, Arizona, made up of six separate sections including Upper Antelope Canyon (\"The Crack\") and Lower Antelope Canyon (\"The Corkscrew\"). It is the main attraction of Lake Powell Navajo Tribal Park.",
+   "travel": {
+    "city": "Page",
+    "country": "United States of America",
+    "stay": "Page",
+    "note": "Page, Arizona is the nearby town; the canyon is on Navajo Nation land."
+   },
+   "sources": [
+    {
+     "title": "Antelope Canyon - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Antelope_Canyon"
+    }
+   ]
+  },
+  {
+   "id": "nature-china-zhangjiajie-pillars",
+   "category": "nature",
+   "text": "Which country has these towering sandstone pillars?",
+   "photo": {
+    "file": "q2/nature-china-zhangjiajie-pillars.jpg",
+    "title": "File:Zhangjiajie National Forest Park.jpg",
+    "author": "Kuruman from Tokyo, Japan",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Hundreds of tall, forest-topped stone pillars rising out of misty green mountains in East Asia."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "China"
+    ]
+   },
+   "dest": {
+    "name": "Zhangjiajie National Forest Park",
+    "country": "China",
+    "region": "Hunan",
+    "cc": "CN",
+    "lat": 29.3499,
+    "lng": 110.4352,
+    "viewKm": 300
+   },
+   "explanation": "Zhangjiajie National Forest Park is in Hunan Province, China, and is part of the Wulingyuan Scenic Area, a UNESCO World Heritage Site since 1992. Wulingyuan is noted for more than 3,000 quartzite sandstone pillars and peaks, many over 200 m high.",
+   "travel": {
+    "city": "Zhangjiajie",
+    "country": "China",
+    "stay": "Zhangjiajie",
+    "note": "Zhangjiajie is a city in northwestern Hunan; Wulingyuan lies within its area."
+   },
+   "sources": [
+    {
+     "title": "Zhangjiajie National Forest Park - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+    },
+    {
+     "title": "Wulingyuan Scenic and Historic Interest Area - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Wulingyuan_Scenic_and_Historic_Interest_Area"
+    },
+    {
+     "title": "Zhangjiajie - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Zhangjiajie"
+    }
+   ]
+  },
+  {
+   "id": "nature-new-zealand-milford-sound",
+   "category": "nature",
+   "text": "Which country is this famous fiord in?",
+   "photo": {
+    "file": "q2/nature-new-zealand-milford-sound.jpg",
+    "title": "File:00 1373 Milford Sound -New Zealand.jpg",
+    "author": "W. Bulach",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_1373_Milford_Sound_-New_Zealand.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A steep-sided, rainforest-clad fiord with a pointed peak rising straight from the water, in the southern hemisphere."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "New Zealand"
+    ]
+   },
+   "dest": {
+    "name": "Milford Sound / Piopiotahi",
+    "country": "New Zealand",
+    "region": "Southland",
+    "cc": "NZ",
+    "lat": -44.6481,
+    "lng": 167.9056,
+    "viewKm": 300
+   },
+   "explanation": "Milford Sound (Piopiotahi in Maori) is a fiord on the south west coast of New Zealand's South Island, within Fiordland National Park. Rudyard Kipling called it the eighth Wonder of the World, and it is most commonly reached by road along State Highway 94.",
+   "travel": {
+    "city": "Queenstown",
+    "country": "New Zealand",
+    "stay": "Te Anau",
+    "note": "Milford Sound is accessed by road (State Highway 94); plan a day trip or overnight from a Fiordland base such as Te Anau."
+   },
+   "sources": [
+    {
+     "title": "Milford Sound - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Milford_Sound"
+    }
+   ]
+  },
+  {
+   "id": "nature-united-kingdom-giants-causeway",
+   "category": "nature",
+   "text": "Which country is this basalt-column coastline in?",
+   "photo": {
+    "file": "q2/nature-united-kingdom-giants-causeway.jpg",
+    "title": "File:Giant's Causeway (14).JPG",
+    "author": "Chmee2",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Thousands of interlocking, mostly six-sided stone columns forming stepping stones into a cool northern sea."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "United Kingdom"
+    ]
+   },
+   "dest": {
+    "name": "Giant's Causeway",
+    "country": "United Kingdom",
+    "region": "County Antrim, Northern Ireland",
+    "cc": "GB",
+    "lat": 55.2408,
+    "lng": -6.5117,
+    "viewKm": 250
+   },
+   "explanation": "The Giant's Causeway is an area of about 40,000 interlocking basalt columns, formed by an ancient volcanic fissure eruption, on the north coast of County Antrim in Northern Ireland. It was declared a UNESCO World Heritage Site in 1986.",
+   "travel": {
+    "city": "Belfast",
+    "country": "United Kingdom",
+    "stay": "Bushmills",
+    "note": "The site is about three miles (five kilometres) northeast of Bushmills on the Antrim coast."
+   },
+   "sources": [
+    {
+     "title": "Giant's Causeway - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Giant's_Causeway"
+    }
+   ]
+  },
+  {
+   "id": "nature-ireland-cliffs-of-moher",
+   "category": "nature",
+   "text": "Which country are these sea cliffs in?",
+   "photo": {
+    "file": "q2/nature-ireland-cliffs-of-moher.jpg",
+    "title": "File:Ireland Cliffs of Moher BW 2025-09-11 14-27-51.jpg",
+    "author": "Berthold Werner",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ireland_Cliffs_of_Moher_BW_2025-09-11_14-27-51.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Green clifftops with a small stone tower above a deep blue Atlantic, in northwestern Europe."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Ireland"
+    ]
+   },
+   "dest": {
+    "name": "Cliffs of Moher",
+    "country": "Ireland",
+    "region": "County Clare",
+    "cc": "IE",
+    "lat": 52.9718,
+    "lng": -9.4263,
+    "viewKm": 250
+   },
+   "explanation": "The Cliffs of Moher run for about 14 km along the edge of the Burren region in County Clare. They reach a maximum height of 214 m just north of O'Brien's Tower, which was built in 1835 by Sir Cornelius O'Brien, and draw around 1.5 million visits a year.",
+   "travel": {
+    "city": "Galway",
+    "country": "Ireland",
+    "stay": "Doolin",
+    "note": "The villages of Doolin (7 km north) and Liscannor (6 km south) are the closest settlements."
+   },
+   "sources": [
+    {
+     "title": "Cliffs of Moher - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cliffs_of_Moher"
+    }
+   ]
+  },
+  {
+   "id": "nature-namibia-sossusvlei-dunes",
+   "category": "nature",
+   "text": "Which country are these towering red dunes in?",
+   "photo": {
+    "file": "q2/nature-namibia-sossusvlei-dunes.jpg",
+    "title": "File:Lone tree in front of Dune 45 Sossusvlei Namibia.jpg",
+    "author": "Axel Tschentscher",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lone_tree_in_front_of_Dune_45_Sossusvlei_Namibia.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "Enormous orange-red sand dunes with a lone dead tree, in a coastal desert in southern Africa."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Namibia"
+    ]
+   },
+   "dest": {
+    "name": "Sossusvlei",
+    "country": "Namibia",
+    "region": "Hardap",
+    "cc": "NA",
+    "lat": -24.7398,
+    "lng": 15.2877,
+    "viewKm": 300
+   },
+   "explanation": "Sossusvlei is a salt and clay pan surrounded by high red dunes in the southern Namib Desert, inside Namib-Naukluft National Park. Its name roughly means \"dead-end marsh\" because the ephemeral Tsauchab River ends there with no outflow.",
+   "travel": {
+    "city": "Windhoek",
+    "country": "Namibia",
+    "stay": "Sesriem",
+    "note": "Sesriem is the small settlement at the main park gate for Sossusvlei, with lodges and campsites nearby."
+   },
+   "sources": [
+    {
+     "title": "Sossusvlei - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sossusvlei"
+    },
+    {
+     "title": "Sesriem - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sesriem"
+    }
+   ]
+  },
+  {
+   "id": "nature-canada-moraine-lake",
+   "category": "nature",
+   "text": "Which country is this glacier-fed turquoise lake in?",
+   "photo": {
+    "file": "q2/nature-canada-moraine-lake.jpg",
+    "title": "File:Picture perfect Moraine Lake.jpg",
+    "author": "Scruffdog1",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picture_perfect_Moraine_Lake.jpg"
+   },
+   "revealPhoto": null,
+   "hint": {
+    "text": "A vivid blue-green alpine lake beneath a ring of jagged, snow-streaked peaks in North America."
+   },
+   "answer": {
+    "granularity": "country",
+    "countries": [
+     "Canada"
+    ]
+   },
+   "dest": {
+    "name": "Moraine Lake",
+    "country": "Canada",
+    "region": "Alberta",
+    "cc": "CA",
+    "lat": 51.3225,
+    "lng": -116.1856,
+    "viewKm": 300
+   },
+   "explanation": "Moraine Lake is a snow- and glacier-fed alpine lake in Banff National Park, Alberta, in the Valley of the Ten Peaks at about 1,884 m elevation. Its azure colour comes from light refracting off rock sediment deposited by the surrounding glaciers.",
+   "travel": {
+    "city": "Calgary",
+    "country": "Canada",
+    "stay": "Lake Louise",
+    "note": "The lake is 14 km outside the village of Lake Louise; since 2023 the road is closed to personal vehicles, with shuttles and commercial operators instead."
+   },
+   "sources": [
+    {
+     "title": "Moraine Lake - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Moraine_Lake"
+    }
+   ]
+  }
+ ]
+}
