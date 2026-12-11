@@ -440,7 +440,7 @@ function frame(now) {
   const a = gc.anchor;
   const dh = videoToScreen(0, 0).pxPerVideoHeight;
   if (!handSeen) {                                         // mouse-only default: middle of the screen
-    goal.r = Math.min(innerWidth, innerHeight) * 0.18; goal.x = innerWidth / 2; goal.y = innerWidth < 760 && innerHeight > innerWidth ? innerHeight * (document.querySelector('#at-center .home') ? 0.4 : 0.7) : innerHeight / 2;   // phones: Earth sits below the info sheet
+    goal.r = Math.min(innerWidth, innerHeight) * 0.18; goal.x = innerWidth / 2; goal.y = innerWidth < 760 && innerHeight > innerWidth ? innerHeight * (document.querySelector('#at-center .home') ? 0.4 : 0.64) : innerHeight / 2;   // phones: Earth sits below the info sheet
   }
   if (gc.following && a.valid && summonK < 1) {
     const p = videoToScreen(a.x, a.y);
