@@ -110,3 +110,5 @@ ul.facts { margin: 0 0 6px; padding-left: 16px; font-style: italic; opacity: .92
 #at-peek { position: absolute; left: max(14px, env(safe-area-inset-left)); top: 64px; width: min(360px, 38vw); max-height: calc(100vh - 150px); overflow: auto; padding: 12px 14px; border-radius: 12px; background: rgba(12,16,26,.88); border: 1px solid rgba(255,255,255,.18); pointer-events: auto; font-size: 13px; line-height: 1.4; }
 #at-peek h3 { margin: 0 24px 2px 0; font: 700 17px Georgia, serif; } #at-peek p { margin: 8px 0; } #at-peek .x { position: absolute; top: 6px; right: 8px; }
 @media (max-width: 760px) { #at-peek { left: 10px; right: 10px; top: calc(52px + env(safe-area-inset-top)); width: auto; max-height: 42vh; } }
+
+body.no-cv #at-top .help { display: none; }

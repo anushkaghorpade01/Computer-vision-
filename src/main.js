@@ -236,9 +236,12 @@ const tracker = new HandTracker({
 });
 let trackError = null, trackingStarted = false;
 // A shared place link opens for a recipient WITHOUT touching their camera; they can opt in to gesture controls afterwards.
+// Phones and tablets use touch only: no camera, hand tracking, face tracking or weather gestures (?cv forces them on, for testing).
+const NO_CV = !params.has('cv') && typeof matchMedia === 'function' && matchMedia('(pointer: coarse) and (hover: none)').matches;
+if (NO_CV) document.body.classList.add('no-cv');
 const CAMERA_DEFERRED = /(^|[#&])place=/.test(location.hash) && !params.has('cam');
 function startTracking() {
-  if (trackingStarted) return; trackingStarted = true; tracking = 'loading';
+  if (NO_CV || trackingStarted) return; trackingStarted = true; tracking = 'loading';
   tracker.start().then(() => { tracking = 'ready'; }).catch((err) => {
     console.warn('Hand tracking unavailable:', err);
     trackError = err; tracking = 'failed';
@@ -247,7 +250,7 @@ function startTracking() {
   });
 }
 function retryTracking() { if (tracking === 'ready' || tracking === 'loading') return; trackingStarted = false; trackError = null; startTracking(); }
-if (CAMERA_DEFERRED) tracking = 'off'; else startTracking();
+if (CAMERA_DEFERRED || NO_CV) tracking = 'off'; else startTracking();
 
 /* ---------------------------------------------------------------- Geographic pointer (crosshair at the window centre) */
 const labels = new Labels($('labels'), GLOBE_R);
@@ -561,14 +564,14 @@ function frame(now) {
 requestAnimationFrame(frame);
 
 { const q = new URLSearchParams(location.search); if (q.has('lat')) view.lat = +q.get('lat'); if (q.has('lng')) view.lng = +q.get('lng'); if (q.has('zoom')) T.zoom = +q.get('zoom'); if (q.has('debug')) setDebug(true); }
-if (new URLSearchParams(location.search).has('summon') || CAMERA_DEFERRED) summon({ viaMouse: true }); // debug flag, or a shared link: no palm gesture needed
+if (new URLSearchParams(location.search).has('summon') || CAMERA_DEFERRED || NO_CV) summon({ viaMouse: true }); // debug flag, or a shared link: no palm gesture needed
 
 import('./atlas/boot.js').then(({ bootAtlas }) => {
   atlasHook = bootAtlas({
     view, T, S, gc, geoAt: () => geoAt(S.x, S.y), geoIndex, zoomMax: ZOOM_MAX, params, summon,
     trackingReady: () => tracking === 'ready', trackingStatus: () => tracking, lastSeen: () => lastSeen, videoToScreen,
     healthy: () => (tracking === 'loading' ? false : tracking === 'ready' ? performance.now() - tracker.lastResultAt < 1500 : true),
-    cameraDeferred: () => CAMERA_DEFERRED && !trackingStarted, enableCamera: () => startTracking(),
+    noCV: NO_CV, cameraDeferred: () => CAMERA_DEFERRED && !trackingStarted && !NO_CV, enableCamera: () => startTracking(),
     retryTracking, trackError: () => trackError, hands: () => lastHands, trackerStats: () => tracker.stats, summoned: () => summonK >= 1, zoom: () => Math.max(S.zoom, T.zoom), video, base: BASE, perfStats: () => perf,
   });
 }).catch((e) => console.warn('Somewhere on Earth failed to load', e));

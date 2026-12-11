@@ -89,9 +89,9 @@ export class AtlasUI {
   }
 
   /* ------------------------------------------------------------------ home + settings + gate + tutorial */
-  home({ cameraNote = '', weather = false } = {}) {
+  home({ cameraNote = '', weather = false, touch = false } = {}) {
     this.clear(); this.setScreen('home'); if (weather) this.hint("Blow like blowing out a candle to make clouds. Point up, then trace your finger down for rain.");
-    this.center.append(h('div', { class: 'home' }, h('h1', {}, 'Where on earth is this?'), h('p', { class: 'how' }, 'Gesture-controlled. Your webcam tracks your hands on this device, and nothing is uploaded.'), cameraNote ? h('p', { class: 'how dim' }, cameraNote) : null));
+    this.center.append(h('div', { class: 'home' }, h('h1', {}, 'Where on earth is this?'), h('p', { class: 'how' }, touch ? 'Drag to turn the Earth, pinch to zoom, tap to explore.' : 'Gesture-controlled. Your webcam tracks your hands on this device, and nothing is uploaded.'), cameraNote ? h('p', { class: 'how dim' }, cameraNote) : null));
     this.bottom.prepend(h('div', { class: 'homeopts' },
       h('button', { class: 'opt', onclick: () => this.a.explore() }, h('b', {}, 'Explore'), h('span', {}, 'Get lost somewhere on Earth.')),
       h('button', { class: 'opt', onclick: () => this.a.footprint() }, h('b', {}, 'My footprint'), h('span', {}, 'Places discovered, visited and yet to visit.'))));
@@ -107,6 +107,7 @@ export class AtlasUI {
       h('div', { class: 'srow' }, h('b', {}, 'Hand tracking'), h('div', { class: 'seg' }, h('button', { class: d.handViz ? 'on' : '', onclick: () => this.a.setHandViz(true) }, 'Show points'), h('button', { class: d.handViz ? '' : 'on', onclick: () => this.a.setHandViz(false) }, 'Hide'))),
       h('div', { class: 'srow' }, h('b', {}, 'Gestures'), h('button', { onclick: () => this.a.replayTutorial() }, 'Show gesture instructions')),
             h('div', { class: 'row' }, h('button', { class: 'main', onclick: () => this.closeModal() }, 'Done')));
+    if (d.noCV) for (const r of this.modal.querySelectorAll('.srow')) if (/^(Camera|Gestures|Hand tracking|Home-screen weather|Rain sound|Breath microphone)/.test(r.querySelector('b')?.textContent ?? '')) r.remove();   // phones: no camera features
   }
   gate(s) {
     this.clear(); this.setScreen('gate', 'Checking your device'); const p = s.phase; let body;
@@ -179,7 +180,7 @@ export class AtlasUI {
   explore({ busy = false, camera = true } = {}) {
     this.clear(); this.setScreen('explore', 'Explore');
     this.bottom.prepend(h('div', { class: 'row' }, h('button', { class: 'main', disabled: busy, onclick: () => this.a.plant() }, busy ? 'Planting…' : 'Drop a flag here'), h('button', { onclick: () => this.a.takeMe() }, 'Take me somewhere')));
-    this.hint(camera ? 'Found somewhere interesting? Give a thumbs-up to leave a flag.' : 'Found somewhere interesting? Press Enter or use Drop a flag. Drag to turn the Earth, scroll to zoom.');
+    this.hint(camera ? 'Found somewhere interesting? Give a thumbs-up to leave a flag.' : (matchMedia('(pointer: coarse) and (hover: none)').matches ? 'Found somewhere interesting? Tap Drop a flag here. Drag to turn the Earth, pinch to zoom.' : 'Found somewhere interesting? Press Enter or use Drop a flag. Drag to turn the Earth, scroll to zoom.'));
   }
   loadingInfo() { this.side.textContent = ''; this.side.append(h('section', { class: 'panel info' }, h('div', { class: 'dim' }, 'Planting a flag and looking up this place…'))); }
   #desc(info) {

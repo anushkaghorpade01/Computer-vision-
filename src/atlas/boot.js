@@ -105,12 +105,12 @@ export function bootAtlas(env) {
   function showSettings() {
     const status = trackingStatus(), cameraTxt = { ready: 'Camera on. Hand tracking is running locally.', loading: 'Starting the camera…', failed: `Camera or hand tracking is unavailable${env.trackError() ? ' (' + (env.trackError().name || env.trackError().message) + ')' : ''}.`, off: 'Camera is off (shared place link).' }[status] ?? status;
     const p = store.profile.prefs;
-    ui.settings({ weather: p.weather !== false, weatherSound: p.weatherSound !== false, weatherMic: p.weatherMic === true, handViz: p.handViz !== false, muted: p.muted, volume: p.volume, camera: cameraTxt, audioNote: audio.started ? '' : 'Sound starts after your first click or key press: browsers do not allow gestures to unlock audio.' });
+    ui.settings({ noCV: env.noCV, weather: p.weather !== false, weatherSound: p.weatherSound !== false, weatherMic: p.weatherMic === true, handViz: p.handViz !== false, muted: p.muted, volume: p.volume, camera: cameraTxt, audioNote: audio.started ? '' : 'Sound starts after your first click or key press: browsers do not allow gestures to unlock audio.' });
   }
 
   /* ------------------------------------------------------------------ screens */
   function reset() { st.panel = null; st.session = null; st.pin = null; st.picking = false; st.frozen = null; st.cur = 0; thumbs.rearm(); document.body.dataset.quiz = ''; ui.banner_(null); st.tut = null; ui.tutorial(0, 0, null); }
-  function goHome() { reset(); st.screen = 'home'; cam.fly(18, 12, 9000, 1200); ui.home({ weather: store.profile.prefs.weather !== false && !camOff(), cameraNote: camOff() ? 'No camera is running. You can still use the mouse, scroll wheel and keyboard.' : '' }); }
+  function goHome() { reset(); st.screen = 'home'; cam.fly(18, 12, 9000, 1200); ui.home({ touch: env.noCV, weather: store.profile.prefs.weather !== false && !camOff(), cameraNote: camOff() && !env.noCV ? 'No camera is running. You can still use the mouse, scroll wheel and keyboard.' : '' }); }
   function openExplore() { reset(); st.screen = 'explore'; buildOverlayData(); showExplore(); }
   function showExplore() { ui.explore({ camera: !camOff() }); st.panel = null; }
   function openFootprint() { reset(); st.screen = 'footprint'; buildOverlayData(); showFootprint(); }
@@ -399,7 +399,7 @@ export function bootAtlas(env) {
   const link = parseHash(location.hash);
   if (link?.kind === 'place') {
     st.screen = 'explore'; ui.explore({ camera: false }); ui.setScreen('explore', 'Shared place');
-    ui.banner_('Viewing a shared place. Gesture controls are off.', env.cameraDeferred() ? 'Enable gesture controls' : null, () => { env.enableCamera(); ui.banner_(null); });
+    ui.banner_(env.noCV ? 'Viewing a shared place.' : 'Viewing a shared place. Gesture controls are off.', env.cameraDeferred() ? 'Enable gesture controls' : null, () => { env.enableCamera(); ui.banner_(null); });
     cam.fly(link.lat, link.lng, link.viewKm, 2400); st.busy = true;
     info.describe(link.lat, link.lng, link.viewKm).then((d) => { d.viewKm = link.viewKm; d.id = store.placeId(link.lat, link.lng); if (link.name) d.name = link.name; if (link.country && !d.country) d.country = link.country; st.panel = { kind: 'place', info: d, ctx: { recorded: false } }; st.pin = { lat: link.lat, lng: link.lng }; ui.place(d, { inWishlist: store.inWishlist(d.id) }); }).finally(() => { st.busy = false; });
   } else if (params.get('screen') === 'explore' || params.get('mode') === 'explore') openExplore(); else if (params.get('screen') === 'footprint') openFootprint(); else goHome();
