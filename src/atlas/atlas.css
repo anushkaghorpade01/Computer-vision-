@@ -137,3 +137,10 @@ body.no-cv #at-top .help { display: none; }
   #at-bottom { bottom: calc(env(safe-area-inset-bottom) + 84px); }
   .homeopts { bottom: calc(env(safe-area-inset-bottom) + 80px); }
 }
+
+@media (max-width: 760px) {
+  #atlas button.opt { padding: 8px 14px; gap: 0; border-radius: 8px; }
+  #atlas button.opt b { font-size: 16px; } #atlas button.opt span { font-size: 12px; }
+  .homeopts { gap: 8px; bottom: calc(env(safe-area-inset-bottom) + 76px); }
+  body.no-cv .qrbox { display: none !important; }
+}
